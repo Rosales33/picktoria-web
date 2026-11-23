@@ -8,7 +8,7 @@ traduccion: /terminos/
 
 # Picktoria Terms and Conditions
 
-_Last updated: 20 November 2026_
+_Last updated: 23 November 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/terminos). If the two ever
 say different things, the one more favourable to you applies._
@@ -54,8 +54,13 @@ The rules are explained in the app. The essentials:
   result reaches us wrong and we resolve it wrong, **we can correct it**, points included.
 - **If a match is postponed or cancelled**, its pick is cancelled and we give back what it cost.
   In a combo, that selection is cancelled and you can replace it or leave the combo as it is.
-- **If a player doesn't get to play**, whatever depended on them is cancelled, just like a
-  postponement.
+- **Whatever depends on a player counts if they start the match**. If they start on the bench,
+  it's cancelled, just like a postponement, even if they come on later. If they start and are
+  substituted, whatever their replacement does counts too: "scores" wins if they or their
+  substitute score, and "doesn't score" wins if neither does.
+- **Each league has a number of picks per week.** If you run out, in the mobile app you can watch
+  an ad to the end and play **one more that week in that league**. It doesn't carry over from one
+  week to the next.
 
 Picktoria doesn't guarantee that sports data will always arrive on time or without errors,
 although we try to make it so.

@@ -8,7 +8,7 @@ traduccion: /privacidad/
 
 # Picktoria Privacy Policy
 
-_Last updated: 18 November 2026_
+_Last updated: 20 November 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -18,9 +18,9 @@ leagues and with points that are worth no money. This policy explains which of y
 process, why, who we share it with, how long we keep it and how you can exercise your rights.
 
 **In short:** we keep the minimum you need to play. Nobody but you ever sees your email address.
-Everything lives on servers in the European Union, wherever you are. There is no advertising, no
-analytics and no profiling, and we don't sell your data to anyone. If you delete your account, it
-is anonymised on the spot.
+Everything lives on servers in the European Union, wherever you are. The mobile app shows ads from
+Google, which are only personalised if you agree. There are no analytics and no profiling, and we
+don't sell your data to anyone. If you delete your account, it is anonymised on the spot.
 
 ## 1. Who is responsible
 
@@ -102,11 +102,31 @@ So that fixes reach you without waiting for a new version in the store: when it 
 checks whether there's an update. That request carries your **IP address**, your system, the app
 version and a random identifier for that installation. **Not your account or your email.**
 
+### Ads
+
+The mobile app shows ads from **Google AdMob**. Today there's only one: the one **you choose to
+watch** when you run out of picks in a league, to play one more that week. The website has no ads.
+
+- **Before the first ad, we ask you**, with Google's consent tool, whether you agree to them being
+  personalised and to information being stored on or read from your phone for that purpose. It
+  does so wherever the law requires it, as it does throughout the European Union. You can change it
+  whenever you like in Settings → Ad preferences. If you don't agree, Google shows
+  non-personalised ads.
+- **What Google collects** when it shows and measures ads, on its own account and as a controller:
+  your IP address, your phone's model and system, its language, how you interact with the ads and,
+  **only if you agree**, your phone's advertising identifier. **On iPhone we don't ask for
+  permission to track you**, so that identifier isn't used there.
+- **What we pass to Google**: a random identifier for your account —not your email— and the
+  league's, so that it can tell us who to give the pick to when you finish the ad.
+- **What we keep ourselves**: in which league and which week you earned a pick by watching an ad.
+  Nobody else sees it.
+- **We ask Google not to show gambling or adult ads.**
+
 ### What we don't do
 
-We don't use your data for **advertising**, we don't measure what you do in the app with
-**analytics** tools, we don't build **profiles** and we don't make **automated decisions** about
-you. Multipliers are calculated from the matches, not from people. **We don't sell or hand over
+We don't use your data for **advertising** beyond what's explained just above, we don't measure
+what you do in the app with **analytics** tools, we don't build **profiles** and we don't make
+**automated decisions** about you. Multipliers are calculated from the matches, not from people. **We don't sell or hand over
 your data.**
 
 ## 3. Why we're allowed to process it
@@ -116,6 +136,8 @@ your data.**
 | Your account, the game, purchases and support | Performance of the contract you accept when you sign up, the terms (Art. 6(1)(b) GDPR) |
 | Keeping a record of what was sold | A legal obligation (Art. 6(1)(c)) |
 | Notifications | Your consent, which you give through the system permission and can withdraw whenever you like (Art. 6(1)(a)) |
+| Personalising ads, and storing or reading information on your phone for that purpose | Your consent, which you give before the first ad and can change in Settings (Art. 6(1)(a) GDPR and Art. 22(2) of the Spanish Information Society Services Act) |
+| The pick you earn by watching an ad | Performance of the contract: it's part of the game |
 | Keeping things friendly, security and app errors | Our legitimate interest in a safe service and a community that works (Art. 6(1)(f)) |
 
 ## 4. Who we share it with
@@ -133,11 +155,14 @@ that:
 | Sentry | App errors | Germany (EU) |
 | Zoho | The mailbox where we receive what you write to us | European Union |
 | GitHub | Hosting the picktoria.es website, where this policy and the terms are. It logs the IP address of visitors, for its own security | USA |
+| Google (AdMob) | Showing ads in the app and telling us when you've watched one to the end. It receives a random identifier for your account, not your email | USA and elsewhere |
 
 **Apple and Google** collect payments as independent controllers, with their own privacy policies.
+**Google also processes what it collects for ads as an independent controller** (§2), under its
+privacy policy ([policies.google.com/privacy](https://policies.google.com/privacy)).
 
 **Outside the EU**: when a provider is in the United States, the transfer relies on the **EU-US
-Data Privacy Framework**, which Expo and GitHub have joined, or on the European Commission's
+Data Privacy Framework**, which Expo, GitHub and Google have joined, or on the European Commission's
 **standard contractual clauses**, which are part of our contracts with Google and RevenueCat.
 Apple and Google deliver notifications as part of your phone's systems, with their own safeguards.
 
@@ -157,6 +182,8 @@ in §2. Beyond that, we don't share your data with anyone unless the law require
 | Purchases | **Six years** from the purchase, which is how long the law requires a business to keep its records. If you delete your account, the record of the purchase stays without your email or your name, at RevenueCat too |
 | Messages to Support | **One year** from when you write to us, in the database and in our mailbox |
 | Your notification identifier | Until you sign out on that device or delete your account |
+| The pick you earned by watching an ad | Like your picks: with its league |
+| What Google collects for ads | Whatever its privacy policy says |
 | The request log, with the IP, and the server errors | 30 days |
 | Backups | 7 days |
 | App errors | 30 days, which is how long Sentry keeps them on our plan |
@@ -172,6 +199,7 @@ processing or **restrict** it, and to take it to another service (**portability*
 - **Your display name** can be changed in Settings. To change your email address, write to us.
 - **Notifications** can be turned off in Settings or in your phone's permissions; doing so
   withdraws your consent.
+- **Personalised ads**: you can change your consent in Settings → Ad preferences.
 - **A copy of your data**: we send it to you in a format that can be read and reused.
 - **For everything else**, write to [privacidad@picktoria.es](mailto:privacidad@picktoria.es) —ideally from your account's email
   address, so that we know it's you— or from Support. We reply within one month at most.
@@ -197,9 +225,12 @@ that an account belongs to a minor, we delete it, and what they had written stop
 
 ## 9. Cookies
 
-**Neither the app nor the website uses cookies, analytics or tracking technologies.** The website
-is a static page; it's hosted by GitHub, which logs the IP address of visitors for its own
-security (§4).
+**The website doesn't use cookies, analytics or tracking technologies.** It's a static page; it's
+hosted by GitHub, which logs the IP address of visitors for its own security (§4).
+
+**The app doesn't use cookies or analytics**, but **Google's ads do store and read information on
+your phone** —to show them, measure them and, if you agree, personalise them—, which is why we ask
+for your permission before the first one (§2, "Ads").
 
 ## 10. Changes to this policy
 

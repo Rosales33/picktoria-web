@@ -8,7 +8,7 @@ traduccion: /en/terms/
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 20 de noviembre de 2026_
+_Última actualización: 23 de noviembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -52,7 +52,13 @@ Las reglas se explican dentro de la app. Lo esencial:
   incluidos.
 - **Si un partido se aplaza o se cancela**, su pick se anula y te devolvemos lo que costó. En una
   combinada, se anula esa selección y puedes sustituirla o dejar la combinada como está.
-- **Si un jugador no llega a jugar**, lo que dependía de él se anula, igual que un aplazamiento.
+- **Lo que depende de un jugador cuenta si empieza el partido**. Si empieza en el banquillo, se
+  anula, igual que un aplazamiento, aunque salga después. Si es titular y le cambian, cuenta
+  también lo que haga quien entra por él: «marca» acierta si marca él o su sustituto, y «no
+  marca», si no marca ninguno.
+- **Cada liga tiene un número de picks por semana.** Si te quedas sin ellos, en la app del móvil
+  puedes ver un anuncio hasta el final y jugar **uno más esa semana en esa liga**. No se acumula de
+  una semana a otra.
 
 Picktoria no garantiza que los datos deportivos lleguen siempre a tiempo ni sin errores, aunque
 intentamos que sea así.

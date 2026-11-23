@@ -8,15 +8,16 @@ traduccion: /en/privacy/
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 18 de noviembre de 2026_
+_Última actualización: 20 de noviembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
 qué, con quién los compartimos, cuánto tiempo los guardamos y cómo puedes ejercer tus derechos.
 
 **En corto:** guardamos lo mínimo para que puedas jugar. Tu correo no lo ve nunca nadie más que tú.
-Todo vive en servidores de la Unión Europea, estés donde estés. No hay publicidad, ni analítica, ni perfiles, y no
-vendemos tus datos a nadie. Si eliminas tu cuenta, se anonimiza en el momento.
+Todo vive en servidores de la Unión Europea, estés donde estés. En la app del móvil hay anuncios de
+Google, que solo se personalizan si aceptas. No hay analítica ni perfiles, y no vendemos tus datos a
+nadie. Si eliminas tu cuenta, se anonimiza en el momento.
 
 ## 1. Quién es el responsable
 
@@ -99,10 +100,30 @@ Para que las correcciones lleguen sin esperar a una versión nueva en la tienda:
 pregunta si hay una actualización. En esa petición van tu **dirección IP**, tu sistema, la versión
 de la app y un identificador aleatorio de esa instalación. **Ni tu cuenta ni tu correo.**
 
+### Los anuncios
+
+En la app del móvil enseñamos anuncios de **Google AdMob**. Hoy, solo uno: el que **tú eliges ver**
+cuando te quedas sin picks en una liga, para jugar uno más esa semana. En la web no hay anuncios.
+
+- **Antes del primer anuncio te preguntamos**, con la herramienta de consentimiento de Google, si
+  aceptas que se personalicen y que se guarde o se lea información en tu móvil para ello. Lo hace
+  donde la ley lo exige, como en toda la Unión Europea. Lo cambias cuando quieras en Ajustes →
+  Preferencias de anuncios. Si no aceptas, Google enseña anuncios no personalizados.
+- **Lo que recoge Google** al enseñarlos y medirlos, por su cuenta y como responsable: tu dirección
+  IP, el modelo y el sistema de tu móvil, el idioma, cómo interactúas con los anuncios y, **solo si
+  aceptas**, el identificador de publicidad de tu móvil. **En iPhone no te pedimos permiso para
+  rastrearte**, así que allí no se usa ese identificador.
+- **Lo que le pasamos a Google**: un identificador aleatorio de tu cuenta —no tu correo— y el de la
+  liga, para que nos diga a quién dar el pick cuando terminas el anuncio.
+- **Lo que guardamos nosotros**: en qué liga y en qué semana ganaste un pick viendo un anuncio. No
+  lo ve nadie más.
+- **Pedimos a Google que no enseñe anuncios de apuestas ni para adultos.**
+
 ### Lo que no hacemos
 
-No usamos tus datos para **publicidad**, no medimos lo que haces en la app con herramientas de
-**analítica**, no hacemos **perfiles** y no tomamos **decisiones automatizadas** sobre ti. Las
+No usamos tus datos para **publicidad** más allá de lo que se explica justo arriba, no medimos lo
+que haces en la app con herramientas de **analítica**, no hacemos **perfiles** y no tomamos
+**decisiones automatizadas** sobre ti. Las
 cuotas se calculan a partir de los partidos, no de las personas. **No vendemos ni cedemos tus
 datos.**
 
@@ -113,6 +134,8 @@ datos.**
 | Tu cuenta, el juego, las compras y el soporte | La ejecución del contrato que aceptas al registrarte, los términos (art. 6.1.b del RGPD) |
 | Guardar el registro de lo vendido | Una obligación legal (art. 6.1.c) |
 | Los avisos | Tu consentimiento, que das con el permiso del sistema y retiras cuando quieras (art. 6.1.a) |
+| Personalizar los anuncios, y guardar o leer información en tu móvil para ello | Tu consentimiento, que das antes del primer anuncio y cambias en Ajustes (art. 6.1.a del RGPD y art. 22.2 de la Ley de Servicios de la Sociedad de la Información) |
+| El pick que ganas viendo un anuncio | La ejecución del contrato: es parte del juego |
 | La convivencia, la seguridad y los errores de la app | Nuestro interés legítimo en un servicio seguro y en una comunidad que funcione (art. 6.1.f) |
 
 ## 4. Con quién los compartimos
@@ -130,12 +153,15 @@ y solo para eso:
 | Sentry | Los errores de la app | Alemania (UE) |
 | Zoho | El buzón donde recibimos lo que nos escribes | Unión Europea |
 | GitHub | Alojar la web picktoria.es, donde están esta política y los términos. Registra la dirección IP de quien la visita, para su seguridad | EE. UU. |
+| Google (AdMob) | Enseñar los anuncios en la app y avisarnos de que viste uno entero. Recibe un identificador aleatorio de tu cuenta, no tu correo | EE. UU. y otros |
 
 **Apple y Google** cobran las compras como responsables independientes, con sus propias políticas
-de privacidad.
+de privacidad. **Google trata también como responsable independiente lo que recoge para los
+anuncios** (§2), según su política de privacidad
+([policies.google.com/privacy](https://policies.google.com/privacy)).
 
 **Fuera de la UE**: cuando un proveedor está en Estados Unidos, la transferencia se ampara en el
-**Marco de Privacidad de Datos UE-EE. UU.**, al que están adheridos Expo y GitHub, o en las
+**Marco de Privacidad de Datos UE-EE. UU.**, al que están adheridos Expo, GitHub y Google, o en las
 **cláusulas contractuales tipo** de la Comisión Europea, que forman parte de nuestros contratos con
 Google y RevenueCat. Apple y Google entregan los avisos como parte de los sistemas de tu móvil, con
 sus propias garantías.
@@ -157,6 +183,8 @@ ley.
 | Las compras | **Seis años** desde la compra, que es lo que la ley obliga a conservar los justificantes de un negocio. Si eliminas tu cuenta, el registro de la compra se queda sin tu correo ni tu nombre, también en RevenueCat |
 | Los mensajes a Soporte | **Un año** desde que nos escribes, en la base de datos y en nuestro buzón |
 | Tu identificador de avisos | Hasta que cierres sesión en ese dispositivo o elimines la cuenta |
+| El pick que ganaste viendo un anuncio | Como tus picks: con su liga |
+| Lo que recoge Google para los anuncios | Lo que diga su política de privacidad |
 | El registro de peticiones, con la IP, y los errores del servidor | 30 días |
 | Las copias de seguridad | 7 días |
 | Los errores de la app | 30 días, lo que los conserva Sentry con nuestro plan |
@@ -172,6 +200,8 @@ Puedes pedirnos en cualquier momento **acceder** a tus datos, **rectificarlos**,
 - **Tu nombre visible** lo cambias desde Ajustes. Para cambiar tu correo, escríbenos.
 - **Los avisos** los apagas desde Ajustes o desde los permisos de tu móvil; con eso retiras el
   consentimiento.
+- **Los anuncios personalizados**: cambias tu consentimiento en Ajustes → Preferencias de
+  anuncios.
 - **Una copia de tus datos**: te la mandamos en un formato que se pueda leer y reutilizar.
 - **Para todo lo demás**, escríbenos a [privacidad@picktoria.es](mailto:privacidad@picktoria.es) —mejor desde el correo de tu
   cuenta, para que sepamos que eres tú— o desde Soporte. Te contestamos en un mes como mucho.
@@ -196,9 +226,12 @@ cuenta es de alguien menor, la eliminamos, y lo que había escrito deja de verse
 
 ## 9. Cookies
 
-**Ni la app ni la web usan cookies, analítica ni tecnologías de seguimiento.** La web es una página
-estática; la aloja GitHub, que registra la dirección IP de quien la visita para su propia seguridad
-(§4).
+**La web no usa cookies, analítica ni tecnologías de seguimiento.** Es una página estática; la aloja
+GitHub, que registra la dirección IP de quien la visita para su propia seguridad (§4).
+
+**La app no usa cookies ni analítica**, pero **los anuncios de Google sí guardan y leen información
+en tu móvil** —para enseñarlos, medirlos y, si aceptas, personalizarlos—, y por eso te pedimos
+permiso antes del primero (§2, «Los anuncios»).
 
 ## 10. Cambios en esta política
 
