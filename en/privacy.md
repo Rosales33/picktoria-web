@@ -8,7 +8,7 @@ traduccion: /privacidad/
 
 # Picktoria Privacy Policy
 
-_Last updated: 20 November 2026_
+_Last updated: 27 November 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -19,7 +19,7 @@ process, why, who we share it with, how long we keep it and how you can exercise
 
 **In short:** we keep the minimum you need to play. Nobody but you ever sees your email address.
 Everything lives on servers in the European Union, wherever you are. The mobile app shows ads from
-Google, which are only personalised if you agree. There are no analytics and no profiling, and we
+Google, which are only personalised if you agree. There are no analytics tools and no profiling, and we
 don't sell your data to anyone. If you delete your account, it is anonymised on the spot.
 
 ## 1. Who is responsible
@@ -126,7 +126,9 @@ watch** when you run out of picks in a league, to play one more that week. The w
 
 We don't use your data for **advertising** beyond what's explained just above, we don't measure
 what you do in the app with **analytics** tools, we don't build **profiles** and we don't make
-**automated decisions** about you. Multipliers are calculated from the matches, not from people. **We don't sell or hand over
+**automated decisions** about you. What we do is count, from our own database and as overall
+figures, how many new accounts each week verify their email, join a league and make their first
+pick, to see at which step of signing up people stop: we don't look at anyone in particular. Multipliers are calculated from the matches, not from people. **We don't sell or hand over
 your data.**
 
 ## 3. Why we're allowed to process it
@@ -138,7 +140,7 @@ your data.**
 | Notifications | Your consent, which you give through the system permission and can withdraw whenever you like (Art. 6(1)(a)) |
 | Personalising ads, and storing or reading information on your phone for that purpose | Your consent, which you give before the first ad and can change in Settings (Art. 6(1)(a) GDPR and Art. 22(2) of the Spanish Information Society Services Act) |
 | The pick you earn by watching an ad | Performance of the contract: it's part of the game |
-| Keeping things friendly, security and app errors | Our legitimate interest in a safe service and a community that works (Art. 6(1)(f)) |
+| Keeping things friendly, security, app errors and the signup figures | Our legitimate interest in a safe service, a community that works and a signup that doesn't get stuck (Art. 6(1)(f)) |
 
 ## 4. Who we share it with
 

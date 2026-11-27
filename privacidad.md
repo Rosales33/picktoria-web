@@ -8,7 +8,7 @@ traduccion: /en/privacy/
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 20 de noviembre de 2026_
+_Última actualización: 27 de noviembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -16,7 +16,7 @@ qué, con quién los compartimos, cuánto tiempo los guardamos y cómo puedes ej
 
 **En corto:** guardamos lo mínimo para que puedas jugar. Tu correo no lo ve nunca nadie más que tú.
 Todo vive en servidores de la Unión Europea, estés donde estés. En la app del móvil hay anuncios de
-Google, que solo se personalizan si aceptas. No hay analítica ni perfiles, y no vendemos tus datos a
+Google, que solo se personalizan si aceptas. No hay herramientas de analítica ni perfiles, y no vendemos tus datos a
 nadie. Si eliminas tu cuenta, se anonimiza en el momento.
 
 ## 1. Quién es el responsable
@@ -123,7 +123,10 @@ cuando te quedas sin picks en una liga, para jugar uno más esa semana. En la we
 
 No usamos tus datos para **publicidad** más allá de lo que se explica justo arriba, no medimos lo
 que haces en la app con herramientas de **analítica**, no hacemos **perfiles** y no tomamos
-**decisiones automatizadas** sobre ti. Las
+**decisiones automatizadas** sobre ti. Lo que sí hacemos es contar, desde nuestra propia base y
+en cifras de conjunto, cuántas cuentas nuevas de cada semana verifican su correo, entran en una liga
+y hacen su primer pick, para saber en qué paso del alta se queda la gente: no miramos a nadie en
+particular. Las
 cuotas se calculan a partir de los partidos, no de las personas. **No vendemos ni cedemos tus
 datos.**
 
@@ -136,7 +139,7 @@ datos.**
 | Los avisos | Tu consentimiento, que das con el permiso del sistema y retiras cuando quieras (art. 6.1.a) |
 | Personalizar los anuncios, y guardar o leer información en tu móvil para ello | Tu consentimiento, que das antes del primer anuncio y cambias en Ajustes (art. 6.1.a del RGPD y art. 22.2 de la Ley de Servicios de la Sociedad de la Información) |
 | El pick que ganas viendo un anuncio | La ejecución del contrato: es parte del juego |
-| La convivencia, la seguridad y los errores de la app | Nuestro interés legítimo en un servicio seguro y en una comunidad que funcione (art. 6.1.f) |
+| La convivencia, la seguridad, los errores de la app y las cifras del alta | Nuestro interés legítimo en un servicio seguro, en una comunidad que funcione y en un alta que no se atasque (art. 6.1.f) |
 
 ## 4. Con quién los compartimos
 
