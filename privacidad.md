@@ -8,7 +8,7 @@ traduccion: /en/privacy/
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 27 de noviembre de 2026_
+_Última actualización: 28 de noviembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -154,7 +154,7 @@ y solo para eso:
 | Apple (Apple Push Notification service) | Entregar los avisos en iPhone | EE. UU. y otros |
 | RevenueCat | Comprobar las compras hechas en la tienda; recibe un identificador aleatorio de tu cuenta, no tu correo | EE. UU. |
 | Sentry | Los errores de la app | Alemania (UE) |
-| Zoho | El buzón donde recibimos lo que nos escribes | Unión Europea |
+| Zoho | El buzón donde recibimos lo que nos escribes, y el aviso de cada denuncia por un nombre o comentarios ofensivos —sin quién denuncia— | Unión Europea |
 | GitHub | Alojar la web picktoria.es, donde están esta política y los términos. Registra la dirección IP de quien la visita, para su seguridad | EE. UU. |
 | Google (AdMob) | Enseñar los anuncios en la app y avisarnos de que viste uno entero. Recibe un identificador aleatorio de tu cuenta, no tu correo | EE. UU. y otros |
 

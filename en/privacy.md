@@ -8,7 +8,7 @@ traduccion: /privacidad/
 
 # Picktoria Privacy Policy
 
-_Last updated: 27 November 2026_
+_Last updated: 28 November 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -155,7 +155,7 @@ that:
 | Apple (Apple Push Notification service) | Delivering notifications on iPhone | USA and elsewhere |
 | RevenueCat | Checking purchases made in the store; it receives a random identifier for your account, not your email | USA |
 | Sentry | App errors | Germany (EU) |
-| Zoho | The mailbox where we receive what you write to us | European Union |
+| Zoho | The mailbox where we receive what you write to us, and a notice of each report about an offensive name or comments —without who reported it— | European Union |
 | GitHub | Hosting the picktoria.es website, where this policy and the terms are. It logs the IP address of visitors, for its own security | USA |
 | Google (AdMob) | Showing ads in the app and telling us when you've watched one to the end. It receives a random identifier for your account, not your email | USA and elsewhere |
 
