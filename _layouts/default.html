@@ -10,9 +10,9 @@
     <meta name="color-scheme" content="light dark">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/assets/estilo.css">
-    {%- if page.traduccion %}
-    <link rel="alternate" hreflang="{{ t.otro_codigo }}" href="https://picktoria.es{{ page.traduccion }}">
-    {%- endif %}
+    {%- for traduccion in page.traducciones %}
+    <link rel="alternate" hreflang="{{ traduccion.idioma }}" href="https://picktoria.es{{ traduccion.ruta }}">
+    {%- endfor %}
   </head>
   <body>
     <header class="cabecera">
@@ -22,8 +22,12 @@
           <img src="/assets/logotipo-claro.png" alt="Picktoria" width="145" height="32">
         </picture>
       </a>
-      {%- if page.traduccion %}
-      <a href="{{ page.traduccion }}" class="idioma" hreflang="{{ t.otro_codigo }}" lang="{{ t.otro_codigo }}">{{ t.otro_idioma }}</a>
+      {%- if page.traducciones %}
+      <nav class="idiomas">
+        {%- for traduccion in page.traducciones %}
+        <a href="{{ traduccion.ruta }}" hreflang="{{ traduccion.idioma }}" lang="{{ traduccion.idioma }}">{{ site.data.textos[traduccion.idioma].nombre }}</a>
+        {%- endfor %}
+      </nav>
       {%- endif %}
     </header>
     <main>

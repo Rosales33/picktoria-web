@@ -1,11 +1,12 @@
 # Los textos de la plantilla (`_layouts/default.html`) en cada idioma. Los de cada página van en
-# ella; los documentos legales, en `docs/legal/` y su traducción en `docs/legal/en/`.
+# ella; los documentos legales, en `docs/legal/` y sus traducciones en `docs/legal/en/` y
+# `docs/legal/fr/`. `nombre` es el idioma escrito en sí mismo: es lo que se lee en la cabecera de
+# las páginas de los otros dos.
 es:
+  nombre: Español
   inicio: /
   marca: Picktoria, inicio
   descripcion: Compite con tus amigos prediciendo resultados deportivos, en ligas privadas y con puntos que no valen dinero.
-  otro_idioma: English
-  otro_codigo: en
   documentos: Documentos
   enlaces:
     - { texto: Privacidad, ruta: /privacidad/ }
@@ -15,11 +16,10 @@ es:
     - { texto: Eliminar tu cuenta, ruta: /borrar-cuenta/ }
   pie: Sin cookies ni analítica.
 en:
+  nombre: English
   inicio: /en/
   marca: Picktoria, home
   descripcion: Compete with your friends by predicting sports results, in private leagues and with points that are worth no money.
-  otro_idioma: Español
-  otro_codigo: es
   documentos: Documents
   enlaces:
     - { texto: Privacy, ruta: /en/privacy/ }
@@ -28,3 +28,16 @@ en:
     - { texto: Help and contact, ruta: /en/support/ }
     - { texto: Delete your account, ruta: /en/delete-account/ }
   pie: No cookies, no analytics.
+fr:
+  nombre: Français
+  inicio: /fr/
+  marca: Picktoria, accueil
+  descripcion: Affronte tes amis en prédisant des résultats sportifs, dans des ligues privées et avec des points qui ne valent pas d’argent.
+  documentos: Documents
+  enlaces:
+    - { texto: Confidentialité, ruta: /fr/confidentialite/ }
+    - { texto: Conditions, ruta: /fr/conditions/ }
+    - { texto: Mentions légales, ruta: /fr/mentions-legales/ }
+    - { texto: Aide et contact, ruta: /fr/aide/ }
+    - { texto: Supprimer ton compte, ruta: /fr/supprimer-compte/ }
+  pie: Ni cookies ni outils d’analyse.

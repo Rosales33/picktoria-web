@@ -3,7 +3,9 @@ layout: default
 titulo: Picktoria Terms and Conditions
 idioma: en
 permalink: /en/terms/
-traduccion: /terminos/
+traducciones:
+  - { idioma: es, ruta: /terminos/ }
+  - { idioma: fr, ruta: /fr/conditions/ }
 ---
 
 # Picktoria Terms and Conditions

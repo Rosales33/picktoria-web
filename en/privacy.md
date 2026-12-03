@@ -3,7 +3,9 @@ layout: default
 titulo: Picktoria Privacy Policy
 idioma: en
 permalink: /en/privacy/
-traduccion: /privacidad/
+traducciones:
+  - { idioma: es, ruta: /privacidad/ }
+  - { idioma: fr, ruta: /fr/confidentialite/ }
 ---
 
 # Picktoria Privacy Policy

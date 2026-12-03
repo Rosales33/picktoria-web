@@ -3,7 +3,9 @@ layout: default
 titulo: Eliminar tu cuenta de Picktoria
 idioma: es
 permalink: /borrar-cuenta/
-traduccion: /en/delete-account/
+traducciones:
+  - { idioma: en, ruta: /en/delete-account/ }
+  - { idioma: fr, ruta: /fr/supprimer-compte/ }
 ---
 
 # Eliminar tu cuenta de Picktoria

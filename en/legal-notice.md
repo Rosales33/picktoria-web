@@ -3,7 +3,9 @@ layout: default
 titulo: Legal notice
 idioma: en
 permalink: /en/legal-notice/
-traduccion: /aviso-legal/
+traducciones:
+  - { idioma: es, ruta: /aviso-legal/ }
+  - { idioma: fr, ruta: /fr/mentions-legales/ }
 ---
 
 # Legal notice

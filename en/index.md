@@ -2,7 +2,9 @@
 layout: default
 idioma: en
 permalink: /en/
-traduccion: /
+traducciones:
+  - { idioma: es, ruta: / }
+  - { idioma: fr, ruta: /fr/ }
 ---
 
 # Compete with your friends by predicting sports results

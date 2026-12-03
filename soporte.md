@@ -3,7 +3,9 @@ layout: default
 titulo: Ayuda y contacto
 idioma: es
 permalink: /soporte/
-traduccion: /en/support/
+traducciones:
+  - { idioma: en, ruta: /en/support/ }
+  - { idioma: fr, ruta: /fr/aide/ }
 ---
 
 # Ayuda y contacto

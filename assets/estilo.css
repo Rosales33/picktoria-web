@@ -56,8 +56,12 @@ main,
   padding-bottom: 0.5rem;
 }
 
-/* El enlace a la misma página en el otro idioma. */
-.idioma {
+/* Los enlaces a la misma página en los otros idiomas. */
+.idiomas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.25rem 1rem;
   font-size: 0.95rem;
 }
 
