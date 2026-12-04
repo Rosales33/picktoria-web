@@ -7,6 +7,7 @@ traducciones:
   - { idioma: es, ruta: /soporte/ }
   - { idioma: en, ruta: /en/support/ }
   - { idioma: fr, ruta: /fr/aide/ }
+  - { idioma: de, ruta: /de/hilfe/ }
 ---
 
 # Aiuto e contatti

@@ -6,6 +6,7 @@ traducciones:
   - { idioma: es, ruta: / }
   - { idioma: en, ruta: /en/ }
   - { idioma: fr, ruta: /fr/ }
+  - { idioma: de, ruta: /de/ }
 ---
 
 # Sfida i tuoi amici prevedendo risultati sportivi

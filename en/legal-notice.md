@@ -7,6 +7,7 @@ traducciones:
   - { idioma: es, ruta: /aviso-legal/ }
   - { idioma: fr, ruta: /fr/mentions-legales/ }
   - { idioma: it, ruta: /it/note-legali/ }
+  - { idioma: de, ruta: /de/impressum/ }
 ---
 
 # Legal notice

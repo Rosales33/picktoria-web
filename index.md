@@ -4,6 +4,7 @@ traducciones:
   - { idioma: en, ruta: /en/ }
   - { idioma: fr, ruta: /fr/ }
   - { idioma: it, ruta: /it/ }
+  - { idioma: de, ruta: /de/ }
 ---
 
 # Compite con tus amigos prediciendo resultados deportivos

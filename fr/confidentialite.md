@@ -7,6 +7,7 @@ traducciones:
   - { idioma: es, ruta: /privacidad/ }
   - { idioma: en, ruta: /en/privacy/ }
   - { idioma: it, ruta: /it/privacy/ }
+  - { idioma: de, ruta: /de/datenschutz/ }
 ---
 
 # Politique de confidentialité de Picktoria

@@ -7,6 +7,7 @@ traducciones:
   - { idioma: es, ruta: /terminos/ }
   - { idioma: fr, ruta: /fr/conditions/ }
   - { idioma: it, ruta: /it/termini/ }
+  - { idioma: de, ruta: /de/nutzungsbedingungen/ }
 ---
 
 # Picktoria Terms and Conditions

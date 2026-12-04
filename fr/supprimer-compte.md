@@ -7,6 +7,7 @@ traducciones:
   - { idioma: es, ruta: /borrar-cuenta/ }
   - { idioma: en, ruta: /en/delete-account/ }
   - { idioma: it, ruta: /it/elimina-account/ }
+  - { idioma: de, ruta: /de/konto-loeschen/ }
 ---
 
 # Supprimer ton compte Picktoria

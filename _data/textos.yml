@@ -54,3 +54,16 @@ it:
     - { texto: Aiuto e contatti, ruta: /it/assistenza/ }
     - { texto: Elimina il tuo account, ruta: /it/elimina-account/ }
   pie: Niente cookie né strumenti di analisi.
+de:
+  nombre: Deutsch
+  inicio: /de/
+  marca: Picktoria, Startseite
+  descripcion: Miss dich mit deinen Freunden und sag Sportergebnisse voraus, in privaten Ligen und mit Punkten, die kein Geld wert sind.
+  documentos: Dokumente
+  enlaces:
+    - { texto: Datenschutz, ruta: /de/datenschutz/ }
+    - { texto: Nutzungsbedingungen, ruta: /de/nutzungsbedingungen/ }
+    - { texto: Impressum, ruta: /de/impressum/ }
+    - { texto: Hilfe und Kontakt, ruta: /de/hilfe/ }
+    - { texto: Konto löschen, ruta: /de/konto-loeschen/ }
+  pie: Keine Cookies, keine Analysetools.
