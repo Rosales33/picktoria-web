@@ -6,6 +6,7 @@ permalink: /privacidad/
 traducciones:
   - { idioma: en, ruta: /en/privacy/ }
   - { idioma: fr, ruta: /fr/confidentialite/ }
+  - { idioma: it, ruta: /it/privacy/ }
 ---
 
 # Política de privacidad de Picktoria

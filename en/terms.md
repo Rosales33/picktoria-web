@@ -6,6 +6,7 @@ permalink: /en/terms/
 traducciones:
   - { idioma: es, ruta: /terminos/ }
   - { idioma: fr, ruta: /fr/conditions/ }
+  - { idioma: it, ruta: /it/termini/ }
 ---
 
 # Picktoria Terms and Conditions

@@ -5,6 +5,7 @@ permalink: /fr/
 traducciones:
   - { idioma: es, ruta: / }
   - { idioma: en, ruta: /en/ }
+  - { idioma: it, ruta: /it/ }
 ---
 
 # Affronte tes amis en prédisant des résultats sportifs

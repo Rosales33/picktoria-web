@@ -3,6 +3,7 @@ layout: default
 traducciones:
   - { idioma: en, ruta: /en/ }
   - { idioma: fr, ruta: /fr/ }
+  - { idioma: it, ruta: /it/ }
 ---
 
 # Compite con tus amigos prediciendo resultados deportivos

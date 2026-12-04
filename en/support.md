@@ -6,6 +6,7 @@ permalink: /en/support/
 traducciones:
   - { idioma: es, ruta: /soporte/ }
   - { idioma: fr, ruta: /fr/aide/ }
+  - { idioma: it, ruta: /it/assistenza/ }
 ---
 
 # Help and contact

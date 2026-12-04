@@ -6,6 +6,7 @@ permalink: /borrar-cuenta/
 traducciones:
   - { idioma: en, ruta: /en/delete-account/ }
   - { idioma: fr, ruta: /fr/supprimer-compte/ }
+  - { idioma: it, ruta: /it/elimina-account/ }
 ---
 
 # Eliminar tu cuenta de Picktoria

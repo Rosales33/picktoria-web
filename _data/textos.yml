@@ -1,7 +1,7 @@
 # Los textos de la plantilla (`_layouts/default.html`) en cada idioma. Los de cada página van en
-# ella; los documentos legales, en `docs/legal/` y sus traducciones en `docs/legal/en/` y
-# `docs/legal/fr/`. `nombre` es el idioma escrito en sí mismo: es lo que se lee en la cabecera de
-# las páginas de los otros dos.
+# ella; los documentos legales, en `docs/legal/` y sus traducciones en `docs/legal/<idioma>/`.
+# `nombre` es el idioma escrito en sí mismo: es lo que se lee en la cabecera de las páginas de los
+# demás.
 es:
   nombre: Español
   inicio: /
@@ -41,3 +41,16 @@ fr:
     - { texto: Aide et contact, ruta: /fr/aide/ }
     - { texto: Supprimer ton compte, ruta: /fr/supprimer-compte/ }
   pie: Ni cookies ni outils d’analyse.
+it:
+  nombre: Italiano
+  inicio: /it/
+  marca: Picktoria, home
+  descripcion: Sfida i tuoi amici prevedendo risultati sportivi, in leghe private e con punti che non valgono soldi.
+  documentos: Documenti
+  enlaces:
+    - { texto: Privacy, ruta: /it/privacy/ }
+    - { texto: Termini, ruta: /it/termini/ }
+    - { texto: Note legali, ruta: /it/note-legali/ }
+    - { texto: Aiuto e contatti, ruta: /it/assistenza/ }
+    - { texto: Elimina il tuo account, ruta: /it/elimina-account/ }
+  pie: Niente cookie né strumenti di analisi.

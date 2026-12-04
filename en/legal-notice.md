@@ -6,6 +6,7 @@ permalink: /en/legal-notice/
 traducciones:
   - { idioma: es, ruta: /aviso-legal/ }
   - { idioma: fr, ruta: /fr/mentions-legales/ }
+  - { idioma: it, ruta: /it/note-legali/ }
 ---
 
 # Legal notice
