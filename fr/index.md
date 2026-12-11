@@ -12,8 +12,8 @@ traducciones:
 # Affronte tes amis en prédisant des résultats sportifs
 
 Picktoria est une app pour jouer en groupe. Vous créez une ligue privée, chaque semaine vous faites
-vos picks sur de vrais événements sportifs —pour l’instant le football, le basket et la Formule 1,
-et bientôt d’autres— et celui qui a le plus souvent raison gagne. Les points ne valent pas
+vos picks sur de vrais événements sportifs —le football, avec les grandes compétitions européennes,
+et d’autres sports à venir— et celui qui a le plus souvent raison gagne. Les points ne valent pas
 d’argent : ce qui compte, c’est de finir devant.
 
 **Bientôt sur l’App Store et Google Play.**
