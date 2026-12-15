@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Terms and Conditions
 
-_Last updated: 23 November 2026_
+_Last updated: 15 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/terminos). If the two ever
 say different things, the one more favourable to you applies._
@@ -65,6 +65,12 @@ The rules are explained in the app. The essentials:
 - **Each league has a number of picks per week.** If you run out, in the mobile app you can watch
   an ad to the end and play **one more that week in that league**. It doesn't carry over from one
   week to the next.
+- **In a premium league, one of your picks each week can be your megapick**: it counts double,
+  both what it adds if you're right and what it takes away if you're wrong. You choose it before
+  its first match starts and it's final: it can't be undone or moved to another pick, and that pick
+  can no longer be edited or cancelled. If the whole pick ends up cancelled —a postponed match, a
+  player who starts on the bench—, you can choose another. It doesn't carry over from one week to
+  the next.
 
 Picktoria doesn't guarantee that sports data will always arrive on time or without errors,
 although we try to make it so.
@@ -109,16 +115,17 @@ is what's needed to provide the service, for as long as it exists.
 
 ## 7. Premium
 
-- **Premium belongs to a league**, not to a person: it gives all its members more competitions,
-  more picks per week, longer combos and room for more people. Exactly what it includes is explained in the app before
-  you pay.
+- **Premium belongs to a league**, not to a person: it gives all its members more competitions, more
+  picks per week, longer combos, the megapick and room for more people. Exactly what it includes is
+  explained in the app before you pay.
 - **It's paid once for the league's duration** —3, 6 or 12 months— and lasts as long as the
   league does. **It doesn't renew by itself** and has no recurring charges.
 - **The price is the one the store shows** when you pay, taxes included.
 - **Apple or Google collects it**, and their purchase terms apply too.
 - **Refunds are requested from the store**, under its policies. If the store gives the money back,
-  the league goes back to free: it keeps the picks already made, and if it had more competitions
-  than the free version allows, whoever asked for the refund chooses which ones to keep.
+  the league goes back to free: it keeps the picks already made, megapicks included, and
+  if it had more competitions than the free version allows, whoever asked for the refund chooses
+  which ones to keep.
 - **When you pay, premium is activated straight away**, and with that **you lose the right of
   withdrawal** for distance purchases: you lose it because you ask for it to start straight away
   (Art. 103(m) of the Spanish consumer protection act, the Ley General para la Defensa de los

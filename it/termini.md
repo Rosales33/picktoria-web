@@ -12,7 +12,7 @@ traducciones:
 
 # Termini e condizioni di Picktoria
 
-_Aggiornati il 23 novembre 2026_
+_Aggiornati il 15 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/terminos). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -69,6 +69,12 @@ Le regole sono spiegate nell’app. L’essenziale:
 - **Ogni lega ha un numero di pick a settimana.** Se li finisci, nell’app mobile puoi guardare una
   pubblicità fino alla fine e giocarne **uno in più quella settimana in quella lega**. Non si
   accumula da una settimana all’altra.
+- **In una lega premium, uno dei tuoi pick di ogni settimana può essere il tuo megapick**: conta il
+  doppio, quello che aggiunge se indovini e quello che toglie se sbagli. Si sceglie prima che inizi
+  la sua prima partita ed è definitivo: non si toglie, non passa a un altro pick, e quel pick non si
+  può più modificare né annullare. Se l’intero pick finisce annullato —una partita rinviata, un
+  giocatore che parte dalla panchina—, puoi sceglierne un altro. Non si accumula da una settimana
+  all’altra.
 
 Picktoria non garantisce che i dati sportivi arrivino sempre in tempo o senza errori, anche se
 facciamo in modo che sia così.
@@ -115,15 +121,16 @@ che serve per fornire il servizio, finché esiste.
 ## 7. Il premium
 
 - **Il premium è di una lega**, non di una persona: dà a tutti i suoi membri più competizioni, più
-  pick a settimana, combo più lunghi e posto per più persone. Cosa include esattamente è spiegato
-  nell’app prima di pagare.
+  pick a settimana, combo più lunghi, il megapick e posto per più persone. Cosa include esattamente è
+  spiegato nell’app prima di pagare.
 - **Si paga una sola volta per la durata della lega** —3, 6 o 12 mesi— e dura quanto la lega.
   **Non si rinnova da solo** e non ha addebiti ricorrenti.
 - **Il prezzo è quello che mostra lo store** quando paghi, tasse incluse.
 - **Lo incassano Apple o Google**, e si applicano anche le loro condizioni d’acquisto.
 - **I rimborsi si chiedono allo store**, secondo le sue regole. Se lo store restituisce i soldi, la
-  lega torna gratis: mantiene i pick già fatti, e se aveva più competizioni di quelle che permette
-  la versione gratis, chi ha chiesto il rimborso sceglie quali tenere.
+  lega torna gratis: mantiene i pick già fatti, anche i megapick, e se aveva più
+  competizioni di quelle che permette la versione gratis, chi ha chiesto il rimborso sceglie quali
+  tenere.
 - **Quando paghi, il premium si attiva subito**, e con questo **perdi il diritto di recesso** degli
   acquisti a distanza: lo perdi perché chiedi che inizi subito (art. 103.m della legge spagnola a
   tutela dei consumatori, la Ley General para la Defensa de los Consumidores y Usuarios). Anche

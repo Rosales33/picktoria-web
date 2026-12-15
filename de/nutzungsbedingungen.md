@@ -12,7 +12,7 @@ traducciones:
 
 # Nutzungsbedingungen von Picktoria
 
-_Stand: 23. November 2026_
+_Stand: 15. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/terminos). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -71,6 +71,12 @@ Die Regeln werden in der App erklärt. Das Wichtigste:
 - **Jede Liga hat eine bestimmte Zahl an Picks pro Woche.** Wenn du keine mehr hast, kannst du in
   der Handy-App eine Werbung bis zum Ende ansehen und **in dieser Woche in dieser Liga einen Pick
   mehr** spielen. Er wird nicht in die nächste Woche übertragen.
+- **In einer Premium-Liga kann einer deiner Picks pro Woche dein Megapick sein**: Er zählt doppelt,
+  was er bei einem Treffer bringt und was er ohne Treffer kostet. Du wählst ihn, bevor sein erstes
+  Spiel beginnt, und das ist endgültig: Er lässt sich nicht entfernen oder auf einen anderen Pick
+  übertragen, und dieser Pick lässt sich nicht mehr bearbeiten oder zurückziehen. Wird der ganze
+  Pick annulliert – ein verschobenes Spiel, ein Spieler, der auf der Bank beginnt –, kannst du
+  einen anderen wählen. Er wird nicht in die nächste Woche übertragen.
 
 Picktoria garantiert nicht, dass die Sportdaten immer pünktlich und fehlerfrei ankommen, auch wenn
 wir uns darum bemühen.
@@ -120,16 +126,16 @@ anzuzeigen, was nötig ist, um den Dienst zu erbringen, solange es besteht.
 ## 7. Das Premium
 
 - **Das Premium gehört zu einer Liga**, nicht zu einer Person: Es gibt allen ihren Mitgliedern mehr
-  Wettbewerbe, mehr Picks pro Woche, längere Combos und Platz für mehr Leute. Was genau
+  Wettbewerbe, mehr Picks pro Woche, längere Combos, den Megapick und Platz für mehr Leute. Was genau
   dazugehört, wird in der App vor dem Bezahlen erklärt.
 - **Es wird einmal für die Dauer der Liga bezahlt** – 3, 6 oder 12 Monate – und gilt so lange wie
   sie. **Es verlängert sich nicht automatisch** und hat keine wiederkehrenden Zahlungen.
 - **Der Preis ist der, den der Store** beim Bezahlen anzeigt, inklusive Steuern.
 - **Kassiert wird er von Apple oder Google**, und es gelten auch deren Kaufbedingungen.
 - **Erstattungen werden beim Store beantragt**, nach dessen Richtlinien. Wenn der Store das Geld
-  zurückgibt, wird die Liga wieder kostenlos: Sie behält die bereits gemachten Picks, und wenn sie
-  mehr Wettbewerbe hatte, als die kostenlose Version erlaubt, wählt die Person, die die Erstattung
-  beantragt hat, welche bleiben.
+  zurückgibt, wird die Liga wieder kostenlos: Sie behält die bereits gemachten Picks, auch die
+  Megapicks, und wenn sie mehr Wettbewerbe hatte, als die kostenlose Version erlaubt, wählt die Person,
+  die die Erstattung beantragt hat, welche bleiben.
 - **Mit der Zahlung wird das Premium sofort aktiviert**, und damit **verlierst du dein
   Widerrufsrecht** für Fernabsatzkäufe: Du verlierst es, weil du verlangst, dass es sofort beginnt
   (Art. 103 Buchst. m des spanischen Verbraucherschutzgesetzes, der Ley General para la Defensa de

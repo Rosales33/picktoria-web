@@ -12,7 +12,7 @@ traducciones:
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 23 de noviembre de 2026_
+_Última actualización: 15 de diciembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -63,6 +63,11 @@ Las reglas se explican dentro de la app. Lo esencial:
 - **Cada liga tiene un número de picks por semana.** Si te quedas sin ellos, en la app del móvil
   puedes ver un anuncio hasta el final y jugar **uno más esa semana en esa liga**. No se acumula de
   una semana a otra.
+- **En una liga premium, uno de tus picks de cada semana puede ser tu megapick**: cuenta el doble,
+  lo que suma si aciertas y lo que resta si fallas. Se elige antes de que empiece su primer partido
+  y es definitivo: no se quita, no se pasa a otro pick, y ese pick ya no se puede editar ni
+  cancelar. Si el pick entero se anula —un partido aplazado, un jugador que empieza en el
+  banquillo—, puedes elegir otro. No se acumula de una semana a otra.
 
 Picktoria no garantiza que los datos deportivos lleguen siempre a tiempo ni sin errores, aunque
 intentamos que sea así.
@@ -109,15 +114,16 @@ que hace falta para prestar el servicio, mientras exista.
 ## 7. El premium
 
 - **El premium es de una liga**, no de una persona: le da más competiciones, más picks por semana,
-  combinadas más largas y sitio para más gente, para todos sus miembros. Lo que incluye exactamente se explica en la app
-  antes de pagar.
+  combinadas más largas, el megapick y sitio para más gente, para todos sus miembros. Lo que incluye
+  exactamente se explica en la app antes de pagar.
 - **Se paga una sola vez por la duración de la liga** —3, 6 o 12 meses— y dura lo que dura ella.
   **No se renueva solo** ni tiene cobros periódicos.
 - **El precio es el que muestra la tienda** al pagar, con los impuestos incluidos.
 - **Lo cobra Apple o Google**, y también se rige por sus condiciones de compra.
 - **Los reembolsos se piden a la tienda**, según sus políticas. Si la tienda devuelve el dinero, la
-  liga vuelve a ser gratuita: conserva los picks ya hechos, y si tenía más competiciones de las que
-  permite la versión gratuita, quien pidió el reembolso elige con cuáles se queda.
+  liga vuelve a ser gratuita: conserva los picks ya hechos, también los megapicks, y si
+  tenía más competiciones de las que permite la versión gratuita, quien pidió el reembolso elige con
+  cuáles se queda.
 - **Al pagar, el premium se activa al momento**, y con ello **pierdes el derecho de
   desistimiento** de las compras a distancia: lo pierdes porque pides que empiece ya (art. 103.m de
   la Ley General para la Defensa de los Consumidores y Usuarios). Aun así, la tienda puede

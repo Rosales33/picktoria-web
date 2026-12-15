@@ -12,7 +12,7 @@ traducciones:
 
 # Conditions générales de Picktoria
 
-_Mis à jour le 23 novembre 2026_
+_Mis à jour le 15 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/terminos). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -70,6 +70,12 @@ Les règles sont expliquées dans l’app. L’essentiel :
 - **Chaque ligue a un nombre de picks par semaine.** Si tu n’en as plus, dans l’app mobile tu peux
   regarder une publicité jusqu’au bout et jouer **un pick de plus cette semaine-là dans cette
   ligue**. Il ne se reporte pas d’une semaine sur l’autre.
+- **Dans une ligue premium, un de tes picks de chaque semaine peut être ton megapick** : il compte
+  double, ce qu’il rapporte si tu as raison comme ce qu’il te fait perdre si tu te trompes. Tu le
+  choisis avant le début de son premier match et c’est définitif : il ne s’enlève pas, ne passe pas
+  à un autre pick, et ce pick ne peut plus être modifié ni annulé. Si le pick entier finit annulé
+  —un match reporté, un joueur qui commence sur le banc—, tu peux en choisir un autre. Il ne se
+  reporte pas d’une semaine sur l’autre.
 
 Picktoria ne garantit pas que les données sportives arrivent toujours à temps ou sans erreur,
 même si nous faisons en sorte que ce soit le cas.
@@ -118,16 +124,16 @@ qui est nécessaire pour fournir le service, tant qu’il existe.
 ## 7. Le premium
 
 - **Le premium appartient à une ligue**, pas à une personne : il donne à tous ses membres plus de
-  compétitions, plus de picks par semaine, des combos plus longs et de la place pour plus de
-  personnes. Ce qu’il comprend exactement est expliqué dans l’app avant de payer.
+  compétitions, plus de picks par semaine, des combos plus longs, le megapick et de la place pour plus
+  de personnes. Ce qu’il comprend exactement est expliqué dans l’app avant de payer.
 - **Il se paie une seule fois pour la durée de la ligue** —3, 6 ou 12 mois— et dure autant que la
   ligue. **Il ne se renouvelle pas tout seul** et n’entraîne aucun prélèvement récurrent.
 - **Le prix est celui qu’affiche le store** au moment de payer, taxes comprises.
 - **Apple ou Google l’encaisse**, et leurs conditions d’achat s’appliquent aussi.
 - **Les remboursements se demandent au store**, selon ses règles. Si le store rend l’argent, la
-  ligue redevient gratuite : elle garde les picks déjà faits, et si elle avait plus de compétitions
-  que n’en permet la version gratuite, la personne qui a demandé le remboursement choisit celles à
-  garder.
+  ligue redevient gratuite : elle garde les picks déjà faits, y compris les megapicks, et si
+  elle avait plus de compétitions que n’en permet la version gratuite, la personne qui a demandé le
+  remboursement choisit celles à garder.
 - **Quand tu paies, le premium s’active tout de suite**, et **tu perds ainsi le droit de
   rétractation** des achats à distance : tu le perds parce que tu demandes qu’il commence tout de
   suite (art. 103.m de la loi espagnole de protection des consommateurs, la Ley General para la
