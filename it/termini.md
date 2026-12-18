@@ -12,7 +12,7 @@ traducciones:
 
 # Termini e condizioni di Picktoria
 
-_Aggiornati il 15 dicembre 2026_
+_Aggiornati il 18 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/terminos). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -34,8 +34,8 @@ tuoi pick su partite e gare reali, e guadagni punti quando indovini.
 
 **In Picktoria non si gioca con i soldi.** I punti **non hanno valore economico**: non si comprano,
 non si vendono, non si scambiano con soldi né con premi e non si passano a un’altra persona.
-Servono solo a ordinare le classifiche delle tue leghe. **Picktoria non offre premi** di nessun
-tipo.
+Servono solo a ordinare le classifiche delle tue leghe e i migliori pick di tutto Picktoria.
+**Picktoria non offre premi** di nessun tipo.
 
 Picktoria **non è affiliato** a nessuna lega, competizione, club, squadra, pilota o federazione,
 **né sponsorizzato** da loro. I loro nomi e i loro marchi appartengono ai rispettivi titolari, e
@@ -82,6 +82,9 @@ facciamo in modo che sia così.
 ## 5. Le leghe
 
 - **Sono private**: si entra con un codice d’invito che condivide il loro admin.
+- **I tuoi pick vinti si possono vedere fuori dalla lega**, nei migliori pick di tutto Picktoria:
+  con il tuo nome visibile e mai con quello della lega. Se non vuoi comparire, disattivalo in
+  Impostazioni → Privacy.
 - **In una lega gratis entrano fino a 10 persone** e in una premium fino a 50, admin compreso. Una
   volta piena la lega, il codice non fa entrare nessun altro.
 - **L’admin** configura la lega, decide chi resta —può espellere un membro e riammetterlo— e può
@@ -115,8 +118,9 @@ parte.
 **Se vedi qualcosa di illegale** su Picktoria, anche se non sei in quella lega, diccelo con
 Segnala o scrivendo a [soporte@picktoria.es](mailto:soporte@picktoria.es): lo esamineremo e ti risponderemo.
 
-Ciò che scrivi è tuo. Ci dai il permesso di conservarlo e di mostrarlo nelle sue leghe, che è ciò
-che serve per fornire il servizio, finché esiste.
+Ciò che scrivi è tuo. Ci dai il permesso di conservarlo e di mostrarlo nelle sue leghe —e il tuo
+nome visibile, anche nei migliori pick di tutto Picktoria (§5)—, che è ciò che serve per fornire il
+servizio, finché esiste.
 
 ## 7. Il premium
 

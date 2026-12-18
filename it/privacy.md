@@ -12,7 +12,7 @@ traducciones:
 
 # Informativa sulla privacy di Picktoria
 
-_Aggiornata il 28 novembre 2026_
+_Aggiornata il 18 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/privacidad). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -22,7 +22,8 @@ punti che non valgono soldi. Questa informativa spiega quali tuoi dati trattiamo
 li condividiamo, per quanto tempo li conserviamo e come puoi esercitare i tuoi diritti.
 
 **In breve:** conserviamo il minimo che serve per giocare. Nessuno tranne te vede mai il tuo
-indirizzo email. Tutto sta su server nell’Unione europea, ovunque tu sia. L’app mobile mostra
+indirizzo email. I tuoi pick vinti possono comparire con il tuo nome visibile nei migliori pick di
+tutto Picktoria, e se non vuoi, lo disattivi nelle Impostazioni. Tutto sta su server nell’Unione europea, ovunque tu sia. L’app mobile mostra
 pubblicità di Google, personalizzata solo se lo accetti. Non ci sono strumenti di analisi né
 profilazione, e non vendiamo i tuoi dati a nessuno. Se elimini il tuo account, viene reso anonimo
 all’istante.
@@ -53,7 +54,23 @@ vedono solo il tuo nome visibile; **non mostriamo mai il tuo indirizzo email a n
 Per fornire il servizio: le leghe di cui fai parte, con il tuo ruolo e i tuoi punti; i tuoi pick e
 come sono stati risolti; i tuoi commenti e le tue reazioni; e lo storico delle stagioni rinnovate.
 **Lo vedono solo i membri di ogni lega**, e le leghe sono private: si entra con un codice d’invito.
-Gli altri non possono vedere un tuo pick prima che inizi la sua partita.
+Gli altri non possono vedere un tuo pick prima che inizi la sua partita. **L’eccezione sono i tuoi
+pick vinti**, che possono comparire nei migliori pick di tutto Picktoria (qui sotto).
+
+### I migliori pick di tutto Picktoria
+
+Nel menu dell’app ci sono delle liste con i pick vinti di tutte le leghe: i 50 migliori di ogni
+settimana e i 100 migliori di sempre. **Le vede chiunque usi Picktoria.** Di ogni pick compaiono il
+tuo **nome visibile**, le sue selezioni, il suo moltiplicatore, i punti che ha portato, la settimana
+in cui si è deciso e se era un megapick o di una lega premium. **Non compaiono mai il nome della
+lega né il tuo indirizzo email**, né un pick perso o non ancora deciso.
+
+**Compari per impostazione predefinita —se avevi già un account quando sono arrivate queste liste,
+da quando l’app te lo dice— e lo disattivi quando vuoi** in Impostazioni → Privacy, «Comparire nei
+migliori pick»: da quel momento i tuoi pick smettono di comparire in queste liste, e
+restano nelle tue leghe. Non compaiono neanche quelli di una lega che hai lasciato né quelli di un
+account eliminato. Una terza lista, «I tuoi», con i tuoi cinque migliori di tutte le tue leghe, la
+vedi solo tu.
 
 ### Un ambiente tra amici
 
@@ -152,6 +169,7 @@ vendiamo né cediamo i tuoi dati.**
 | Personalizzare la pubblicità, e salvare o leggere informazioni sul tuo telefono a questo scopo | Il tuo consenso, che dai prima della prima pubblicità e puoi cambiare nelle Impostazioni (art. 6.1.a del GDPR e art. 22.2 della legge spagnola sui servizi della società dell’informazione, LSSI) |
 | Il pick che ottieni guardando una pubblicità | L’esecuzione del contratto: fa parte del gioco |
 | Un ambiente tra amici, la sicurezza, gli errori dell’app e le cifre delle iscrizioni | Il nostro legittimo interesse a un servizio sicuro, a una comunità che funziona e a un’iscrizione che non si blocca (art. 6.1.f) |
+| Mostrare i tuoi pick vinti nei migliori pick di tutto Picktoria | Il nostro legittimo interesse a permetterti di mostrare un pick riuscito oltre la tua lega. Compare solo ciò che la tua lega vede già, senza il nome di nessuna lega, e ti opponi disattivandolo nelle Impostazioni (art. 6.1.f) |
 
 ## 4. Con chi li condividiamo
 
@@ -181,8 +199,9 @@ Google, o sulle **clausole contrattuali tipo** della Commissione europea, che fa
 nostri contratti con Google e RevenueCat. Apple e Google consegnano le notifiche come parte dei
 sistemi del tuo telefono, con le proprie garanzie.
 
-**Gli altri membri delle tue leghe** vedono il tuo nome visibile e ciò che fai in esse, come
-spiegato al §2. Oltre a questo, non condividiamo i tuoi dati con nessuno, a meno che la legge non
+**Gli altri membri delle tue leghe** vedono il tuo nome visibile e ciò che fai in esse, e **chiunque
+usi Picktoria** i tuoi pick vinti con il tuo nome visibile nei migliori pick, a meno che tu non lo
+disattivi, come spiegato al §2. Oltre a questo, non condividiamo i tuoi dati con nessuno, a meno che la legge non
 ci obblighi.
 
 ## 5. Per quanto tempo li conserviamo
@@ -195,6 +214,7 @@ ci obblighi.
 | Ciò che hai scritto, se eliminiamo il tuo account perché hai infranto le regole | Smette di essere visibile all’istante, e lo conserviamo nascosto **fino a un anno**. I tuoi pick restano come «Utente eliminato» |
 | I commenti tolti, o messi da parte dal filtro | Nascosti, **fino a un anno** |
 | Una lega finita | Un anno dalla sua fine, poi viene eliminata con tutto ciò che contiene. Il suo admin può eliminarla prima |
+| I tuoi pick nei migliori pick di tutto Picktoria | Compaiono finché esiste la loro lega e tu ne fai parte. Smettono di comparire all’istante se lo disattivi, se lasci la lega o se elimini il tuo account |
 | Gli acquisti | **Sei anni** dall’acquisto, il tempo per cui la legge obbliga un’attività commerciale a conservare i suoi registri. Se elimini l’account, la traccia dell’acquisto resta senza la tua email né il tuo nome, anche presso RevenueCat |
 | I messaggi all’assistenza | **Un anno** da quando ci scrivi, nella base di dati e nella nostra casella di posta |
 | Il tuo identificativo per le notifiche | Finché non esci su quel dispositivo o elimini l’account |
@@ -214,6 +234,8 @@ servizio (**portabilità**).
   riesci ad aprire l’app, [picktoria.es/it/elimina-account](https://picktoria.es/it/elimina-account)
   spiega come chiedercelo.
 - **Il tuo nome visibile** si cambia nelle Impostazioni. Per cambiare indirizzo email, scrivici.
+- **Comparire nei migliori pick** si disattiva in Impostazioni → Privacy, ed è così che ti opponi:
+  i tuoi pick smettono di comparire all’istante.
 - **Le notifiche** si disattivano nelle Impostazioni o nei permessi del tuo telefono; così ritiri
   il consenso.
 - **La pubblicità personalizzata**: puoi cambiare il consenso in Impostazioni → Preferenze sulla

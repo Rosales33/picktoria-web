@@ -12,7 +12,7 @@ traducciones:
 
 # Nutzungsbedingungen von Picktoria
 
-_Stand: 15. Dezember 2026_
+_Stand: 18. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/terminos). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -34,8 +34,8 @@ Freunden, gibst Picks zu echten Spielen und Rennen ab und bekommst Punkte, wenn 
 
 **Bei Picktoria wird nicht um Geld gespielt.** Die Punkte **haben keinen Geldwert**: Sie können
 nicht gekauft, verkauft oder gegen Geld oder Preise eingetauscht und nicht an andere Personen
-übertragen werden. Sie dienen nur dazu, die Tabellen deiner Ligen zu ordnen. **Picktoria vergibt
-keinerlei Preise.**
+übertragen werden. Sie dienen nur dazu, die Tabellen deiner Ligen und die besten Picks von ganz Picktoria
+zu ordnen. **Picktoria vergibt keinerlei Preise.**
 
 Picktoria ist **mit keiner Liga, keinem Wettbewerb, keinem Verein, keinem Team, keinem Fahrer und
 keinem Verband verbunden und wird von ihnen nicht gesponsert**. Ihre Namen und Marken gehören ihren
@@ -85,6 +85,9 @@ wir uns darum bemühen.
 
 - **Sie sind privat**: Man tritt mit einem Einladungscode bei, den teilt, wer die Liga verwaltet
   (der Admin).
+- **Deine richtigen Picks können außerhalb der Liga gesehen werden**, in den besten Picks von ganz
+  Picktoria: mit deinem Anzeigenamen und nie mit dem Namen der Liga. Wenn du nicht erscheinen
+  willst, schaltest du es unter Einstellungen → Datenschutz ab.
 - **In eine kostenlose Liga passen bis zu 10 Personen** und in eine Premium-Liga bis zu 50,
   einschließlich des Admins. Ist die Liga voll, lässt der Code niemanden mehr hinein.
 - **Wer die Liga verwaltet**, konfiguriert sie, entscheidet, wer bleibt – kann ein Mitglied
@@ -121,7 +124,8 @@ uns über „Melden“ oder per E-Mail an [soporte@picktoria.es](mailto:soporte@
 antworten dir.
 
 Was du schreibst, gehört dir. Du erlaubst uns, es zu speichern und innerhalb seiner Ligen
-anzuzeigen, was nötig ist, um den Dienst zu erbringen, solange es besteht.
+anzuzeigen (deinen Anzeigenamen auch in den besten Picks von ganz Picktoria, §5), was nötig ist, um
+den Dienst zu erbringen, solange es besteht.
 
 ## 7. Das Premium
 

@@ -12,7 +12,7 @@ traducciones:
 
 # Conditions générales de Picktoria
 
-_Mis à jour le 15 décembre 2026_
+_Mis à jour le 18 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/terminos). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -36,7 +36,7 @@ raison.
 **Dans Picktoria, on ne joue pas d’argent.** Les points **n’ont aucune valeur monétaire** : ils ne
 s’achètent pas, ne se vendent pas, ne s’échangent ni contre de l’argent ni contre des lots, et ne
 se transmettent pas à une autre personne. Ils servent uniquement à établir le classement de tes
-ligues. **Picktoria n’offre aucun lot** de quelque sorte que ce soit.
+ligues et les meilleurs picks de tout Picktoria. **Picktoria n’offre aucun lot** de quelque sorte que ce soit.
 
 Picktoria **n’est ni affilié ni sponsorisé** par aucune ligue, compétition, club, équipe, pilote ni
 fédération. Leurs noms et leurs marques appartiennent à leurs propriétaires, et n’apparaissent que
@@ -83,6 +83,9 @@ même si nous faisons en sorte que ce soit le cas.
 ## 5. Les ligues
 
 - **Elles sont privées** : on y entre avec un code d’invitation partagé par leur admin.
+- **Tes picks gagnés peuvent être vus en dehors de la ligue**, dans les meilleurs picks de tout
+  Picktoria : avec ton nom affiché et jamais avec celui de la ligue. Si tu ne veux pas y apparaître,
+  désactive-le dans Paramètres → Confidentialité.
 - **Une ligue gratuite accueille jusqu’à 10 personnes**, et une ligue premium jusqu’à 50, admin
   compris. Une fois la ligue complète, le code ne laisse plus entrer personne.
 - **L’admin** configure la ligue, décide qui y reste —il peut exclure un membre et le réadmettre—
@@ -118,8 +121,9 @@ côté.
 préviens-nous avec Signaler ou en écrivant à [soporte@picktoria.es](mailto:soporte@picktoria.es) : nous l’examinerons et te
 répondrons.
 
-Ce que tu écris t’appartient. Tu nous autorises à le stocker et à l’afficher dans ses ligues, ce
-qui est nécessaire pour fournir le service, tant qu’il existe.
+Ce que tu écris t’appartient. Tu nous autorises à le stocker et à l’afficher dans ses ligues —et ton
+nom affiché, aussi dans les meilleurs picks de tout Picktoria (§5)—, ce qui est nécessaire pour
+fournir le service, tant qu’il existe.
 
 ## 7. Le premium
 

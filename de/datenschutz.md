@@ -12,7 +12,7 @@ traducciones:
 
 # Datenschutzerklärung von Picktoria
 
-_Stand: 28. November 2026_
+_Stand: 18. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/privacidad). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -23,7 +23,9 @@ welche Daten von dir wir verarbeiten, wofür, mit wem wir sie teilen, wie lange 
 wie du deine Rechte ausüben kannst.
 
 **Kurz gesagt:** Wir speichern das Minimum, damit du spielen kannst. Deine E-Mail-Adresse sieht nie
-jemand außer dir. Alles liegt auf Servern in der Europäischen Union, egal wo du bist. In der
+jemand außer dir. Deine richtigen Picks können mit deinem Anzeigenamen in den besten Picks von ganz
+Picktoria erscheinen, und wenn du das nicht willst, schaltest du es in den Einstellungen ab. Alles
+liegt auf Servern in der Europäischen Union, egal wo du bist. In der
 Handy-App gibt es Werbung von Google, die nur personalisiert wird, wenn du zustimmst. Es gibt keine
 Analysetools und keine Profile, und wir verkaufen deine Daten an niemanden. Wenn du dein Konto
 löschst, wird es sofort anonymisiert.
@@ -55,7 +57,24 @@ Um dir den Dienst zu erbringen: die Ligen, in denen du bist, mit deiner Rolle un
 deine Picks und wie sie ausgewertet wurden; deine Kommentare und Reaktionen; und die Historie der
 Saisons, die verlängert werden. **Das sehen nur die Mitglieder der jeweiligen Liga**, und die Ligen
 sind privat: Man tritt mit einem Einladungscode bei. Einen Pick von dir sehen die anderen erst, wenn
-sein Spiel beginnt.
+sein Spiel beginnt. **Die Ausnahme sind deine richtigen Picks**, die in den besten Picks von ganz
+Picktoria erscheinen können (gleich unten).
+
+### Die besten Picks von ganz Picktoria
+
+Im Menü der App gibt es Listen mit den richtigen Picks aus allen Ligen: die 50 besten jeder Woche
+und die 100 besten aller Zeiten. **Sie kann sehen, wer Picktoria nutzt.** Zu jedem Pick erscheinen
+dein **Anzeigename**, seine Auswahlen, sein Multiplikator, die Punkte, die er gebracht hat, die
+Woche, in der er sich entschieden hat, und ob er ein Megapick war oder aus einer Premium-Liga
+stammt. **Nie erscheinen der Name der Liga oder deine E-Mail-Adresse**, und auch kein falscher oder
+noch nicht entschiedener Pick.
+
+**Du erscheinst standardmäßig (wenn du schon ein Konto hattest, als diese Listen kamen, ab dem
+Moment, in dem die App es dir sagt) und kannst das jederzeit abschalten**, unter Einstellungen →
+Datenschutz, „In den besten Picks erscheinen“: Ab dann erscheinen deine Picks nicht mehr in diesen
+Listen und bleiben in deinen Ligen. Auch die Picks aus einer Liga, die du verlassen hast, oder von
+einem gelöschten Konto erscheinen nicht. Eine dritte Liste, „Deine“, mit deinen fünf besten aus all
+deinen Ligen, siehst nur du.
 
 ### Das Miteinander
 
@@ -159,6 +178,7 @@ geben sie nicht weiter.**
 | Die Werbung personalisieren und dafür Informationen auf deinem Handy speichern oder auslesen | Deine Einwilligung, die du vor der ersten Werbung gibst und in den Einstellungen änderst (Art. 6 Abs. 1 lit. a DSGVO und Art. 22 Abs. 2 des spanischen Gesetzes über die Dienste der Informationsgesellschaft, LSSI) |
 | Der Pick, den du durch eine Werbung bekommst | Die Erfüllung des Vertrags: Er ist Teil des Spiels |
 | Das Miteinander, die Sicherheit, die Fehler der App und die Zahlen der Anmeldung | Unser berechtigtes Interesse an einem sicheren Dienst, an einer funktionierenden Gemeinschaft und an einer Anmeldung, die nicht hängen bleibt (Art. 6 Abs. 1 lit. f DSGVO) |
+| Deine richtigen Picks in den besten Picks von ganz Picktoria zeigen | Unser berechtigtes Interesse daran, dass du einen richtigen Pick auch außerhalb deiner Liga zeigen kannst. Es erscheint nur, was deine Liga ohnehin sieht, ohne den Namen einer Liga, und du widersprichst, indem du es in den Einstellungen abschaltest (Art. 6 Abs. 1 lit. f DSGVO) |
 
 ## 4. Mit wem wir sie teilen
 
@@ -188,8 +208,9 @@ oder auf die **Standardvertragsklauseln** der Europäischen Kommission, die Teil
 Google und RevenueCat sind. Apple und Google stellen die Benachrichtigungen als Teil der Systeme
 deines Handys zu, mit ihren eigenen Garantien.
 
-**Die anderen Mitglieder deiner Ligen** sehen deinen Anzeigenamen und was du in ihnen tust, wie in
-§2 erklärt. Darüber hinaus teilen wir deine Daten mit niemandem, es sei denn, das Gesetz verlangt
+**Die anderen Mitglieder deiner Ligen** sehen deinen Anzeigenamen und was du in ihnen tust, und
+**wer Picktoria nutzt**, sieht deine richtigen Picks mit deinem Anzeigenamen in den besten Picks,
+wenn du es nicht abschaltest, wie in §2 erklärt. Darüber hinaus teilen wir deine Daten mit niemandem, es sei denn, das Gesetz verlangt
 es.
 
 ## 5. Wie lange wir sie speichern
@@ -202,6 +223,7 @@ es.
 | Was du geschrieben hast, wenn wir dein Konto wegen eines Regelverstoßes löschen | Es ist sofort nicht mehr sichtbar, und wir bewahren es **bis zu einem Jahr** verborgen auf. Deine Picks bleiben als „Gelöschtes Konto“ |
 | Die Kommentare, die entfernt oder vom Filter aussortiert wurden | Verborgen, **bis zu einem Jahr** |
 | Eine beendete Liga | Ein Jahr ab ihrem Ende, danach wird sie gelöscht, mit allem, was sie enthielt. Wer sie verwaltet, kann sie vorher löschen |
+| Deine Picks in den besten Picks von ganz Picktoria | Sie erscheinen, solange ihre Liga besteht und du in ihr bist. Sie erscheinen sofort nicht mehr, wenn du es abschaltest, die Liga verlässt oder dein Konto löschst |
 | Die Käufe | **Sechs Jahre** ab dem Kauf, so lange verpflichtet das Gesetz, die Belege eines Geschäfts aufzubewahren. Wenn du dein Konto löschst, bleibt die Aufzeichnung des Kaufs ohne deine E-Mail-Adresse und ohne deinen Namen erhalten, auch bei RevenueCat |
 | Die Nachrichten an den Support | **Ein Jahr** ab deiner Nachricht, in der Datenbank und in unserem Postfach |
 | Deine Benachrichtigungskennung | Bis du dich auf diesem Gerät abmeldest oder das Konto löschst |
@@ -223,6 +245,8 @@ und sie zu einem anderen Dienst mitzunehmen (**Datenübertragbarkeit**).
   bittest.
 - **Deinen Anzeigenamen** änderst du in den Einstellungen. Um deine E-Mail-Adresse zu ändern,
   schreib uns.
+- **In den besten Picks erscheinen** schaltest du unter Einstellungen → Datenschutz ab, und damit
+  widersprichst du dieser Verarbeitung: Deine Picks erscheinen sofort nicht mehr.
 - **Die Benachrichtigungen** schaltest du in den Einstellungen oder in den Berechtigungen deines
   Handys ab; damit widerrufst du die Einwilligung.
 - **Die personalisierte Werbung**: Deine Einwilligung änderst du unter Einstellungen →

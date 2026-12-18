@@ -12,7 +12,7 @@ traducciones:
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 15 de diciembre de 2026_
+_Última actualización: 18 de diciembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -30,7 +30,8 @@ haces picks sobre partidos y carreras reales y ganas puntos cuando aciertas.
 
 **En Picktoria no se juega dinero.** Los puntos **no tienen ningún valor económico**: no se compran,
 no se venden, no se cambian por dinero ni por premios y no se pueden pasar a otra persona. Sirven
-solo para ordenar las clasificaciones de tus ligas. **Picktoria no ofrece premios** de ningún tipo.
+solo para ordenar las clasificaciones de tus ligas y los mejores picks de todo Picktoria.
+**Picktoria no ofrece premios** de ningún tipo.
 
 Picktoria **no está afiliado ni patrocinado** por ninguna liga, competición, club, equipo, piloto
 ni federación. Sus nombres y marcas son de sus titulares, y aparecen solo para identificar los
@@ -75,6 +76,9 @@ intentamos que sea así.
 ## 5. Las ligas
 
 - **Son privadas**: se entra con un código de invitación que comparte su administrador.
+- **Tus picks acertados pueden verse fuera de la liga**, en los mejores picks de todo Picktoria:
+  con tu nombre visible y nunca con el de la liga. Si no quieres salir, lo apagas en Ajustes →
+  Privacidad.
 - **Caben hasta 10 personas** en una liga gratis y hasta 50 en una premium, el administrador
   incluido. Con la liga llena, el código no deja entrar a nadie más.
 - **El administrador** configura la liga, decide quién se queda —puede expulsar a un miembro y
@@ -108,8 +112,9 @@ Quien decide es siempre una persona; el filtro solo aparta texto.
 **Si ves algo ilegal** en Picktoria, aunque no seas de esa liga, avísanos desde Denunciar o
 escribiendo a [soporte@picktoria.es](mailto:soporte@picktoria.es): lo miramos y te contestamos.
 
-Lo que escribes es tuyo. Nos das permiso para guardarlo y mostrarlo dentro de sus ligas, que es lo
-que hace falta para prestar el servicio, mientras exista.
+Lo que escribes es tuyo. Nos das permiso para guardarlo y mostrarlo dentro de sus ligas —y tu nombre
+visible, también en los mejores picks de todo Picktoria (§5)—, que es lo que hace falta para prestar
+el servicio, mientras exista.
 
 ## 7. El premium
 

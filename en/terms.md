@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Terms and Conditions
 
-_Last updated: 15 December 2026_
+_Last updated: 18 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/terminos). If the two ever
 say different things, the one more favourable to you applies._
@@ -33,7 +33,8 @@ make picks on real matches and races, and earn points when you get them right.
 
 **No money is played for in Picktoria.** Points **have no monetary value**: they can't be bought,
 sold, exchanged for money or for prizes, or passed on to another person. They only serve to order
-the standings of your leagues. **Picktoria offers no prizes** of any kind.
+the standings of your leagues and Picktoria's best picks. **Picktoria offers no prizes** of any
+kind.
 
 Picktoria **is not affiliated with or sponsored by** any league, competition, club, team, driver
 or federation. Their names and trademarks belong to their owners, and appear only to identify the
@@ -78,6 +79,9 @@ although we try to make it so.
 ## 5. Leagues
 
 - **They're private**: you join with an invite code shared by their admin.
+- **Your winning picks can be seen outside the league**, in Picktoria's best picks: with your
+  display name and never with the league's. If you'd rather not appear, turn it off in Settings →
+  Privacy.
 - **Up to 10 people fit** in a free league and up to 50 in a premium one, the admin included. Once
   the league is full, the code doesn't let anyone else in.
 - **The admin** sets the league up, decides who stays —they can ban a member and readmit them— and
@@ -110,8 +114,9 @@ filter only sets text aside.
 **If you see something illegal** in Picktoria, even if you're not in that league, tell us with
 Report or by writing to [soporte@picktoria.es](mailto:soporte@picktoria.es): we'll look into it and get back to you.
 
-What you write is yours. You give us permission to store it and show it within its leagues, which
-is what's needed to provide the service, for as long as it exists.
+What you write is yours. You give us permission to store it and show it within its leagues —and
+your display name, also in Picktoria's best picks (§5)— which is what's needed to provide the
+service, for as long as it exists.
 
 ## 7. Premium
 

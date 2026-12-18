@@ -12,14 +12,15 @@ traducciones:
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 28 de noviembre de 2026_
+_Última actualización: 18 de diciembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
 qué, con quién los compartimos, cuánto tiempo los guardamos y cómo puedes ejercer tus derechos.
 
 **En corto:** guardamos lo mínimo para que puedas jugar. Tu correo no lo ve nunca nadie más que tú.
-Todo vive en servidores de la Unión Europea, estés donde estés. En la app del móvil hay anuncios de
+Tus picks acertados pueden salir con tu nombre visible en los mejores picks de todo Picktoria, y si
+no quieres, lo apagas en Ajustes. Todo vive en servidores de la Unión Europea, estés donde estés. En la app del móvil hay anuncios de
 Google, que solo se personalizan si aceptas. No hay herramientas de analítica ni perfiles, y no vendemos tus datos a
 nadie. Si eliminas tu cuenta, se anonimiza en el momento.
 
@@ -48,7 +49,22 @@ tu nombre visible; **tu correo no se lo enseñamos a nadie**.
 Para prestarte el servicio: las ligas a las que perteneces, con tu papel y tus puntos; tus picks y
 cómo se resolvieron; tus comentarios y reacciones; y el histórico de las temporadas que se
 renuevan. **Esto solo lo ven los miembros de cada liga**, que son privadas: se entra con un código
-de invitación. Un pick tuyo no lo ven los demás hasta que empieza su partido.
+de invitación. Un pick tuyo no lo ven los demás hasta que empieza su partido. **La excepción son tus
+picks acertados**, que pueden salir en los mejores picks de todo Picktoria (justo abajo).
+
+### Los mejores picks de todo Picktoria
+
+En el menú de la app hay unas listas con los picks acertados de todas las ligas: los 50 mejores de
+cada semana y los 100 mejores de siempre. **Las ve cualquiera que use Picktoria.** De cada pick
+salen tu **nombre visible**, sus selecciones, su cuota, los puntos que ganó, la semana en que se
+decidió y si era un megapick o de una liga premium. **Nunca salen el nombre de la liga ni tu
+correo**, ni un pick fallado o que aún no se haya decidido.
+
+**Sales por defecto —si ya tenías cuenta cuando llegaron estas listas, desde que la app te lo
+cuenta—, y lo apagas cuando quieras** en Ajustes → Privacidad, «Salir en los mejores picks»: desde
+ese momento tus picks dejan de salir en estas listas, y siguen en tus ligas. Tampoco
+salen los de una liga que dejaste ni los de una cuenta eliminada. Una tercera lista, «Los tuyos»,
+con tus cinco mejores de todas tus ligas, solo la ves tú.
 
 ### La convivencia
 
@@ -144,6 +160,7 @@ datos.**
 | Personalizar los anuncios, y guardar o leer información en tu móvil para ello | Tu consentimiento, que das antes del primer anuncio y cambias en Ajustes (art. 6.1.a del RGPD y art. 22.2 de la Ley de Servicios de la Sociedad de la Información) |
 | El pick que ganas viendo un anuncio | La ejecución del contrato: es parte del juego |
 | La convivencia, la seguridad, los errores de la app y las cifras del alta | Nuestro interés legítimo en un servicio seguro, en una comunidad que funcione y en un alta que no se atasque (art. 6.1.f) |
+| Enseñar tus picks acertados en los mejores picks de todo Picktoria | Nuestro interés legítimo en que puedas presumir de un acierto más allá de tu liga. Solo sale lo que ya ven los de tu liga, sin el nombre de ninguna, y te opones apagándolo en Ajustes (art. 6.1.f) |
 
 ## 4. Con quién los compartimos
 
@@ -173,8 +190,9 @@ anuncios** (§2), según su política de privacidad
 Google y RevenueCat. Apple y Google entregan los avisos como parte de los sistemas de tu móvil, con
 sus propias garantías.
 
-**Los demás miembros de tus ligas** ven tu nombre visible y lo que haces dentro de ellas, tal como
-se explica en el §2. Fuera de eso, no compartimos tus datos con nadie, salvo que nos lo exija la
+**Los demás miembros de tus ligas** ven tu nombre visible y lo que haces dentro de ellas, y
+**cualquiera que use Picktoria**, tus picks acertados con tu nombre visible en los mejores picks si
+no lo apagas, tal como se explica en el §2. Fuera de eso, no compartimos tus datos con nadie, salvo que nos lo exija la
 ley.
 
 ## 5. Cuánto tiempo los guardamos
@@ -187,6 +205,7 @@ ley.
 | Lo que escribiste, si eliminamos tu cuenta por incumplir las normas | Deja de verse en el momento, y lo guardamos oculto **hasta un año**. Tus picks se quedan como «Usuario eliminado» |
 | Los comentarios retirados o apartados por el filtro | Ocultos, **hasta un año** |
 | Una liga terminada | Un año desde que termina, y después se borra, con todo lo que había dentro. Su administrador puede borrarla antes |
+| Tus picks en los mejores picks de todo Picktoria | Salen mientras exista su liga y sigas en ella. Dejan de salir en el momento si lo apagas, si sales de la liga o si eliminas tu cuenta |
 | Las compras | **Seis años** desde la compra, que es lo que la ley obliga a conservar los justificantes de un negocio. Si eliminas tu cuenta, el registro de la compra se queda sin tu correo ni tu nombre, también en RevenueCat |
 | Los mensajes a Soporte | **Un año** desde que nos escribes, en la base de datos y en nuestro buzón |
 | Tu identificador de avisos | Hasta que cierres sesión en ese dispositivo o elimines la cuenta |
@@ -205,6 +224,8 @@ Puedes pedirnos en cualquier momento **acceder** a tus datos, **rectificarlos**,
   abrir la app, en [picktoria.es/borrar-cuenta](https://picktoria.es/borrar-cuenta) te explicamos
   cómo pedírnoslo.
 - **Tu nombre visible** lo cambias desde Ajustes. Para cambiar tu correo, escríbenos.
+- **Salir en los mejores picks** lo apagas en Ajustes → Privacidad, y con eso te opones a ese
+  tratamiento: tus picks dejan de salir en el momento.
 - **Los avisos** los apagas desde Ajustes o desde los permisos de tu móvil; con eso retiras el
   consentimiento.
 - **Los anuncios personalizados**: cambias tu consentimiento en Ajustes → Preferencias de

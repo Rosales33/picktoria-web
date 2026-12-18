@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Privacy Policy
 
-_Last updated: 28 November 2026_
+_Last updated: 18 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -22,7 +22,8 @@ leagues and with points that are worth no money. This policy explains which of y
 process, why, who we share it with, how long we keep it and how you can exercise your rights.
 
 **In short:** we keep the minimum you need to play. Nobody but you ever sees your email address.
-Everything lives on servers in the European Union, wherever you are. The mobile app shows ads from
+Your winning picks may appear with your display name in Picktoria's best picks, and if you'd rather
+they didn't, you can turn that off in Settings. Everything lives on servers in the European Union, wherever you are. The mobile app shows ads from
 Google, which are only personalised if you agree. There are no analytics tools and no profiling, and we
 don't sell your data to anyone. If you delete your account, it is anonymised on the spot.
 
@@ -51,7 +52,22 @@ see your display name; **we never show your email address to anyone**.
 To provide the service: the leagues you belong to, with your role and your points; your picks and
 how they were resolved; your comments and reactions; and the history of the seasons that are
 renewed. **Only the members of each league see this**, and leagues are private: you join with an
-invite code. The others can't see a pick of yours until its match starts.
+invite code. The others can't see a pick of yours until its match starts. **The exception is your
+winning picks**, which may appear in Picktoria's best picks (just below).
+
+### Picktoria's best picks
+
+In the app's menu there are lists of winning picks from every league: the 50 best of each week and
+the 100 best of all time. **Anyone who uses Picktoria can see them.** For each pick they show your
+**display name**, its selections, its multiplier, the points it earned, the week it was decided in
+and whether it was a megapick or from a premium league. **They never show the league's name or your
+email address**, nor any pick that missed or hasn't been decided yet.
+
+**You appear by default —if you already had an account when these lists arrived, from when the app
+tells you about them— and you can turn it off whenever you like** in Settings → Privacy, "Appear in
+best picks": from then on your picks stop appearing in these lists, and they stay in your
+leagues. Picks from a league you've left, or from a deleted account, don't appear either. A third
+list, "Yours", with your five best from all your leagues, is only visible to you.
 
 ### Keeping things friendly
 
@@ -145,6 +161,7 @@ your data.**
 | Personalising ads, and storing or reading information on your phone for that purpose | Your consent, which you give before the first ad and can change in Settings (Art. 6(1)(a) GDPR and Art. 22(2) of the Spanish Information Society Services Act) |
 | The pick you earn by watching an ad | Performance of the contract: it's part of the game |
 | Keeping things friendly, security, app errors and the signup figures | Our legitimate interest in a safe service, a community that works and a signup that doesn't get stuck (Art. 6(1)(f)) |
+| Showing your winning picks in Picktoria's best picks | Our legitimate interest in letting you show off a winning pick beyond your league. Only what your league already sees is shown, without the name of any league, and you object by turning it off in Settings (Art. 6(1)(f)) |
 
 ## 4. Who we share it with
 
@@ -172,8 +189,9 @@ Data Privacy Framework**, which Expo, GitHub and Google have joined, or on the E
 **standard contractual clauses**, which are part of our contracts with Google and RevenueCat.
 Apple and Google deliver notifications as part of your phone's systems, with their own safeguards.
 
-**The other members of your leagues** see your display name and what you do in them, as explained
-in §2. Beyond that, we don't share your data with anyone unless the law requires us to.
+**The other members of your leagues** see your display name and what you do in them, and **anyone
+who uses Picktoria** sees your winning picks with your display name in the best picks unless you
+turn that off, as explained in §2. Beyond that, we don't share your data with anyone unless the law requires us to.
 
 ## 5. How long we keep it
 
@@ -185,6 +203,7 @@ in §2. Beyond that, we don't share your data with anyone unless the law require
 | What you wrote, if we delete your account for breaking the rules | It stops being visible on the spot, and we keep it hidden **for up to a year**. Your picks stay as "Deleted user" |
 | Comments removed, or set aside by the filter | Hidden, **for up to a year** |
 | A finished league | One year from when it ends, and then it's deleted with everything in it. Its admin can delete it sooner |
+| Your picks in Picktoria's best picks | They appear as long as their league exists and you're still in it. They stop appearing on the spot if you turn it off, leave the league or delete your account |
 | Purchases | **Six years** from the purchase, which is how long the law requires a business to keep its records. If you delete your account, the record of the purchase stays without your email or your name, at RevenueCat too |
 | Messages to Support | **One year** from when you write to us, in the database and in our mailbox |
 | Your notification identifier | Until you sign out on that device or delete your account |
@@ -203,6 +222,8 @@ processing or **restrict** it, and to take it to another service (**portability*
   you can't open the app, [picktoria.es/en/delete-account](https://picktoria.es/en/delete-account)
   explains how to ask us.
 - **Your display name** can be changed in Settings. To change your email address, write to us.
+- **Appearing in best picks** can be turned off in Settings → Privacy, and that is how you object
+  to it: your picks stop appearing on the spot.
 - **Notifications** can be turned off in Settings or in your phone's permissions; doing so
   withdraws your consent.
 - **Personalised ads**: you can change your consent in Settings → Ad preferences.

@@ -12,7 +12,7 @@ traducciones:
 
 # Politique de confidentialité de Picktoria
 
-_Mis à jour le 28 novembre 2026_
+_Mis à jour le 18 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/privacidad). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -23,7 +23,9 @@ concernant nous traitons, pourquoi, avec qui nous les partageons, combien de tem
 et comment exercer tes droits.
 
 **En bref :** nous gardons le minimum nécessaire pour jouer. Personne d’autre que toi ne voit
-jamais ton adresse e-mail. Tout est hébergé sur des serveurs situés dans l’Union européenne, où que
+jamais ton adresse e-mail. Tes picks gagnés peuvent apparaître avec ton nom affiché dans les
+meilleurs picks de tout Picktoria, et si tu ne le veux pas, tu le désactives dans les Paramètres.
+Tout est hébergé sur des serveurs situés dans l’Union européenne, où que
 tu sois. L’app mobile affiche des publicités de Google, qui ne sont personnalisées que si tu
 l’acceptes. Il n’y a ni outil d’analyse ni profilage, et nous ne vendons tes données à personne. Si
 tu supprimes ton compte, il est anonymisé immédiatement.
@@ -54,7 +56,24 @@ Pour fournir le service : les ligues dont tu fais partie, avec ton rôle et tes
 et la façon dont ils ont été résolus ; tes commentaires et tes réactions ; et l’historique des
 saisons renouvelées. **Seuls les membres de chaque ligue voient tout cela**, et les ligues sont
 privées : on y entre avec un code d’invitation. Les autres ne peuvent pas voir un de tes picks
-avant le début de son match.
+avant le début de son match. **L’exception, ce sont tes picks gagnés**, qui peuvent apparaître dans
+les meilleurs picks de tout Picktoria (juste en dessous).
+
+### Les meilleurs picks de tout Picktoria
+
+Dans le menu de l’app, il y a des listes avec les picks gagnés de toutes les ligues : les 50
+meilleurs de chaque semaine et les 100 meilleurs de tous les temps. **Tous ceux qui utilisent
+Picktoria peuvent les voir.** Pour chaque pick, on y voit ton **nom affiché**, ses sélections, son
+multiplicateur, les points qu’il a rapportés, la semaine où il s’est décidé et s’il s’agissait d’un
+megapick ou d’une ligue premium. **On n’y voit jamais le nom de la ligue ni ton adresse e-mail**, ni
+un pick perdu ou pas encore décidé.
+
+**Tu y apparais par défaut —si tu avais déjà un compte à l’arrivée de ces listes, dès que l’app te
+l’a dit— et tu peux le désactiver quand tu veux** dans Paramètres → Confidentialité, « Apparaître
+dans les meilleurs picks » : à partir de ce moment, tes picks
+n’apparaissent plus dans ces listes, et ils restent dans tes ligues. Ceux d’une ligue que tu as
+quittée ou d’un compte supprimé n’y apparaissent pas non plus. Une troisième liste, « Les tiens »,
+avec tes cinq meilleurs de toutes tes ligues, n’est visible que par toi.
 
 ### Garder une bonne ambiance
 
@@ -155,6 +174,7 @@ personne en particulier. Les multiplicateurs sont calculés à partir des matchs
 | Personnaliser les publicités, et stocker ou lire des informations sur ton téléphone dans ce but | Ton consentement, que tu donnes avant la première publicité et que tu peux modifier dans les Paramètres (art. 6.1.a du RGPD et art. 22.2 de la loi espagnole sur les services de la société de l’information, LSSI) |
 | Le pick que tu obtiens en regardant une publicité | L’exécution du contrat : il fait partie du jeu |
 | Garder une bonne ambiance, la sécurité, les erreurs de l’app et les chiffres d’inscription | Notre intérêt légitime à avoir un service sûr, une communauté qui fonctionne et une inscription qui ne bloque pas (art. 6.1.f) |
+| Afficher tes picks gagnés dans les meilleurs picks de tout Picktoria | Notre intérêt légitime à te permettre de montrer un pick réussi au-delà de ta ligue. Seul ce que ta ligue voit déjà apparaît, sans le nom d’aucune ligue, et tu t’y opposes en le désactivant dans les Paramètres (art. 6.1.f) |
 
 ## 4. Avec qui nous les partageons
 
@@ -184,8 +204,9 @@ Google, ou sur les **clauses contractuelles types** de la Commission européenne
 nos contrats avec Google et RevenueCat. Apple et Google remettent les notifications dans le cadre
 des systèmes de ton téléphone, avec leurs propres garanties.
 
-**Les autres membres de tes ligues** voient ton nom affiché et ce que tu y fais, comme expliqué au
-§2. Au-delà, nous ne partageons tes données avec personne, sauf si la loi nous y oblige.
+**Les autres membres de tes ligues** voient ton nom affiché et ce que tu y fais, et **tous ceux qui
+utilisent Picktoria**, tes picks gagnés avec ton nom affiché dans les meilleurs picks, sauf si tu le
+désactives, comme expliqué au §2. Au-delà, nous ne partageons tes données avec personne, sauf si la loi nous y oblige.
 
 ## 5. Combien de temps nous les gardons
 
@@ -197,6 +218,7 @@ des systèmes de ton téléphone, avec leurs propres garanties.
 | Ce que tu as écrit, si nous supprimons ton compte pour avoir enfreint les règles | Cela cesse immédiatement d’être visible, et nous le gardons caché **jusqu’à un an**. Tes picks restent comme « Utilisateur supprimé » |
 | Les commentaires retirés, ou mis de côté par le filtre | Cachés, **jusqu’à un an** |
 | Une ligue terminée | Un an à partir de sa fin, puis elle est supprimée avec tout son contenu. Son admin peut la supprimer avant |
+| Tes picks dans les meilleurs picks de tout Picktoria | Ils apparaissent tant que leur ligue existe et que tu en fais partie. Ils n’apparaissent plus, immédiatement, si tu le désactives, si tu quittes la ligue ou si tu supprimes ton compte |
 | Les achats | **Six ans** à partir de l’achat, la durée pendant laquelle la loi oblige une activité commerciale à garder ses registres. Si tu supprimes ton compte, la trace de l’achat reste sans ton e-mail ni ton nom, chez RevenueCat aussi |
 | Les messages à l’assistance | **Un an** à partir du moment où tu nous écris, dans la base de données et dans notre boîte mail |
 | Ton identifiant de notification | Jusqu’à ce que tu te déconnectes sur cet appareil ou que tu supprimes ton compte |
@@ -216,6 +238,8 @@ autre service (**portabilité**).
   tu ne peux pas ouvrir l’app, [picktoria.es/fr/supprimer-compte](https://picktoria.es/fr/supprimer-compte)
   explique comment nous le demander.
 - **Ton nom affiché** se modifie dans les Paramètres. Pour changer d’adresse e-mail, écris-nous.
+- **Apparaître dans les meilleurs picks** se désactive dans Paramètres → Confidentialité, et c’est
+  ainsi que tu t’y opposes : tes picks n’apparaissent plus, immédiatement.
 - **Les notifications** se désactivent dans les Paramètres ou dans les autorisations de ton
   téléphone ; cela retire ton consentement.
 - **Les publicités personnalisées** : tu peux modifier ton consentement dans Paramètres →
