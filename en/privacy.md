@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Privacy Policy
 
-_Last updated: 18 December 2026_
+_Last updated: 20 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -63,8 +63,8 @@ the 100 best of all time. **Anyone who uses Picktoria can see them.** For each p
 and whether it was a megapick or from a premium league. **They never show the league's name or your
 email address**, nor any pick that missed or hasn't been decided yet.
 
-**You appear by default —if you already had an account when these lists arrived, from when the app
-tells you about them— and you can turn it off whenever you like** in Settings → Privacy, "Appear in
+**You don't appear until the app tells you about them**, and you can say no right there. **After
+that, you can turn it off whenever you like** in Settings → Privacy, "Appear in
 best picks": from then on your picks stop appearing in these lists, and they stay in your
 leagues. Picks from a league you've left, or from a deleted account, don't appear either. A third
 list, "Yours", with your five best from all your leagues, is only visible to you.

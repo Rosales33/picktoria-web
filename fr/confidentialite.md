@@ -12,7 +12,7 @@ traducciones:
 
 # Politique de confidentialité de Picktoria
 
-_Mis à jour le 18 décembre 2026_
+_Mis à jour le 20 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/privacidad). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -68,8 +68,8 @@ multiplicateur, les points qu’il a rapportés, la semaine où il s’est déci
 megapick ou d’une ligue premium. **On n’y voit jamais le nom de la ligue ni ton adresse e-mail**, ni
 un pick perdu ou pas encore décidé.
 
-**Tu y apparais par défaut —si tu avais déjà un compte à l’arrivée de ces listes, dès que l’app te
-l’a dit— et tu peux le désactiver quand tu veux** dans Paramètres → Confidentialité, « Apparaître
+**Tu n’y apparais pas tant que l’app ne te l’a pas dit**, et tu peux dire non à ce moment-là.
+**Ensuite, tu peux le désactiver quand tu veux** dans Paramètres → Confidentialité, « Apparaître
 dans les meilleurs picks » : à partir de ce moment, tes picks
 n’apparaissent plus dans ces listes, et ils restent dans tes ligues. Ceux d’une ligue que tu as
 quittée ou d’un compte supprimé n’y apparaissent pas non plus. Une troisième liste, « Les tiens »,

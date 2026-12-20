@@ -12,7 +12,7 @@ traducciones:
 
 # Datenschutzerklärung von Picktoria
 
-_Stand: 18. Dezember 2026_
+_Stand: 20. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/privacidad). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -69,8 +69,8 @@ Woche, in der er sich entschieden hat, und ob er ein Megapick war oder aus einer
 stammt. **Nie erscheinen der Name der Liga oder deine E-Mail-Adresse**, und auch kein falscher oder
 noch nicht entschiedener Pick.
 
-**Du erscheinst standardmäßig (wenn du schon ein Konto hattest, als diese Listen kamen, ab dem
-Moment, in dem die App es dir sagt) und kannst das jederzeit abschalten**, unter Einstellungen →
+**Du erscheinst erst, wenn die App es dir gesagt hat**, und kannst in dem Moment Nein sagen.
+**Danach kannst du es jederzeit abschalten**, unter Einstellungen →
 Datenschutz, „In den besten Picks erscheinen“: Ab dann erscheinen deine Picks nicht mehr in diesen
 Listen und bleiben in deinen Ligen. Auch die Picks aus einer Liga, die du verlassen hast, oder von
 einem gelöschten Konto erscheinen nicht. Eine dritte Liste, „Deine“, mit deinen fünf besten aus all

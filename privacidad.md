@@ -12,7 +12,7 @@ traducciones:
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 18 de diciembre de 2026_
+_Última actualización: 20 de diciembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -60,8 +60,8 @@ salen tu **nombre visible**, sus selecciones, su cuota, los puntos que ganó, la
 decidió y si era un megapick o de una liga premium. **Nunca salen el nombre de la liga ni tu
 correo**, ni un pick fallado o que aún no se haya decidido.
 
-**Sales por defecto —si ya tenías cuenta cuando llegaron estas listas, desde que la app te lo
-cuenta—, y lo apagas cuando quieras** en Ajustes → Privacidad, «Salir en los mejores picks»: desde
+**No sales hasta que la app te lo cuenta**, y en ese aviso puedes decir que no. **Después lo
+apagas cuando quieras** en Ajustes → Privacidad, «Salir en los mejores picks»: desde
 ese momento tus picks dejan de salir en estas listas, y siguen en tus ligas. Tampoco
 salen los de una liga que dejaste ni los de una cuenta eliminada. Una tercera lista, «Los tuyos»,
 con tus cinco mejores de todas tus ligas, solo la ves tú.

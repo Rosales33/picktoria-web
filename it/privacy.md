@@ -12,7 +12,7 @@ traducciones:
 
 # Informativa sulla privacy di Picktoria
 
-_Aggiornata il 18 dicembre 2026_
+_Aggiornata il 20 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/privacidad). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -65,8 +65,8 @@ tuo **nome visibile**, le sue selezioni, il suo moltiplicatore, i punti che ha p
 in cui si è deciso e se era un megapick o di una lega premium. **Non compaiono mai il nome della
 lega né il tuo indirizzo email**, né un pick perso o non ancora deciso.
 
-**Compari per impostazione predefinita —se avevi già un account quando sono arrivate queste liste,
-da quando l’app te lo dice— e lo disattivi quando vuoi** in Impostazioni → Privacy, «Comparire nei
+**Non compari finché l’app non te lo dice**, e in quel momento puoi dire di no. **Poi lo
+disattivi quando vuoi** in Impostazioni → Privacy, «Comparire nei
 migliori pick»: da quel momento i tuoi pick smettono di comparire in queste liste, e
 restano nelle tue leghe. Non compaiono neanche quelli di una lega che hai lasciato né quelli di un
 account eliminato. Una terza lista, «I tuoi», con i tuoi cinque migliori di tutte le tue leghe, la
