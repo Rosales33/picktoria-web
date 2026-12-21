@@ -12,7 +12,7 @@ traducciones:
 
 # Nutzungsbedingungen von Picktoria
 
-_Stand: 18. Dezember 2026_
+_Stand: 21. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/terminos). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -93,8 +93,9 @@ wir uns darum bemühen.
 - **Wer die Liga verwaltet**, konfiguriert sie, entscheidet, wer bleibt – kann ein Mitglied
   ausschließen und wieder aufnehmen – und kann sie löschen. Dauer und Wochenbeginn lassen sich nach
   dem Erstellen nicht mehr ändern.
-- **Wenn sie endet**, sieht sie nur noch, wer sie verwaltet, und kann sie in den folgenden 15 Tagen
-  für eine neue Saison verlängern und dabei die Historie behalten.
+- **Wenn sie endet**, sehen ihre Mitglieder sie weiter, ohne darin zu spielen, bis sie gelöscht
+  wird, und wer sie verwaltet, kann sie in den folgenden 15 Tagen für eine neue Saison verlängern
+  und dabei die Historie behalten.
 - **Eine beendete Liga wird ein Jahr** nach ihrem Ende gelöscht, mit allem, was sie enthielt.
 - **Wenn die letzte verbliebene Person austritt**, wird die Liga sofort gelöscht, mit allem, was
   sie enthielt, und ihr Code funktioniert nicht mehr.

@@ -12,7 +12,7 @@ traducciones:
 
 # Conditions générales de Picktoria
 
-_Mis à jour le 18 décembre 2026_
+_Mis à jour le 21 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/terminos). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -91,8 +91,9 @@ même si nous faisons en sorte que ce soit le cas.
 - **L’admin** configure la ligue, décide qui y reste —il peut exclure un membre et le réadmettre—
   et peut la supprimer. La durée et le début de semaine ne peuvent plus être modifiés après la
   création.
-- **Quand elle se termine**, seul son admin peut la voir, et il peut la renouveler pour une nouvelle
-  saison en gardant son historique, pendant les 15 jours qui suivent.
+- **Quand elle se termine**, ses membres peuvent toujours la voir, sans y jouer, jusqu’à sa
+  suppression, et son admin peut la renouveler pour une nouvelle saison en gardant son historique,
+  pendant les 15 jours qui suivent.
 - **Une ligue terminée est supprimée un an** après sa fin, avec tout son contenu.
 - **Si la dernière personne qui y reste la quitte**, la ligue est supprimée à ce moment-là, avec
   tout son contenu, et son code cesse de fonctionner.

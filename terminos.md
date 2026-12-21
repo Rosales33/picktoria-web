@@ -12,7 +12,7 @@ traducciones:
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 18 de diciembre de 2026_
+_Última actualización: 21 de diciembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -84,8 +84,9 @@ intentamos que sea así.
 - **El administrador** configura la liga, decide quién se queda —puede expulsar a un miembro y
   volver a admitirlo— y puede borrarla. La duración y el inicio de semana no se cambian una vez
   creada.
-- **Al terminar**, solo la ve su administrador, que puede renovarla para una temporada nueva
-  conservando el histórico, durante los 15 días siguientes.
+- **Al terminar**, sus miembros la siguen viendo, sin poder jugar en ella, hasta que se borra, y su
+  administrador puede renovarla para una temporada nueva conservando el histórico, durante los 15
+  días siguientes.
 - **Una liga terminada se borra al año** de terminar, con todo lo que había dentro.
 - **Si sale la última persona que quedaba**, la liga se borra en ese momento, con todo lo que había
   dentro, y su código deja de funcionar.

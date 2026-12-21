@@ -12,7 +12,7 @@ traducciones:
 
 # Termini e condizioni di Picktoria
 
-_Aggiornati il 18 dicembre 2026_
+_Aggiornati il 21 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/terminos). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -89,8 +89,9 @@ facciamo in modo che sia così.
   volta piena la lega, il codice non fa entrare nessun altro.
 - **L’admin** configura la lega, decide chi resta —può espellere un membro e riammetterlo— e può
   eliminarla. La durata e l’inizio settimana non si possono cambiare dopo averla creata.
-- **Quando finisce**, la vede solo il suo admin, che può rinnovarla per una nuova stagione
-  mantenendo lo storico, nei 15 giorni successivi.
+- **Quando finisce**, i suoi membri continuano a vederla, senza poterci giocare, finché non viene
+  eliminata, e il suo admin può rinnovarla per una nuova stagione mantenendo lo storico, nei 15
+  giorni successivi.
 - **Una lega finita viene eliminata un anno** dopo la sua fine, con tutto ciò che contiene.
 - **Se esce l’ultima persona rimasta**, la lega viene eliminata in quel momento, con tutto ciò che
   contiene, e il suo codice smette di funzionare.

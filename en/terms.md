@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Terms and Conditions
 
-_Last updated: 18 December 2026_
+_Last updated: 21 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/terminos). If the two ever
 say different things, the one more favourable to you applies._
@@ -86,8 +86,8 @@ although we try to make it so.
   the league is full, the code doesn't let anyone else in.
 - **The admin** sets the league up, decides who stays —they can ban a member and readmit them— and
   can delete it. The duration and the week start can't be changed once it's created.
-- **When it ends**, only its admin can see it, and they can renew it for a new season keeping its
-  history, during the following 15 days.
+- **When it ends**, its members can still see it, without playing in it, until it is deleted, and
+  its admin can renew it for a new season keeping its history, during the following 15 days.
 - **A finished league is deleted one year** after it ends, with everything in it.
 - **If the last person left in it leaves**, the league is deleted right then, with everything in
   it, and its code stops working.
