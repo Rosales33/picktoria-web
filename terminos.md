@@ -12,7 +12,7 @@ traducciones:
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 25 de diciembre de 2026_
+_Última actualización: 26 de diciembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -55,15 +55,18 @@ Las reglas se explican dentro de la app. Lo esencial:
 - **Los picks se resuelven con los resultados reales**, que nos da un proveedor de datos
   deportivos. Si un resultado nos llega mal y lo resolvemos mal, **podemos corregirlo**, puntos
   incluidos.
-- **Si un partido se aplaza o se cancela**, su pick se anula y no te cuesta nada. En una
-  combinada, se anula esa selección y puedes sustituirla o dejar la combinada como está.
+- **Si un partido se aplaza, se cancela, o se suspende y no sigue ese mismo día**, su pick se anula
+  y no te cuesta nada, aunque se acabe después. En una combinada, se anula esa selección y puedes
+  sustituirla o dejar la combinada como está.
 - **Lo que depende de un jugador cuenta si empieza el partido**. Si empieza en el banquillo, se
   anula, igual que un aplazamiento, aunque salga después. Si es titular y le cambian, cuenta
   también lo que haga quien entra por él: «marca» acierta si marca él o su sustituto, y «no
-  marca», si no marca ninguno.
+  marca», si no marca ninguno. «Ve tarjeta» acierta con una amarilla o con una roja.
 - **Cada liga tiene un número de picks por semana.** Si te quedas sin ellos, en la app del móvil
   puedes ver un anuncio hasta el final y jugar **uno más esa semana en esa liga**. No se acumula de
   una semana a otra.
+- **No puedes tener dos picks iguales a la vez en una liga**, con las mismas selecciones. Con una de
+  más o de menos, ya es otro.
 - **En una liga premium, uno de tus picks de cada semana puede ser tu megapick**: cuenta el doble,
   lo que suma si aciertas y lo que resta si fallas. Se elige antes de que empiece su primer partido
   y es definitivo: no se quita, no se pasa a otro pick, y ese pick ya no se puede editar ni
@@ -88,8 +91,9 @@ intentamos que sea así.
   administrador puede renovarla para una temporada nueva conservando el histórico, durante los 15
   días siguientes.
 - **Una liga terminada se borra al año** de terminar, con todo lo que había dentro.
-- **Si sale la última persona que quedaba**, la liga se borra en ese momento, con todo lo que había
-  dentro, y su código deja de funcionar.
+- **Si sale la última persona que quedaba**, la liga se queda vacía y su código deja de funcionar. A
+  los 30 días se borra, con todo lo que había dentro. Hasta entonces, quien salió puede pedirnos
+  desde Soporte que se la devolvamos.
 
 ## 6. Normas de convivencia
 
@@ -99,13 +103,13 @@ visible ni nombre de liga:
 - insultar, acosar o amenazar a nadie;
 - contenido sexual, violento, discriminatorio o ilegal;
 - publicar datos personales de otra persona;
-- hacerse pasar por otra persona;
+- hacerse pasar por otra persona, o por Picktoria;
 - el spam y la publicidad.
 
 **Cómo se hacen cumplir**: un filtro de palabras aparta lo más evidente; cualquiera puede
 **denunciar** a otra persona de su liga, o un comentario suyo —sin que se sepa quién denuncia—, y
 **bloquear** a otra persona para dejar de ver lo que escribe. El administrador de cada liga decide sobre sus miembros.
-Y por encima, Picktoria puede **retirar contenido**, **cambiar un nombre ofensivo** y **eliminar una
+Y por encima, Picktoria puede **retirar contenido**, **cambiar un nombre** y **eliminar una
 cuenta** que incumpla estas normas: lo que había escrito deja de verse, y sus picks se quedan en
 sus ligas como «Usuario eliminado» para que las clasificaciones de los demás sigan cuadrando.
 Quien decide es siempre una persona; el filtro solo aparta texto. **A quien se lo hacemos le
@@ -125,6 +129,8 @@ el servicio, mientras exista.
   exactamente se explica en la app antes de pagar.
 - **Se paga una sola vez por la duración de la liga** —3, 6 o 12 meses— y dura lo que dura ella.
   **No se renueva solo** ni tiene cobros periódicos.
+- **Si la liga ya ha empezado, el precio es el mismo**, y el premium vale para las semanas que le
+  queden: te decimos cuántas son antes de pagar.
 - **El precio es el que muestra la tienda** al pagar, con los impuestos incluidos.
 - **Lo cobra Apple o Google**, y también se rige por sus condiciones de compra.
 - **Los reembolsos se piden a la tienda**, según sus políticas. Si la tienda devuelve el dinero, la

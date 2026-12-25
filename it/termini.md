@@ -12,7 +12,7 @@ traducciones:
 
 # Termini e condizioni di Picktoria
 
-_Aggiornati il 25 dicembre 2026_
+_Aggiornati il 26 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/terminos). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -59,16 +59,18 @@ Le regole sono spiegate nell’app. L’essenziale:
 - **I pick si risolvono con i risultati reali**, che ci arrivano da un fornitore di dati sportivi.
   Se un risultato ci arriva sbagliato e lo risolviamo male, **possiamo correggerlo**, punti
   compresi.
-- **Se una partita viene rinviata o annullata**, il suo pick viene annullato e non ti costa
-  nulla. In un combo, quella selezione si annulla e puoi sostituirla o lasciare il combo così
-  com’è.
+- **Se una partita viene rinviata, annullata, o sospesa senza riprendere in giornata**, il suo pick
+  viene annullato e non ti costa nulla, anche se poi si conclude. In un combo, quella selezione si
+  annulla e puoi sostituirla o lasciare il combo così com’è.
 - **Ciò che dipende da un giocatore conta se parte titolare**. Se parte dalla panchina, si annulla,
   come per un rinvio, anche se poi entra. Se parte titolare e viene sostituito, conta anche ciò che
   fa il suo sostituto: «segna» è giusto se segna lui o il suo sostituto, e «non segna» è giusto se
-  non segna nessuno dei due.
+  non segna nessuno dei due. «Prende un cartellino» è giusto con un giallo o con un rosso.
 - **Ogni lega ha un numero di pick a settimana.** Se li finisci, nell’app mobile puoi guardare una
   pubblicità fino alla fine e giocarne **uno in più quella settimana in quella lega**. Non si
   accumula da una settimana all’altra.
+- **Non puoi avere due pick uguali nello stesso momento in una lega**, con le stesse selezioni. Con
+  una in più o in meno, è un altro pick.
 - **In una lega premium, uno dei tuoi pick di ogni settimana può essere il tuo megapick**: conta il
   doppio, quello che aggiunge se indovini e quello che toglie se sbagli. Si sceglie prima che inizi
   la sua prima partita ed è definitivo: non si toglie, non passa a un altro pick, e quel pick non si
@@ -93,8 +95,9 @@ facciamo in modo che sia così.
   eliminata, e il suo admin può rinnovarla per una nuova stagione mantenendo lo storico, nei 15
   giorni successivi.
 - **Una lega finita viene eliminata un anno** dopo la sua fine, con tutto ciò che contiene.
-- **Se esce l’ultima persona rimasta**, la lega viene eliminata in quel momento, con tutto ciò che
-  contiene, e il suo codice smette di funzionare.
+- **Se esce l’ultima persona rimasta**, la lega resta vuota e il suo codice smette di funzionare. Dopo
+  30 giorni viene eliminata, con tutto ciò che contiene. Fino ad allora chi è uscito può chiederci, da
+  Assistenza, di restituirgliela.
 
 ## 6. Le regole della community
 
@@ -104,13 +107,13 @@ nome di lega:
 - insultare, molestare o minacciare chiunque;
 - contenuti sessuali, violenti, discriminatori o illegali;
 - pubblicare i dati personali di qualcun altro;
-- fingersi qualcun altro;
+- farsi passare per qualcun altro, o per Picktoria;
 - spam e pubblicità.
 
 **Come si applicano**: un filtro di parole mette da parte le cose più evidenti; chiunque può
 **segnalare** una persona della sua lega, o un suo commento —senza che nessuno sappia chi ha
 segnalato— e **bloccare** un’altra persona per non vedere più ciò che scrive. L’admin di ogni lega decide sui suoi membri. E
-al di sopra, Picktoria può **togliere contenuti**, **cambiare un nome offensivo** ed **eliminare
+al di sopra, Picktoria può **togliere contenuti**, **cambiare un nome** ed **eliminare
 un account** che infrange queste regole: ciò che aveva scritto smette di essere visibile, e i suoi
 pick restano nelle loro leghe come «Utente eliminato» perché le classifiche di tutti gli altri
 continuino a tornare. La decisione la prende sempre una persona; il filtro si limita a mettere da
@@ -131,6 +134,8 @@ servizio, finché esiste.
   spiegato nell’app prima di pagare.
 - **Si paga una sola volta per la durata della lega** —3, 6 o 12 mesi— e dura quanto la lega.
   **Non si rinnova da solo** e non ha addebiti ricorrenti.
+- **Se la lega è già iniziata, il prezzo è lo stesso**, e il premium vale per le settimane che le
+  restano: ti diciamo quante sono prima di pagare.
 - **Il prezzo è quello che mostra lo store** quando paghi, tasse incluse.
 - **Lo incassano Apple o Google**, e si applicano anche le loro condizioni d’acquisto.
 - **I rimborsi si chiedono allo store**, secondo le sue regole. Se lo store restituisce i soldi, la

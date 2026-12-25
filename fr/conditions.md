@@ -12,7 +12,7 @@ traducciones:
 
 # Conditions générales de Picktoria
 
-_Mis à jour le 25 décembre 2026_
+_Mis à jour le 26 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/terminos). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -61,15 +61,19 @@ Les règles sont expliquées dans l’app. L’essentiel :
 - **Les picks sont résolus avec les vrais résultats**, qui nous arrivent d’un fournisseur de
   données sportives. Si un résultat nous arrive faux et que nous résolvons mal, **nous pouvons le
   corriger**, points compris.
-- **Si un match est reporté ou annulé**, son pick est annulé et ne te coûte rien.
-  Dans un combo, cette sélection est annulée et tu peux la remplacer ou laisser le combo tel quel.
+- **Si un match est reporté, annulé, ou interrompu sans reprendre le jour même**, son pick est annulé
+  et ne te coûte rien, même si le match se termine plus tard. Dans un combo, cette sélection est
+  annulée et tu peux la remplacer ou laisser le combo tel quel.
 - **Ce qui dépend d’un joueur compte s’il commence le match**. S’il commence sur le banc, c’est
   annulé, comme pour un report, même s’il entre en jeu ensuite. S’il est titulaire et qu’il est
   remplacé, ce que fait son remplaçant compte aussi : « marque » est bon si lui ou son remplaçant
-  marque, et « ne marque pas » est bon si aucun des deux ne marque.
+  marque, et « ne marque pas » est bon si aucun des deux ne marque. « Reçoit un carton » est bon avec
+  un jaune ou avec un rouge.
 - **Chaque ligue a un nombre de picks par semaine.** Si tu n’en as plus, dans l’app mobile tu peux
   regarder une publicité jusqu’au bout et jouer **un pick de plus cette semaine-là dans cette
   ligue**. Il ne se reporte pas d’une semaine sur l’autre.
+- **Tu ne peux pas avoir deux picks identiques en même temps dans une ligue**, avec les mêmes
+  sélections. Avec une de plus ou de moins, c’est un autre pick.
 - **Dans une ligue premium, un de tes picks de chaque semaine peut être ton megapick** : il compte
   double, ce qu’il rapporte si tu as raison comme ce qu’il te fait perdre si tu te trompes. Tu le
   choisis avant le début de son premier match et c’est définitif : il ne s’enlève pas, ne passe pas
@@ -95,8 +99,9 @@ même si nous faisons en sorte que ce soit le cas.
   suppression, et son admin peut la renouveler pour une nouvelle saison en gardant son historique,
   pendant les 15 jours qui suivent.
 - **Une ligue terminée est supprimée un an** après sa fin, avec tout son contenu.
-- **Si la dernière personne qui y reste la quitte**, la ligue est supprimée à ce moment-là, avec
-  tout son contenu, et son code cesse de fonctionner.
+- **Si la dernière personne qui y reste la quitte**, la ligue reste vide et son code cesse de
+  fonctionner. Au bout de 30 jours, elle est supprimée, avec tout son contenu. Jusque-là, la personne
+  qui l’a quittée peut nous demander, depuis Assistance, de la lui rendre.
 
 ## 6. Les règles de la communauté
 
@@ -106,13 +111,13 @@ affiché ni nom de ligue :
 - insulter, harceler ou menacer qui que ce soit ;
 - les contenus sexuels, violents, discriminatoires ou illégaux ;
 - publier les données personnelles de quelqu’un d’autre ;
-- se faire passer pour quelqu’un d’autre ;
+- se faire passer pour quelqu’un d’autre, ou pour Picktoria ;
 - le spam et la publicité.
 
 **Comment elles sont appliquées** : un filtre de mots met de côté le plus évident ; chacun peut
 **signaler** une personne de sa ligue, ou un de ses commentaires —sans que personne ne sache qui a
 signalé— et **bloquer** une autre personne pour ne plus voir ce qu’elle écrit. L’admin de chaque ligue décide pour ses
-membres. Et au-dessus, Picktoria peut **retirer un contenu**, **changer un nom offensant** et
+membres. Et au-dessus, Picktoria peut **retirer un contenu**, **changer un nom** et
 **supprimer un compte** qui enfreint ces règles : ce qu’il avait écrit cesse d’être visible, et ses
 picks restent dans leurs ligues comme « Utilisateur supprimé » pour que les classements des autres
 restent justes. La décision est toujours prise par une personne ; le filtre ne fait que mettre de
@@ -134,6 +139,8 @@ fournir le service, tant qu’il existe.
   de personnes. Ce qu’il comprend exactement est expliqué dans l’app avant de payer.
 - **Il se paie une seule fois pour la durée de la ligue** —3, 6 ou 12 mois— et dure autant que la
   ligue. **Il ne se renouvelle pas tout seul** et n’entraîne aucun prélèvement récurrent.
+- **Si la ligue a déjà commencé, le prix est le même**, et le premium vaut pour les semaines qui lui
+  restent : nous te disons combien avant de payer.
 - **Le prix est celui qu’affiche le store** au moment de payer, taxes comprises.
 - **Apple ou Google l’encaisse**, et leurs conditions d’achat s’appliquent aussi.
 - **Les remboursements se demandent au store**, selon ses règles. Si le store rend l’argent, la

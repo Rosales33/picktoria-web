@@ -12,7 +12,7 @@ traducciones:
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 25 de diciembre de 2026_
+_Última actualización: 26 de diciembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -211,6 +211,7 @@ ley.
 | Lo que escribiste, si eliminamos tu cuenta por incumplir las normas | Deja de verse en el momento, y lo guardamos oculto **hasta un año**. Tus picks se quedan como «Usuario eliminado» |
 | Los comentarios retirados o apartados por el filtro | Ocultos, **hasta un año** |
 | Una liga terminada | Un año desde que termina, y después se borra, con todo lo que había dentro. Su administrador puede borrarla antes |
+| Una liga que abandona la última persona | 30 días, por si se arrepiente, y después se borra, con todo lo que había dentro |
 | Tus picks en los mejores picks de todo Picktoria | Salen mientras exista su liga y sigas en ella. Dejan de salir en el momento si lo apagas, si sales de la liga o si eliminas tu cuenta |
 | Las compras | **Seis años** desde la compra, que es lo que la ley obliga a conservar los justificantes de un negocio. Si eliminas tu cuenta, el registro de la compra se queda sin tu correo ni tu nombre, también en RevenueCat. Un pago que empezaste y no terminaste, **un mes** |
 | Los mensajes a Soporte | **Un año** desde que nos escribes, en la base de datos y en nuestro buzón |

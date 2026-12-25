@@ -12,7 +12,7 @@ traducciones:
 
 # Datenschutzerklärung von Picktoria
 
-_Stand: 25. Dezember 2026_
+_Stand: 26. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/privacidad). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -230,6 +230,7 @@ es.
 | Was du geschrieben hast, wenn wir dein Konto wegen eines Regelverstoßes löschen | Es ist sofort nicht mehr sichtbar, und wir bewahren es **bis zu einem Jahr** verborgen auf. Deine Picks bleiben als „Gelöschtes Konto“ |
 | Die Kommentare, die entfernt oder vom Filter aussortiert wurden | Verborgen, **bis zu einem Jahr** |
 | Eine beendete Liga | Ein Jahr ab ihrem Ende, danach wird sie gelöscht, mit allem, was sie enthielt. Wer sie verwaltet, kann sie vorher löschen |
+| Eine Liga, die das letzte Mitglied verlässt | 30 Tage, falls es sich anders überlegt, danach wird sie gelöscht, mit allem, was sie enthielt |
 | Deine Picks in den besten Picks von ganz Picktoria | Sie erscheinen, solange ihre Liga besteht und du in ihr bist. Sie erscheinen sofort nicht mehr, wenn du es abschaltest, die Liga verlässt oder dein Konto löschst |
 | Die Käufe | **Sechs Jahre** ab dem Kauf, so lange verpflichtet das Gesetz, die Belege eines Geschäfts aufzubewahren. Wenn du dein Konto löschst, bleibt die Aufzeichnung des Kaufs ohne deine E-Mail-Adresse und ohne deinen Namen erhalten, auch bei RevenueCat. Eine begonnene und nie abgeschlossene Zahlung: **einen Monat** |
 | Die Nachrichten an den Support | **Ein Jahr** ab deiner Nachricht, in der Datenbank und in unserem Postfach |

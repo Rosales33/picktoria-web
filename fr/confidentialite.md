@@ -12,7 +12,7 @@ traducciones:
 
 # Politique de confidentialité de Picktoria
 
-_Mis à jour le 25 décembre 2026_
+_Mis à jour le 26 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/privacidad). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -226,6 +226,7 @@ désactives, comme expliqué au §2. Au-delà, nous ne partageons tes données a
 | Ce que tu as écrit, si nous supprimons ton compte pour avoir enfreint les règles | Cela cesse immédiatement d’être visible, et nous le gardons caché **jusqu’à un an**. Tes picks restent comme « Utilisateur supprimé » |
 | Les commentaires retirés, ou mis de côté par le filtre | Cachés, **jusqu’à un an** |
 | Une ligue terminée | Un an à partir de sa fin, puis elle est supprimée avec tout son contenu. Son admin peut la supprimer avant |
+| Une ligue que quitte son dernier membre | 30 jours, au cas où cette personne changerait d’avis, puis elle est supprimée avec tout son contenu |
 | Tes picks dans les meilleurs picks de tout Picktoria | Ils apparaissent tant que leur ligue existe et que tu en fais partie. Ils n’apparaissent plus, immédiatement, si tu le désactives, si tu quittes la ligue ou si tu supprimes ton compte |
 | Les achats | **Six ans** à partir de l’achat, la durée pendant laquelle la loi oblige une activité commerciale à garder ses registres. Si tu supprimes ton compte, la trace de l’achat reste sans ton e-mail ni ton nom, chez RevenueCat aussi. Un paiement commencé et jamais terminé, **un mois** |
 | Les messages à l’assistance | **Un an** à partir du moment où tu nous écris, dans la base de données et dans notre boîte mail |

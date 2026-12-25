@@ -12,7 +12,7 @@ traducciones:
 
 # Nutzungsbedingungen von Picktoria
 
-_Stand: 25. Dezember 2026_
+_Stand: 26. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/terminos). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -61,16 +61,20 @@ Die Regeln werden in der App erklärt. Das Wichtigste:
 - **Picks werden mit den echten Ergebnissen ausgewertet**, die wir von einem Anbieter von
   Sportdaten bekommen. Wenn uns ein Ergebnis falsch erreicht und wir falsch auswerten, **können
   wir das korrigieren**, Punkte eingeschlossen.
-- **Wenn ein Spiel verschoben oder abgesagt wird**, wird sein Pick annulliert und kostet dich
-  nichts. In einer Combo wird diese Auswahl annulliert, und du kannst sie
-  ersetzen oder die Combo so lassen, wie sie ist.
+- **Wenn ein Spiel verschoben oder abgesagt wird, oder unterbrochen und nicht am selben Tag
+  fortgesetzt**, wird sein Pick annulliert und kostet dich nichts, auch wenn es später zu Ende
+  gespielt wird. In einer Combo wird diese Auswahl annulliert, und du kannst sie ersetzen oder die
+  Combo so lassen, wie sie ist.
 - **Was von einem Spieler abhängt, zählt, wenn er in der Startelf steht.** Beginnt er auf der
   Bank, wird es annulliert, wie bei einer Verschiebung, auch wenn er später eingewechselt wird.
   Steht er in der Startelf und wird ausgewechselt, zählt auch, was sein Ersatz macht: „trifft“ ist
   richtig, wenn er oder sein Ersatz trifft, und „trifft nicht“, wenn keiner der beiden trifft.
+  „Sieht eine Karte“ ist bei Gelb und bei Rot richtig.
 - **Jede Liga hat eine bestimmte Zahl an Picks pro Woche.** Wenn du keine mehr hast, kannst du in
   der Handy-App eine Werbung bis zum Ende ansehen und **in dieser Woche in dieser Liga einen Pick
   mehr** spielen. Er wird nicht in die nächste Woche übertragen.
+- **Du kannst in einer Liga nicht zwei gleiche Picks gleichzeitig haben**, also mit denselben
+  Auswahlen. Mit einer mehr oder weniger ist es ein anderer Pick.
 - **In einer Premium-Liga kann einer deiner Picks pro Woche dein Megapick sein**: Er zählt doppelt,
   was er bei einem Treffer bringt und was er ohne Treffer kostet. Du wählst ihn, bevor sein erstes
   Spiel beginnt, und das ist endgültig: Er lässt sich nicht entfernen oder auf einen anderen Pick
@@ -97,8 +101,9 @@ wir uns darum bemühen.
   wird, und wer sie verwaltet, kann sie in den folgenden 15 Tagen für eine neue Saison verlängern
   und dabei die Historie behalten.
 - **Eine beendete Liga wird ein Jahr** nach ihrem Ende gelöscht, mit allem, was sie enthielt.
-- **Wenn die letzte verbliebene Person austritt**, wird die Liga sofort gelöscht, mit allem, was
-  sie enthielt, und ihr Code funktioniert nicht mehr.
+- **Wenn die letzte verbliebene Person austritt**, bleibt die Liga leer und ihr Code funktioniert
+  nicht mehr. Nach 30 Tagen wird sie gelöscht, mit allem, was sie enthielt. Bis dahin kann uns, wer
+  ausgetreten ist, über den Support bitten, sie zurückzugeben.
 
 ## 6. Regeln für das Miteinander
 
@@ -108,14 +113,14 @@ keinem Liganamen erlaubt:
 - jemanden zu beleidigen, zu belästigen oder zu bedrohen;
 - sexuelle, gewalttätige, diskriminierende oder rechtswidrige Inhalte;
 - personenbezogene Daten anderer zu veröffentlichen;
-- sich als jemand anderes auszugeben;
+- sich als jemand anderes oder als Picktoria auszugeben;
 - Spam und Werbung.
 
 **Wie sie durchgesetzt werden**: Ein Wortfilter sortiert das Offensichtlichste aus; jede Person kann
 jemanden aus ihrer Liga oder einen Kommentar dieser Person **melden** – ohne dass bekannt wird, wer
 gemeldet hat – und eine andere Person **blockieren**, um nicht mehr zu sehen, was sie schreibt. Wer eine Liga verwaltet,
 entscheidet über ihre Mitglieder. Und darüber hinaus kann Picktoria **Inhalte entfernen**, **einen
-beleidigenden Namen ändern** und **ein Konto löschen**, das gegen diese Regeln verstößt: Was darin
+Namen ändern** und **ein Konto löschen**, das gegen diese Regeln verstößt: Was darin
 geschrieben wurde, ist dann nicht mehr sichtbar, und seine Picks bleiben in ihren Ligen als
 „Gelöschtes Konto“, damit die Tabellen der anderen weiter stimmen. Entscheiden tut immer ein Mensch;
 der Filter sortiert nur Text aus. **Der betroffenen Person teilen wir den Grund per E-Mail mit**, und
@@ -136,6 +141,8 @@ den Dienst zu erbringen, solange es besteht.
   dazugehört, wird in der App vor dem Bezahlen erklärt.
 - **Es wird einmal für die Dauer der Liga bezahlt** – 3, 6 oder 12 Monate – und gilt so lange wie
   sie. **Es verlängert sich nicht automatisch** und hat keine wiederkehrenden Zahlungen.
+- **Hat die Liga schon begonnen, ist der Preis derselbe**, und das Premium gilt für die Wochen, die
+  ihr bleiben: Wir sagen dir vor dem Bezahlen, wie viele es sind.
 - **Der Preis ist der, den der Store** beim Bezahlen anzeigt, inklusive Steuern.
 - **Kassiert wird er von Apple oder Google**, und es gelten auch deren Kaufbedingungen.
 - **Erstattungen werden beim Store beantragt**, nach dessen Richtlinien. Wenn der Store das Geld

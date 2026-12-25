@@ -12,7 +12,7 @@ traducciones:
 
 # Informativa sulla privacy di Picktoria
 
-_Aggiornata il 25 dicembre 2026_
+_Aggiornata il 26 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/privacidad). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -221,6 +221,7 @@ ci obblighi.
 | Ciò che hai scritto, se eliminiamo il tuo account perché hai infranto le regole | Smette di essere visibile all’istante, e lo conserviamo nascosto **fino a un anno**. I tuoi pick restano come «Utente eliminato» |
 | I commenti tolti, o messi da parte dal filtro | Nascosti, **fino a un anno** |
 | Una lega finita | Un anno dalla sua fine, poi viene eliminata con tutto ciò che contiene. Il suo admin può eliminarla prima |
+| Una lega abbandonata dall’ultimo membro | 30 giorni, nel caso cambi idea, poi viene eliminata con tutto ciò che contiene |
 | I tuoi pick nei migliori pick di tutto Picktoria | Compaiono finché esiste la loro lega e tu ne fai parte. Smettono di comparire all’istante se lo disattivi, se lasci la lega o se elimini il tuo account |
 | Gli acquisti | **Sei anni** dall’acquisto, il tempo per cui la legge obbliga un’attività commerciale a conservare i suoi registri. Se elimini l’account, la traccia dell’acquisto resta senza la tua email né il tuo nome, anche presso RevenueCat. Un pagamento iniziato e mai concluso, **un mese** |
 | I messaggi all’assistenza | **Un anno** da quando ci scrivi, nella base di dati e nella nostra casella di posta |

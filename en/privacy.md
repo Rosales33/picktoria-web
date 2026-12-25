@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Privacy Policy
 
-_Last updated: 25 December 2026_
+_Last updated: 26 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -210,6 +210,7 @@ turn that off, as explained in §2. Beyond that, we don't share your data with a
 | What you wrote, if we delete your account for breaking the rules | It stops being visible on the spot, and we keep it hidden **for up to a year**. Your picks stay as "Deleted user" |
 | Comments removed, or set aside by the filter | Hidden, **for up to a year** |
 | A finished league | One year from when it ends, and then it's deleted with everything in it. Its admin can delete it sooner |
+| A league its last member leaves | 30 days, in case they change their mind, and then it's deleted with everything in it |
 | Your picks in Picktoria's best picks | They appear as long as their league exists and you're still in it. They stop appearing on the spot if you turn it off, leave the league or delete your account |
 | Purchases | **Six years** from the purchase, which is how long the law requires a business to keep its records. If you delete your account, the record of the purchase stays without your email or your name, at RevenueCat too. A payment you started and didn't finish, **one month** |
 | Messages to Support | **One year** from when you write to us, in the database and in our mailbox |
