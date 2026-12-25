@@ -12,7 +12,7 @@ traducciones:
 
 # Politique de confidentialité de Picktoria
 
-_Mis à jour le 20 décembre 2026_
+_Mis à jour le 25 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/privacidad). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -25,10 +25,11 @@ et comment exercer tes droits.
 **En bref :** nous gardons le minimum nécessaire pour jouer. Personne d’autre que toi ne voit
 jamais ton adresse e-mail. Tes picks gagnés peuvent apparaître avec ton nom affiché dans les
 meilleurs picks de tout Picktoria, et si tu ne le veux pas, tu le désactives dans les Paramètres.
-Tout est hébergé sur des serveurs situés dans l’Union européenne, où que
-tu sois. L’app mobile affiche des publicités de Google, qui ne sont personnalisées que si tu
-l’acceptes. Il n’y a ni outil d’analyse ni profilage, et nous ne vendons tes données à personne. Si
-tu supprimes ton compte, il est anonymisé immédiatement.
+Ton compte et tes picks sont hébergés sur des serveurs situés dans l’Union européenne, où que tu
+sois ; certains des prestataires que nous utilisons se trouvent aux États-Unis (§4). L’app mobile
+affiche des publicités de Google, qui ne sont personnalisées que si tu l’acceptes. Il n’y a ni outil
+d’analyse ni profilage, et nous ne vendons tes données à personne. Si tu supprimes ton compte, il
+est anonymisé immédiatement.
 
 ## 1. Qui est responsable
 
@@ -44,7 +45,8 @@ tu supprimes ton compte, il est anonymisé immédiatement.
 
 Pour le créer, te connecter, vérifier ton e-mail et récupérer l’accès : **ton adresse e-mail**,
 **ton mot de passe**, le **nom affiché** que tu choisis, si ton e-mail est vérifié ou non, les
-dates d’inscription et de départ, et tes préférences de notifications.
+dates d’inscription et de départ, la version des conditions que tu as acceptée et quand, et tes
+préférences de notifications.
 
 Ton mot de passe est géré par notre fournisseur de comptes, Amazon Cognito, qui le stocke chiffré
 et le vérifie sans qu’il nous parvienne jamais : **nous ne le voyons jamais**. Dans tes ligues, les
@@ -52,9 +54,10 @@ autres ne voient que ton nom affiché ; **nous ne montrons jamais ton adresse e
 
 ### Le jeu
 
-Pour fournir le service : les ligues dont tu fais partie, avec ton rôle et tes points ; tes picks
-et la façon dont ils ont été résolus ; tes commentaires et tes réactions ; et l’historique des
-saisons renouvelées. **Seuls les membres de chaque ligue voient tout cela**, et les ligues sont
+Pour fournir le service : les ligues dont tu fais partie, avec ton rôle et tes points ; si tu en
+crées une, le fuseau horaire de ton téléphone, qui fixe le début de sa semaine ; tes picks et la
+façon dont ils ont été résolus ; tes commentaires et tes réactions ; et l’historique des saisons
+renouvelées. **Seuls les membres de chaque ligue voient tout cela**, et les ligues sont
 privées : on y entre avec un code d’invitation. Les autres ne peuvent pas voir un de tes picks
 avant le début de son match. **L’exception, ce sont tes picks gagnés**, qui peuvent apparaître dans
 les meilleurs picks de tout Picktoria (juste en dessous).
@@ -81,21 +84,23 @@ Pour que les groupes fonctionnent, et pour respecter les règles des stores d’
 
 - **Un filtre de mots** vérifie les commentaires, les noms affichés et les noms de ligue. Il se
   contente de rejeter ou de mettre de côté un texte ; il ne décide rien à ton sujet.
-- **Les signalements** : qui signale, qui, dans quelle ligue et pour quel motif, choisi dans une
-  liste fermée. **Nous ne disons jamais à personne qui a signalé** : nous le gardons seulement pour
-  qu’une seule personne ne puisse pas gonfler le compte.
+- **Les signalements** : qui signale, qui, dans quelle ligue, pour quel motif, choisi dans une liste
+  fermée, et quel commentaire, s’il s’agit d’un commentaire. **Nous ne disons jamais à personne qui a
+  signalé** : nous le gardons seulement pour qu’une seule personne ne puisse pas gonfler le compte.
 - **Les blocages** : qui bloque qui. La personne que tu bloques n’est pas prévenue.
 - **Si quelqu’un enfreint les règles**, nous pouvons retirer ce qu’il a écrit, changer son nom
-  affiché ou supprimer son compte, et avant de le supprimer nous lui écrivons avec le motif. Ce qui
-  est retiré cesse d’être visible pour tout le monde, mais nous le gardons un temps —comme ce que le
-  filtre met de côté— au cas où ce serait nécessaire, par exemple pour traiter une réclamation (§5).
+  affiché ou supprimer son compte, et nous lui écrivons à son adresse e-mail avec le motif : avant de
+  le faire, s’il s’agit de supprimer le compte. Ce qui est retiré cesse d’être visible pour tout le
+  monde, mais nous le gardons un temps —comme ce que le filtre met de côté— au cas où ce serait
+  nécessaire, par exemple pour traiter une réclamation (§5).
 
 ### Les notifications
 
 Si tu autorises l’app à t’envoyer des notifications : l’identifiant de ton appareil pour les
 notifications, son système (iOS ou Android) et sa langue. Les notifications peuvent contenir le nom
 d’une ligue ou le nom affiché d’une autre personne. **Nous ne gardons pas le texte des
-notifications.** Chaque type de notification peut être désactivé dans les Paramètres.
+notifications**, seulement le numéro et l’heure de l’un des envois, un jour au plus, pour vérifier
+qu’elles t’arrivent. Chaque type de notification peut être désactivé dans les Paramètres.
 
 ### Les achats du premium
 
@@ -115,6 +120,8 @@ Pour détecter les abus et les erreurs, et pour pouvoir rétablir le service en 
 
 - **Un journal de chaque requête à nos serveurs**, avec ton **adresse IP**, ton identifiant
   interne, ce qui a été demandé, le résultat et l’app ou le navigateur qui l’a envoyée.
+- **Le journal de sécurité de notre compte Amazon**, où reste l’**adresse IP** depuis laquelle tu
+  t’inscris, tu te connectes ou ta session est renouvelée, avec ton identifiant interne.
 - **Les journaux d’erreurs du serveur**, avec des identifiants internes.
 - **Des sauvegardes** de la base de données.
 
@@ -126,9 +133,9 @@ système de ton appareil, et la version de l’app. **Sans ton nom, ni ton e-mai
 ### Les actualisations de l’app
 
 Pour que les corrections t’arrivent sans attendre une nouvelle version dans le store : à
-l’ouverture, l’app vérifie s’il y a une actualisation. Cette requête contient ton **adresse IP**, ton
-système, la version de l’app et un identifiant aléatoire de cette installation. **Ni ton compte, ni
-ton e-mail.**
+l’ouverture, et si un écran ne fonctionne pas, l’app vérifie s’il y a une actualisation. Cette
+requête contient ton **adresse IP**, ton système, la version de l’app et un identifiant aléatoire
+de cette installation. **Ni ton compte, ni ton e-mail.**
 
 ### Les publicités
 
@@ -140,7 +147,8 @@ cette semaine-là. Le site web n’a pas de publicité.
   acceptes qu’elles soient personnalisées et que des informations soient stockées sur ton téléphone
   ou lues depuis celui-ci dans ce but. Il le fait là où la loi l’exige, comme dans toute l’Union
   européenne. Tu peux changer d’avis quand tu veux dans Paramètres → Préférences publicitaires. Si
-  tu n’acceptes pas, Google affiche des publicités non personnalisées.
+  tu n’acceptes pas, Google affiche des publicités non personnalisées, et là où il ne te le demande
+  pas, c’est nous qui les lui demandons ainsi.
 - **Ce que collecte Google** quand il affiche et mesure les publicités, pour son propre compte et
   en tant que responsable du traitement : ton adresse IP, le modèle et le système de ton téléphone,
   sa langue, la façon dont tu interagis avec les publicités et, **seulement si tu l’acceptes**,
@@ -189,7 +197,7 @@ notre compte et uniquement pour cela :
 | Apple (Apple Push Notification service) | La remise des notifications sur iPhone | États-Unis et ailleurs |
 | RevenueCat | La vérification des achats faits dans le store ; il reçoit un identifiant aléatoire de ton compte, pas ton e-mail | États-Unis |
 | Sentry | Les erreurs de l’app | Allemagne (UE) |
-| Zoho | La boîte mail où nous recevons ce que tu nous écris, et un avis de chaque signalement pour un nom ou des commentaires offensants —sans dire qui l’a fait— | Union européenne |
+| Zoho | La boîte mail où nous recevons ce que tu nous écris, et un avis de chaque signalement pour un nom ou des commentaires offensants —avec le commentaire, s’il s’agit d’un commentaire, et sans dire qui l’a fait— | Union européenne |
 | GitHub | L’hébergement du site picktoria.es, où se trouvent cette politique et les conditions. Il enregistre l’adresse IP des visiteurs, pour sa propre sécurité | États-Unis |
 | Google (AdMob) | L’affichage des publicités dans l’app, et nous prévenir quand tu en as regardé une jusqu’au bout. Il reçoit un identifiant aléatoire de ton compte, pas ton e-mail | États-Unis et ailleurs |
 
@@ -212,19 +220,20 @@ désactives, comme expliqué au §2. Au-delà, nous ne partageons tes données a
 
 | Données | Combien de temps |
 | --- | --- |
-| Ton compte | Jusqu’à ce que tu le supprimes. Il est alors **anonymisé immédiatement** : ton e-mail et ton nom sont remplacés par des valeurs sans signification, tu quittes toutes tes ligues, tes identifiants de notification sont supprimés, ainsi que ton compte Amazon Cognito, qui contenait ton vrai e-mail et ton mot de passe |
+| Ton compte | Jusqu’à ce que tu le supprimes. Il est alors **anonymisé immédiatement** : ton e-mail et ton nom sont remplacés par des valeurs sans signification, tu quittes toutes tes ligues, tes identifiants de notification et les blocages qui te concernent sont supprimés, ainsi que ton compte Amazon Cognito, qui contenait ton vrai e-mail et ton mot de passe |
 | Tes picks, si tu supprimes ton compte | Ils restent dans leurs ligues, signés « Utilisateur supprimé », pour que les classements des autres restent justes |
 | Tes commentaires, si tu supprimes ton compte | Ils cessent immédiatement d’être visibles. Nous les gardons cachés **jusqu’à un an**, au cas où une réclamation à leur sujet devrait être traitée, puis ils sont supprimés |
 | Ce que tu as écrit, si nous supprimons ton compte pour avoir enfreint les règles | Cela cesse immédiatement d’être visible, et nous le gardons caché **jusqu’à un an**. Tes picks restent comme « Utilisateur supprimé » |
 | Les commentaires retirés, ou mis de côté par le filtre | Cachés, **jusqu’à un an** |
 | Une ligue terminée | Un an à partir de sa fin, puis elle est supprimée avec tout son contenu. Son admin peut la supprimer avant |
 | Tes picks dans les meilleurs picks de tout Picktoria | Ils apparaissent tant que leur ligue existe et que tu en fais partie. Ils n’apparaissent plus, immédiatement, si tu le désactives, si tu quittes la ligue ou si tu supprimes ton compte |
-| Les achats | **Six ans** à partir de l’achat, la durée pendant laquelle la loi oblige une activité commerciale à garder ses registres. Si tu supprimes ton compte, la trace de l’achat reste sans ton e-mail ni ton nom, chez RevenueCat aussi |
+| Les achats | **Six ans** à partir de l’achat, la durée pendant laquelle la loi oblige une activité commerciale à garder ses registres. Si tu supprimes ton compte, la trace de l’achat reste sans ton e-mail ni ton nom, chez RevenueCat aussi. Un paiement commencé et jamais terminé, **un mois** |
 | Les messages à l’assistance | **Un an** à partir du moment où tu nous écris, dans la base de données et dans notre boîte mail |
 | Ton identifiant de notification | Jusqu’à ce que tu te déconnectes sur cet appareil ou que tu supprimes ton compte |
 | Le pick obtenu en regardant une publicité | Comme tes picks : avec sa ligue |
 | Ce que Google collecte pour les publicités | Ce que dit sa politique de confidentialité |
 | Le journal des requêtes, avec l’IP, et les erreurs du serveur | 30 jours |
+| Le journal de sécurité de notre compte Amazon, avec l’IP de tes inscriptions et connexions | 90 jours |
 | Les sauvegardes | 7 jours |
 | Les erreurs de l’app | 30 jours, la durée pendant laquelle Sentry les garde avec notre formule |
 

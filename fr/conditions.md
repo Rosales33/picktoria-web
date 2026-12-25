@@ -12,7 +12,7 @@ traducciones:
 
 # Conditions générales de Picktoria
 
-_Mis à jour le 21 décembre 2026_
+_Mis à jour le 25 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/terminos). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -61,7 +61,7 @@ Les règles sont expliquées dans l’app. L’essentiel :
 - **Les picks sont résolus avec les vrais résultats**, qui nous arrivent d’un fournisseur de
   données sportives. Si un résultat nous arrive faux et que nous résolvons mal, **nous pouvons le
   corriger**, points compris.
-- **Si un match est reporté ou annulé**, son pick est annulé et nous te rendons ce qu’il a coûté.
+- **Si un match est reporté ou annulé**, son pick est annulé et ne te coûte rien.
   Dans un combo, cette sélection est annulée et tu peux la remplacer ou laisser le combo tel quel.
 - **Ce qui dépend d’un joueur compte s’il commence le match**. S’il commence sur le banc, c’est
   annulé, comme pour un report, même s’il entre en jeu ensuite. S’il est titulaire et qu’il est
@@ -110,17 +110,18 @@ affiché ni nom de ligue :
 - le spam et la publicité.
 
 **Comment elles sont appliquées** : un filtre de mots met de côté le plus évident ; chacun peut
-**signaler** un commentaire ou une personne —sans que personne ne sache qui a signalé— et **bloquer**
-une autre personne pour ne plus voir ce qu’elle écrit. L’admin de chaque ligue décide pour ses
+**signaler** une personne de sa ligue, ou un de ses commentaires —sans que personne ne sache qui a
+signalé— et **bloquer** une autre personne pour ne plus voir ce qu’elle écrit. L’admin de chaque ligue décide pour ses
 membres. Et au-dessus, Picktoria peut **retirer un contenu**, **changer un nom offensant** et
 **supprimer un compte** qui enfreint ces règles : ce qu’il avait écrit cesse d’être visible, et ses
 picks restent dans leurs ligues comme « Utilisateur supprimé » pour que les classements des autres
 restent justes. La décision est toujours prise par une personne ; le filtre ne fait que mettre de
-côté.
+côté. **Nous écrivons à la personne concernée, à son adresse e-mail, avec le motif**, et elle peut
+nous répondre si elle pense que c’est une erreur.
 
-**Si tu vois quelque chose d’illégal** dans Picktoria, même si tu n’es pas dans cette ligue,
-préviens-nous avec Signaler ou en écrivant à [soporte@picktoria.es](mailto:soporte@picktoria.es) : nous l’examinerons et te
-répondrons.
+**Si tu vois quelque chose d’illégal** dans Picktoria, que tu sois ou non dans cette ligue,
+écris-nous à [soporte@picktoria.es](mailto:soporte@picktoria.es) en disant ce que c’est et où ça se trouve : nous l’examinerons et
+te répondrons.
 
 Ce que tu écris t’appartient. Tu nous autorises à le stocker et à l’afficher dans ses ligues —et ton
 nom affiché, aussi dans les meilleurs picks de tout Picktoria (§5)—, ce qui est nécessaire pour

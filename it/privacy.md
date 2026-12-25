@@ -12,7 +12,7 @@ traducciones:
 
 # Informativa sulla privacy di Picktoria
 
-_Aggiornata il 20 dicembre 2026_
+_Aggiornata il 25 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/privacidad). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -23,10 +23,11 @@ li condividiamo, per quanto tempo li conserviamo e come puoi esercitare i tuoi d
 
 **In breve:** conserviamo il minimo che serve per giocare. Nessuno tranne te vede mai il tuo
 indirizzo email. I tuoi pick vinti possono comparire con il tuo nome visibile nei migliori pick di
-tutto Picktoria, e se non vuoi, lo disattivi nelle Impostazioni. Tutto sta su server nell’Unione europea, ovunque tu sia. L’app mobile mostra
-pubblicità di Google, personalizzata solo se lo accetti. Non ci sono strumenti di analisi né
-profilazione, e non vendiamo i tuoi dati a nessuno. Se elimini il tuo account, viene reso anonimo
-all’istante.
+tutto Picktoria, e se non vuoi, lo disattivi nelle Impostazioni. Il tuo account e i tuoi pick
+stanno su server nell’Unione europea, ovunque tu sia; alcuni dei fornitori che usiamo si trovano
+negli Stati Uniti (§4). L’app mobile mostra pubblicità di Google, personalizzata solo se lo accetti.
+Non ci sono strumenti di analisi né profilazione, e non vendiamo i tuoi dati a nessuno. Se elimini
+il tuo account, viene reso anonimo all’istante.
 
 ## 1. Chi è il titolare
 
@@ -43,7 +44,8 @@ all’istante.
 
 Per crearlo, accedere, verificare la tua email e recuperare l’accesso: **il tuo indirizzo email**,
 **la tua password**, il **nome visibile** che scegli, se la tua email è verificata, le date di
-iscrizione e di uscita, e le tue preferenze sulle notifiche.
+iscrizione e di uscita, quale versione dei termini hai accettato e quando, e le tue preferenze sulle
+notifiche.
 
 La tua password la gestisce il nostro fornitore di account, Amazon Cognito, che la conserva
 cifrata e la verifica senza che arrivi mai a noi: **non la vediamo mai**. Nelle tue leghe gli altri
@@ -51,8 +53,9 @@ vedono solo il tuo nome visibile; **non mostriamo mai il tuo indirizzo email a n
 
 ### Il gioco
 
-Per fornire il servizio: le leghe di cui fai parte, con il tuo ruolo e i tuoi punti; i tuoi pick e
-come sono stati risolti; i tuoi commenti e le tue reazioni; e lo storico delle stagioni rinnovate.
+Per fornire il servizio: le leghe di cui fai parte, con il tuo ruolo e i tuoi punti; se ne crei una,
+il fuso orario del tuo telefono, che stabilisce quando inizia la sua settimana; i tuoi pick e come
+sono stati risolti; i tuoi commenti e le tue reazioni; e lo storico delle stagioni rinnovate.
 **Lo vedono solo i membri di ogni lega**, e le leghe sono private: si entra con un codice d’invito.
 Gli altri non possono vedere un tuo pick prima che inizi la sua partita. **L’eccezione sono i tuoi
 pick vinti**, che possono comparire nei migliori pick di tutto Picktoria (qui sotto).
@@ -78,20 +81,22 @@ Perché i gruppi funzionino, e per rispettare le regole degli store di app:
 
 - **Un filtro di parole** controlla i commenti, i nomi visibili e i nomi delle leghe. Si limita a
   rifiutare o mettere da parte un testo; non decide niente su di te.
-- **Le segnalazioni**: chi segnala, chi, in quale lega e per quale motivo, scelto da un elenco
-  chiuso. **Non diciamo mai a nessuno chi ha segnalato**: lo conserviamo solo perché una sola
-  persona non possa gonfiare il conteggio.
+- **Le segnalazioni**: chi segnala, chi, in quale lega, per quale motivo, scelto da un elenco chiuso,
+  e quale commento, se riguarda un commento. **Non diciamo mai a nessuno chi ha segnalato**: lo
+  conserviamo solo perché una sola persona non possa gonfiare il conteggio.
 - **I blocchi**: chi blocca chi. La persona che blocchi non viene avvisata.
 - **Se qualcuno infrange le regole**, possiamo togliere ciò che ha scritto, cambiare il suo nome
-  visibile o eliminare il suo account, e prima di eliminarlo gli scriviamo con il motivo. Ciò che
-  viene tolto smette di essere visibile per tutti, ma lo conserviamo per un periodo —come ciò che
-  il filtro mette da parte— nel caso serva, per esempio per gestire un reclamo (§5).
+  visibile o eliminare il suo account, e gli scriviamo via email con il motivo: prima di farlo, se si
+  tratta di eliminare l’account. Ciò che viene tolto smette di essere visibile per tutti, ma lo
+  conserviamo per un periodo —come ciò che il filtro mette da parte— nel caso serva, per esempio per
+  gestire un reclamo (§5).
 
 ### Le notifiche
 
 Se permetti all’app di inviarti notifiche: l’identificativo del tuo dispositivo per le notifiche,
 il suo sistema (iOS o Android) e la sua lingua. Le notifiche possono contenere il nome di una lega
-o il nome visibile di un’altra persona. **Non conserviamo il testo delle notifiche.** Ogni tipo di
+o il nome visibile di un’altra persona. **Non conserviamo il testo delle notifiche**, solo il numero
+e l’ora di uno degli invii, un giorno al massimo, per verificare che ti arrivino. Ogni tipo di
 notifica si può disattivare nelle Impostazioni.
 
 ### Gli acquisti del premium
@@ -112,6 +117,8 @@ Per individuare abusi ed errori, e per poter ripristinare il servizio se qualcos
 
 - **Un registro di ogni richiesta ai nostri server**, con il tuo **indirizzo IP**, il tuo
   identificativo interno, cosa è stato chiesto, il risultato e l’app o il browser che l’ha fatta.
+- **Il registro di sicurezza del nostro account Amazon**, dove resta l’**indirizzo IP** da cui ti
+  registri, entri o si rinnova la tua sessione, con il tuo identificativo interno.
 - **I registri degli errori del server**, con identificativi interni.
 - **Copie di sicurezza** della base di dati.
 
@@ -122,10 +129,10 @@ dispositivo, e la versione dell’app. **Senza il tuo nome, la tua email né il 
 
 ### Gli aggiornamenti dell’app
 
-Perché le correzioni ti arrivino senza aspettare una nuova versione nello store: all’apertura,
-l’app controlla se c’è un aggiornamento. Quella richiesta contiene il tuo **indirizzo IP**, il tuo
-sistema, la versione dell’app e un identificativo casuale di quell’installazione. **Né il tuo
-account né la tua email.**
+Perché le correzioni ti arrivino senza aspettare una nuova versione nello store: all’apertura, e se
+una schermata non funziona, l’app controlla se c’è un aggiornamento. Quella richiesta contiene il
+tuo **indirizzo IP**, il tuo sistema, la versione dell’app e un identificativo casuale di
+quell’installazione. **Né il tuo account né la tua email.**
 
 ### La pubblicità
 
@@ -137,7 +144,7 @@ non ha pubblicità.
   che sia personalizzata e che si salvino o si leggano informazioni sul tuo telefono a questo
   scopo. Lo fa dove la legge lo richiede, come in tutta l’Unione europea. Puoi cambiare idea quando
   vuoi in Impostazioni → Preferenze sulla pubblicità. Se non accetti, Google mostra pubblicità non
-  personalizzata.
+  personalizzata, e dove non te lo chiede siamo noi a chiederla così.
 - **Cosa raccoglie Google** quando mostra e misura la pubblicità, per conto proprio e come titolare
   del trattamento: il tuo indirizzo IP, il modello e il sistema del tuo telefono, la sua lingua,
   come interagisci con la pubblicità e, **solo se lo accetti**, l’identificativo pubblicitario del
@@ -184,7 +191,7 @@ conto e solo per questo:
 | Apple (Apple Push Notification service) | La consegna delle notifiche su iPhone | Stati Uniti e altri paesi |
 | RevenueCat | La verifica degli acquisti fatti nello store; riceve un identificativo casuale del tuo account, non la tua email | Stati Uniti |
 | Sentry | Gli errori dell’app | Germania (UE) |
-| Zoho | La casella di posta dove riceviamo ciò che ci scrivi, e un avviso di ogni segnalazione per un nome o per commenti offensivi —senza dire chi l’ha fatta— | Unione europea |
+| Zoho | La casella di posta dove riceviamo ciò che ci scrivi, e un avviso di ogni segnalazione per un nome o per commenti offensivi —con il commento, se riguarda un commento, e senza dire chi l’ha fatta— | Unione europea |
 | GitHub | L’hosting del sito picktoria.es, dove si trovano questa informativa e i termini. Registra l’indirizzo IP dei visitatori, per la propria sicurezza | Stati Uniti |
 | Google (AdMob) | Mostrare la pubblicità nell’app e avvisarci quando ne hai guardata una fino alla fine. Riceve un identificativo casuale del tuo account, non la tua email | Stati Uniti e altri paesi |
 
@@ -208,19 +215,20 @@ ci obblighi.
 
 | Dati | Per quanto tempo |
 | --- | --- |
-| Il tuo account | Finché non lo elimini. A quel punto viene **reso anonimo all’istante**: la tua email e il tuo nome vengono sostituiti da valori senza significato, esci da tutte le tue leghe, vengono eliminati i tuoi identificativi per le notifiche e anche il tuo account di Amazon Cognito, che conteneva la tua email vera e la tua password |
+| Il tuo account | Finché non lo elimini. A quel punto viene **reso anonimo all’istante**: la tua email e il tuo nome vengono sostituiti da valori senza significato, esci da tutte le tue leghe, vengono eliminati i tuoi identificativi per le notifiche, i blocchi che ti riguardano e anche il tuo account di Amazon Cognito, che conteneva la tua email vera e la tua password |
 | I tuoi pick, se elimini l’account | Restano nelle loro leghe firmati come «Utente eliminato», perché le classifiche di tutti gli altri continuino a tornare |
 | I tuoi commenti, se elimini l’account | Smettono di essere visibili all’istante. Li conserviamo nascosti **fino a un anno**, nel caso si debba gestire un reclamo che li riguarda, e poi vengono cancellati |
 | Ciò che hai scritto, se eliminiamo il tuo account perché hai infranto le regole | Smette di essere visibile all’istante, e lo conserviamo nascosto **fino a un anno**. I tuoi pick restano come «Utente eliminato» |
 | I commenti tolti, o messi da parte dal filtro | Nascosti, **fino a un anno** |
 | Una lega finita | Un anno dalla sua fine, poi viene eliminata con tutto ciò che contiene. Il suo admin può eliminarla prima |
 | I tuoi pick nei migliori pick di tutto Picktoria | Compaiono finché esiste la loro lega e tu ne fai parte. Smettono di comparire all’istante se lo disattivi, se lasci la lega o se elimini il tuo account |
-| Gli acquisti | **Sei anni** dall’acquisto, il tempo per cui la legge obbliga un’attività commerciale a conservare i suoi registri. Se elimini l’account, la traccia dell’acquisto resta senza la tua email né il tuo nome, anche presso RevenueCat |
+| Gli acquisti | **Sei anni** dall’acquisto, il tempo per cui la legge obbliga un’attività commerciale a conservare i suoi registri. Se elimini l’account, la traccia dell’acquisto resta senza la tua email né il tuo nome, anche presso RevenueCat. Un pagamento iniziato e mai concluso, **un mese** |
 | I messaggi all’assistenza | **Un anno** da quando ci scrivi, nella base di dati e nella nostra casella di posta |
 | Il tuo identificativo per le notifiche | Finché non esci su quel dispositivo o elimini l’account |
 | Il pick ottenuto guardando una pubblicità | Come i tuoi pick: con la sua lega |
 | Ciò che Google raccoglie per la pubblicità | Quanto dice la sua informativa sulla privacy |
 | Il registro delle richieste, con l’IP, e gli errori del server | 30 giorni |
+| Il registro di sicurezza del nostro account Amazon, con l’IP delle tue registrazioni e dei tuoi accessi | 90 giorni |
 | Le copie di sicurezza | 7 giorni |
 | Gli errori dell’app | 30 giorni, il tempo per cui Sentry li conserva con il nostro piano |
 

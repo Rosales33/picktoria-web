@@ -12,7 +12,7 @@ traducciones:
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 20 de diciembre de 2026_
+_Última actualización: 25 de diciembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -20,9 +20,10 @@ qué, con quién los compartimos, cuánto tiempo los guardamos y cómo puedes ej
 
 **En corto:** guardamos lo mínimo para que puedas jugar. Tu correo no lo ve nunca nadie más que tú.
 Tus picks acertados pueden salir con tu nombre visible en los mejores picks de todo Picktoria, y si
-no quieres, lo apagas en Ajustes. Todo vive en servidores de la Unión Europea, estés donde estés. En la app del móvil hay anuncios de
-Google, que solo se personalizan si aceptas. No hay herramientas de analítica ni perfiles, y no vendemos tus datos a
-nadie. Si eliminas tu cuenta, se anonimiza en el momento.
+no quieres, lo apagas en Ajustes. Tu cuenta y tus picks viven en servidores de la Unión Europea,
+estés donde estés; algunos de los proveedores que usamos están en Estados Unidos (§4). En la app del
+móvil hay anuncios de Google, que solo se personalizan si aceptas. No hay herramientas de analítica
+ni perfiles, y no vendemos tus datos a nadie. Si eliminas tu cuenta, se anonimiza en el momento.
 
 ## 1. Quién es el responsable
 
@@ -37,8 +38,8 @@ nadie. Si eliminas tu cuenta, se anonimiza en el momento.
 ### Tu cuenta
 
 Para crearla, entrar, verificar tu correo y recuperar el acceso: **tu correo**, **tu contraseña**,
-el **nombre visible** que elijas, si tu correo está verificado, las fechas de alta y de baja y tus
-preferencias de avisos.
+el **nombre visible** que elijas, si tu correo está verificado, las fechas de alta y de baja, qué
+versión de los términos aceptaste y cuándo, y tus preferencias de avisos.
 
 Tu contraseña la gestiona nuestro proveedor de cuentas, Amazon Cognito, que la guarda cifrada y la
 comprueba sin que llegue a nosotros: **no la vemos nunca**. Dentro de tus ligas los demás solo ven
@@ -46,9 +47,9 @@ tu nombre visible; **tu correo no se lo enseñamos a nadie**.
 
 ### El juego
 
-Para prestarte el servicio: las ligas a las que perteneces, con tu papel y tus puntos; tus picks y
-cómo se resolvieron; tus comentarios y reacciones; y el histórico de las temporadas que se
-renuevan. **Esto solo lo ven los miembros de cada liga**, que son privadas: se entra con un código
+Para prestarte el servicio: las ligas a las que perteneces, con tu papel y tus puntos; si creas una,
+la zona horaria de tu móvil, que fija cuándo empieza su semana; tus picks y cómo se resolvieron; tus
+comentarios y reacciones; y el histórico de las temporadas que se renuevan. **Esto solo lo ven los miembros de cada liga**, que son privadas: se entra con un código
 de invitación. Un pick tuyo no lo ven los demás hasta que empieza su partido. **La excepción son tus
 picks acertados**, que pueden salir en los mejores picks de todo Picktoria (justo abajo).
 
@@ -72,21 +73,22 @@ Para que los grupos funcionen y para cumplir las normas de las tiendas de aplica
 
 - **Un filtro de palabras** revisa los comentarios, los nombres visibles y los nombres de las
   ligas. Solo rechaza o aparta texto; no decide nada sobre ti.
-- **Las denuncias**: quién denuncia, a quién, en qué liga y por qué motivo, de una lista cerrada.
-  **Quién denuncia no se le dice nunca a nadie**: lo guardamos solo para que una misma persona no
-  pueda inflar el recuento.
+- **Las denuncias**: quién denuncia, a quién, en qué liga, por qué motivo, de una lista cerrada, y
+  qué comentario, si es por uno. **Quién denuncia no se le dice nunca a nadie**: lo guardamos solo
+  para que una misma persona no pueda inflar el recuento.
 - **Los bloqueos**: quién bloquea a quién. A quien bloqueas no se le avisa.
 - **Si alguien incumple las normas**, podemos retirar lo que escribió, cambiar su nombre visible
-  o eliminar su cuenta, y antes de eliminarla le escribimos con el motivo. Lo retirado deja de
-  verse para todos, pero lo guardamos un tiempo —como lo que aparta el filtro— por si hiciera
-  falta, por ejemplo ante una reclamación (§5).
+  o eliminar su cuenta, y le escribimos a su correo con el motivo: antes de hacerlo, si es eliminar
+  la cuenta. Lo retirado deja de verse para todos, pero lo guardamos un tiempo —como lo que aparta
+  el filtro— por si hiciera falta, por ejemplo ante una reclamación (§5).
 
 ### Los avisos
 
 Si das permiso a la app para mandarte notificaciones: el identificador de tu dispositivo para
 avisos, su sistema (iOS o Android) y su idioma. Los avisos pueden llevar el nombre de una liga o el
-nombre visible de otra persona. **El texto de los avisos no lo guardamos.** Cada tipo de aviso se
-apaga desde Ajustes.
+nombre visible de otra persona. **El texto de los avisos no lo guardamos**, solo el número y la hora
+de uno de los envíos, un día como mucho, para comprobar que te llegan. Cada tipo de aviso se apaga
+desde Ajustes.
 
 ### Las compras del premium
 
@@ -106,6 +108,8 @@ Para detectar abusos y errores y poder recuperar el servicio si algo falla:
 
 - **Un registro de cada petición a nuestros servidores**, con tu **dirección IP**, tu
   identificador interno, qué se pidió, el resultado y la app o el navegador que la hizo.
+- **El registro de seguridad de nuestra cuenta de Amazon**, donde queda la **dirección IP** desde
+  la que te registras, entras o se renueva tu sesión, con tu identificador interno.
 - **Los registros de errores del servidor**, con identificadores internos.
 - **Copias de seguridad** de la base de datos.
 
@@ -116,9 +120,10 @@ la versión de la app. **Sin tu nombre, sin tu correo y sin tu IP.**
 
 ### Las actualizaciones de la app
 
-Para que las correcciones lleguen sin esperar a una versión nueva en la tienda: al abrirse, la app
-pregunta si hay una actualización. En esa petición van tu **dirección IP**, tu sistema, la versión
-de la app y un identificador aleatorio de esa instalación. **Ni tu cuenta ni tu correo.**
+Para que las correcciones lleguen sin esperar a una versión nueva en la tienda: al abrirse, y si una
+pantalla falla, la app pregunta si hay una actualización. En esa petición van tu **dirección IP**,
+tu sistema, la versión de la app y un identificador aleatorio de esa instalación. **Ni tu cuenta ni
+tu correo.**
 
 ### Los anuncios
 
@@ -128,7 +133,8 @@ cuando te quedas sin picks en una liga, para jugar uno más esa semana. En la we
 - **Antes del primer anuncio te preguntamos**, con la herramienta de consentimiento de Google, si
   aceptas que se personalicen y que se guarde o se lea información en tu móvil para ello. Lo hace
   donde la ley lo exige, como en toda la Unión Europea. Lo cambias cuando quieras en Ajustes →
-  Preferencias de anuncios. Si no aceptas, Google enseña anuncios no personalizados.
+  Preferencias de anuncios. Si no aceptas, Google enseña anuncios no personalizados, y donde no te
+  lo pregunta se los pedimos nosotros así.
 - **Lo que recoge Google** al enseñarlos y medirlos, por su cuenta y como responsable: tu dirección
   IP, el modelo y el sistema de tu móvil, el idioma, cómo interactúas con los anuncios y, **solo si
   aceptas**, el identificador de publicidad de tu móvil. **En iPhone no te pedimos permiso para
@@ -175,7 +181,7 @@ y solo para eso:
 | Apple (Apple Push Notification service) | Entregar los avisos en iPhone | EE. UU. y otros |
 | RevenueCat | Comprobar las compras hechas en la tienda; recibe un identificador aleatorio de tu cuenta, no tu correo | EE. UU. |
 | Sentry | Los errores de la app | Alemania (UE) |
-| Zoho | El buzón donde recibimos lo que nos escribes, y el aviso de cada denuncia por un nombre o comentarios ofensivos —sin quién denuncia— | Unión Europea |
+| Zoho | El buzón donde recibimos lo que nos escribes, y el aviso de cada denuncia por un nombre o comentarios ofensivos —con el comentario, si es por uno, y sin quién denuncia— | Unión Europea |
 | GitHub | Alojar la web picktoria.es, donde están esta política y los términos. Registra la dirección IP de quien la visita, para su seguridad | EE. UU. |
 | Google (AdMob) | Enseñar los anuncios en la app y avisarnos de que viste uno entero. Recibe un identificador aleatorio de tu cuenta, no tu correo | EE. UU. y otros |
 
@@ -199,19 +205,20 @@ ley.
 
 | Datos | Cuánto tiempo |
 | --- | --- |
-| Tu cuenta | Hasta que la elimines. Entonces **se anonimiza en el momento**: tu correo y tu nombre se sustituyen por valores sin significado, sales de todas tus ligas, se borran tus identificadores de avisos y se borra tu cuenta de Amazon Cognito, donde estaban tu correo real y tu contraseña |
+| Tu cuenta | Hasta que la elimines. Entonces **se anonimiza en el momento**: tu correo y tu nombre se sustituyen por valores sin significado, sales de todas tus ligas, se borran tus identificadores de avisos y los bloqueos en los que estés, y se borra tu cuenta de Amazon Cognito, donde estaban tu correo real y tu contraseña |
 | Tus picks, si eliminas la cuenta | Se quedan en sus ligas firmados como «Usuario eliminado», para que las clasificaciones de los demás sigan cuadrando |
 | Tus comentarios, si eliminas la cuenta | Dejan de verse en el momento. Los guardamos ocultos **hasta un año**, por si hubiera que atender una reclamación sobre ellos, y después se borran |
 | Lo que escribiste, si eliminamos tu cuenta por incumplir las normas | Deja de verse en el momento, y lo guardamos oculto **hasta un año**. Tus picks se quedan como «Usuario eliminado» |
 | Los comentarios retirados o apartados por el filtro | Ocultos, **hasta un año** |
 | Una liga terminada | Un año desde que termina, y después se borra, con todo lo que había dentro. Su administrador puede borrarla antes |
 | Tus picks en los mejores picks de todo Picktoria | Salen mientras exista su liga y sigas en ella. Dejan de salir en el momento si lo apagas, si sales de la liga o si eliminas tu cuenta |
-| Las compras | **Seis años** desde la compra, que es lo que la ley obliga a conservar los justificantes de un negocio. Si eliminas tu cuenta, el registro de la compra se queda sin tu correo ni tu nombre, también en RevenueCat |
+| Las compras | **Seis años** desde la compra, que es lo que la ley obliga a conservar los justificantes de un negocio. Si eliminas tu cuenta, el registro de la compra se queda sin tu correo ni tu nombre, también en RevenueCat. Un pago que empezaste y no terminaste, **un mes** |
 | Los mensajes a Soporte | **Un año** desde que nos escribes, en la base de datos y en nuestro buzón |
 | Tu identificador de avisos | Hasta que cierres sesión en ese dispositivo o elimines la cuenta |
 | El pick que ganaste viendo un anuncio | Como tus picks: con su liga |
 | Lo que recoge Google para los anuncios | Lo que diga su política de privacidad |
 | El registro de peticiones, con la IP, y los errores del servidor | 30 días |
+| El registro de seguridad de nuestra cuenta de Amazon, con la IP de tus altas y entradas | 90 días |
 | Las copias de seguridad | 7 días |
 | Los errores de la app | 30 días, lo que los conserva Sentry con nuestro plan |
 

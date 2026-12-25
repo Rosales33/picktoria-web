@@ -12,7 +12,7 @@ traducciones:
 
 # Nutzungsbedingungen von Picktoria
 
-_Stand: 21. Dezember 2026_
+_Stand: 25. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/terminos). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -61,8 +61,8 @@ Die Regeln werden in der App erklärt. Das Wichtigste:
 - **Picks werden mit den echten Ergebnissen ausgewertet**, die wir von einem Anbieter von
   Sportdaten bekommen. Wenn uns ein Ergebnis falsch erreicht und wir falsch auswerten, **können
   wir das korrigieren**, Punkte eingeschlossen.
-- **Wenn ein Spiel verschoben oder abgesagt wird**, wird sein Pick annulliert, und du bekommst
-  zurück, was er gekostet hat. In einer Combo wird diese Auswahl annulliert, und du kannst sie
+- **Wenn ein Spiel verschoben oder abgesagt wird**, wird sein Pick annulliert und kostet dich
+  nichts. In einer Combo wird diese Auswahl annulliert, und du kannst sie
   ersetzen oder die Combo so lassen, wie sie ist.
 - **Was von einem Spieler abhängt, zählt, wenn er in der Startelf steht.** Beginnt er auf der
   Bank, wird es annulliert, wie bei einer Verschiebung, auch wenn er später eingewechselt wird.
@@ -112,17 +112,18 @@ keinem Liganamen erlaubt:
 - Spam und Werbung.
 
 **Wie sie durchgesetzt werden**: Ein Wortfilter sortiert das Offensichtlichste aus; jede Person kann
-einen Kommentar oder eine Person **melden** – ohne dass bekannt wird, wer gemeldet hat – und eine
-andere Person **blockieren**, um nicht mehr zu sehen, was sie schreibt. Wer eine Liga verwaltet,
+jemanden aus ihrer Liga oder einen Kommentar dieser Person **melden** – ohne dass bekannt wird, wer
+gemeldet hat – und eine andere Person **blockieren**, um nicht mehr zu sehen, was sie schreibt. Wer eine Liga verwaltet,
 entscheidet über ihre Mitglieder. Und darüber hinaus kann Picktoria **Inhalte entfernen**, **einen
 beleidigenden Namen ändern** und **ein Konto löschen**, das gegen diese Regeln verstößt: Was darin
 geschrieben wurde, ist dann nicht mehr sichtbar, und seine Picks bleiben in ihren Ligen als
 „Gelöschtes Konto“, damit die Tabellen der anderen weiter stimmen. Entscheiden tut immer ein Mensch;
-der Filter sortiert nur Text aus.
+der Filter sortiert nur Text aus. **Der betroffenen Person teilen wir den Grund per E-Mail mit**, und
+sie kann uns antworten, wenn sie das für einen Fehler hält.
 
-**Wenn du auf Picktoria etwas Rechtswidriges siehst**, auch wenn du nicht in dieser Liga bist, sag
-uns über „Melden“ oder per E-Mail an [soporte@picktoria.es](mailto:soporte@picktoria.es) Bescheid: Wir sehen es uns an und
-antworten dir.
+**Wenn du auf Picktoria etwas Rechtswidriges siehst**, egal ob du in dieser Liga bist oder nicht,
+schreib uns an [soporte@picktoria.es](mailto:soporte@picktoria.es), was es ist und wo es steht: Wir sehen es uns an und antworten
+dir.
 
 Was du schreibst, gehört dir. Du erlaubst uns, es zu speichern und innerhalb seiner Ligen
 anzuzeigen (deinen Anzeigenamen auch in den besten Picks von ganz Picktoria, §5), was nötig ist, um

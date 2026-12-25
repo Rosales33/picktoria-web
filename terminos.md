@@ -12,7 +12,7 @@ traducciones:
 
 # Términos y condiciones de Picktoria
 
-_Última actualización: 21 de diciembre de 2026_
+_Última actualización: 25 de diciembre de 2026_
 
 ## 1. Quién presta el servicio
 
@@ -55,7 +55,7 @@ Las reglas se explican dentro de la app. Lo esencial:
 - **Los picks se resuelven con los resultados reales**, que nos da un proveedor de datos
   deportivos. Si un resultado nos llega mal y lo resolvemos mal, **podemos corregirlo**, puntos
   incluidos.
-- **Si un partido se aplaza o se cancela**, su pick se anula y te devolvemos lo que costó. En una
+- **Si un partido se aplaza o se cancela**, su pick se anula y no te cuesta nada. En una
   combinada, se anula esa selección y puedes sustituirla o dejar la combinada como está.
 - **Lo que depende de un jugador cuenta si empieza el partido**. Si empieza en el banquillo, se
   anula, igual que un aplazamiento, aunque salga después. Si es titular y le cambian, cuenta
@@ -103,15 +103,16 @@ visible ni nombre de liga:
 - el spam y la publicidad.
 
 **Cómo se hacen cumplir**: un filtro de palabras aparta lo más evidente; cualquiera puede
-**denunciar** un comentario o a una persona —sin que se sepa quién denuncia— y **bloquear** a otra
-persona para dejar de ver lo que escribe. El administrador de cada liga decide sobre sus miembros.
+**denunciar** a otra persona de su liga, o un comentario suyo —sin que se sepa quién denuncia—, y
+**bloquear** a otra persona para dejar de ver lo que escribe. El administrador de cada liga decide sobre sus miembros.
 Y por encima, Picktoria puede **retirar contenido**, **cambiar un nombre ofensivo** y **eliminar una
 cuenta** que incumpla estas normas: lo que había escrito deja de verse, y sus picks se quedan en
 sus ligas como «Usuario eliminado» para que las clasificaciones de los demás sigan cuadrando.
-Quien decide es siempre una persona; el filtro solo aparta texto.
+Quien decide es siempre una persona; el filtro solo aparta texto. **A quien se lo hacemos le
+escribimos a su correo con el motivo**, y puede contestarnos si cree que es un error.
 
-**Si ves algo ilegal** en Picktoria, aunque no seas de esa liga, avísanos desde Denunciar o
-escribiendo a [soporte@picktoria.es](mailto:soporte@picktoria.es): lo miramos y te contestamos.
+**Si ves algo ilegal** en Picktoria, seas o no de esa liga, escríbenos a [soporte@picktoria.es](mailto:soporte@picktoria.es)
+diciendo qué es y dónde está: lo miramos y te contestamos.
 
 Lo que escribes es tuyo. Nos das permiso para guardarlo y mostrarlo dentro de sus ligas —y tu nombre
 visible, también en los mejores picks de todo Picktoria (§5)—, que es lo que hace falta para prestar

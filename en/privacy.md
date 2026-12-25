@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Privacy Policy
 
-_Last updated: 20 December 2026_
+_Last updated: 25 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -23,9 +23,11 @@ process, why, who we share it with, how long we keep it and how you can exercise
 
 **In short:** we keep the minimum you need to play. Nobody but you ever sees your email address.
 Your winning picks may appear with your display name in Picktoria's best picks, and if you'd rather
-they didn't, you can turn that off in Settings. Everything lives on servers in the European Union, wherever you are. The mobile app shows ads from
-Google, which are only personalised if you agree. There are no analytics tools and no profiling, and we
-don't sell your data to anyone. If you delete your account, it is anonymised on the spot.
+they didn't, you can turn that off in Settings. Your account and your picks live on servers in the
+European Union, wherever you are; some of the providers we use are in the United States (§4). The
+mobile app shows ads from Google, which are only personalised if you agree. There are no analytics
+tools and no profiling, and we don't sell your data to anyone. If you delete your account, it is
+anonymised on the spot.
 
 ## 1. Who is responsible
 
@@ -41,7 +43,7 @@ don't sell your data to anyone. If you delete your account, it is anonymised on 
 
 To create it, sign in, verify your email and recover access: **your email address**, **your
 password**, the **display name** you choose, whether your email is verified, the dates you joined
-and left, and your notification preferences.
+and left, which version of the terms you accepted and when, and your notification preferences.
 
 Your password is handled by our account provider, Amazon Cognito, which stores it encrypted and
 checks it without it ever reaching us: **we never see it**. Inside your leagues the others only
@@ -49,9 +51,9 @@ see your display name; **we never show your email address to anyone**.
 
 ### The game
 
-To provide the service: the leagues you belong to, with your role and your points; your picks and
-how they were resolved; your comments and reactions; and the history of the seasons that are
-renewed. **Only the members of each league see this**, and leagues are private: you join with an
+To provide the service: the leagues you belong to, with your role and your points; if you create one,
+your phone's time zone, which sets when its week starts; your picks and how they were resolved; your
+comments and reactions; and the history of the seasons that are renewed. **Only the members of each league see this**, and leagues are private: you join with an
 invite code. The others can't see a pick of yours until its match starts. **The exception is your
 winning picks**, which may appear in Picktoria's best picks (just below).
 
@@ -75,20 +77,22 @@ So that groups work, and to meet the rules of the app stores:
 
 - **A word filter** checks comments, display names and league names. It only rejects or sets aside
   text; it doesn't decide anything about you.
-- **Reports**: who reports, whom, in which league and for what reason, from a fixed list. **We
-  never tell anyone who reported**: we keep it only so that one person can't inflate the count.
+- **Reports**: who reports, whom, in which league, for what reason, from a fixed list, and which
+  comment, if it's about one. **We never tell anyone who reported**: we keep it only so that one
+  person can't inflate the count.
 - **Blocks**: who blocks whom. The person you block isn't told.
 - **If someone breaks the rules**, we can remove what they wrote, change their display name or
-  delete their account, and before deleting it we write to them with the reason. Whatever is
-  removed stops being visible to everyone, but we keep it for a while —like what the filter sets
-  aside— in case it's needed, for example to deal with a complaint (§5).
+  delete their account, and we email them with the reason: before doing it, if it's deleting the
+  account. Whatever is removed stops being visible to everyone, but we keep it for a while —like
+  what the filter sets aside— in case it's needed, for example to deal with a complaint (§5).
 
 ### Notifications
 
 If you allow the app to send you notifications: your device's identifier for notifications, its
 system (iOS or Android) and its language. Notifications may include the name of a league or the
-display name of another person. **We don't store the text of notifications.** Each type of
-notification can be turned off in Settings.
+display name of another person. **We don't store the text of notifications**, only the number and the
+time of one of them, for a day at most, to check that they reach you. Each type of notification can
+be turned off in Settings.
 
 ### Premium purchases
 
@@ -108,6 +112,8 @@ To detect abuse and errors, and to be able to restore the service if something f
 
 - **A log of every request to our servers**, with your **IP address**, your internal identifier,
   what was requested, the result and the app or browser that made it.
+- **The security log of our Amazon account**, which keeps the **IP address** you sign up, log in or
+  renew your session from, with your internal identifier.
 - **Server error logs**, with internal identifiers.
 - **Backups** of the database.
 
@@ -118,9 +124,10 @@ app version. **Without your name, your email or your IP.**
 
 ### App updates
 
-So that fixes reach you without waiting for a new version in the store: when it opens, the app
-checks whether there's an update. That request carries your **IP address**, your system, the app
-version and a random identifier for that installation. **Not your account or your email.**
+So that fixes reach you without waiting for a new version in the store: when it opens, and if a
+screen fails, the app checks whether there's an update. That request carries your **IP address**,
+your system, the app version and a random identifier for that installation. **Not your account or
+your email.**
 
 ### Ads
 
@@ -131,7 +138,7 @@ watch** when you run out of picks in a league, to play one more that week. The w
   personalised and to information being stored on or read from your phone for that purpose. It
   does so wherever the law requires it, as it does throughout the European Union. You can change it
   whenever you like in Settings → Ad preferences. If you don't agree, Google shows
-  non-personalised ads.
+  non-personalised ads, and where it doesn't ask you, that is what we request.
 - **What Google collects** when it shows and measures ads, on its own account and as a controller:
   your IP address, your phone's model and system, its language, how you interact with the ads and,
   **only if you agree**, your phone's advertising identifier. **On iPhone we don't ask for
@@ -176,7 +183,7 @@ that:
 | Apple (Apple Push Notification service) | Delivering notifications on iPhone | USA and elsewhere |
 | RevenueCat | Checking purchases made in the store; it receives a random identifier for your account, not your email | USA |
 | Sentry | App errors | Germany (EU) |
-| Zoho | The mailbox where we receive what you write to us, and a notice of each report about an offensive name or comments —without who reported it— | European Union |
+| Zoho | The mailbox where we receive what you write to us, and a notice of each report about an offensive name or comments —with the comment, if it's about one, and without who reported it— | European Union |
 | GitHub | Hosting the picktoria.es website, where this policy and the terms are. It logs the IP address of visitors, for its own security | USA |
 | Google (AdMob) | Showing ads in the app and telling us when you've watched one to the end. It receives a random identifier for your account, not your email | USA and elsewhere |
 
@@ -197,19 +204,20 @@ turn that off, as explained in §2. Beyond that, we don't share your data with a
 
 | Data | How long |
 | --- | --- |
-| Your account | Until you delete it. It is then **anonymised on the spot**: your email and your name are replaced with meaningless values, you leave all your leagues, your notification identifiers are deleted and so is your Amazon Cognito account, which held your real email and your password |
+| Your account | Until you delete it. It is then **anonymised on the spot**: your email and your name are replaced with meaningless values, you leave all your leagues, your notification identifiers and any blocks you're part of are deleted, and so is your Amazon Cognito account, which held your real email and your password |
 | Your picks, if you delete your account | They stay in their leagues signed as "Deleted user", so that everyone else's standings still add up |
 | Your comments, if you delete your account | They stop being visible on the spot. We keep them hidden **for up to a year**, in case a complaint about them needs dealing with, and then they're deleted |
 | What you wrote, if we delete your account for breaking the rules | It stops being visible on the spot, and we keep it hidden **for up to a year**. Your picks stay as "Deleted user" |
 | Comments removed, or set aside by the filter | Hidden, **for up to a year** |
 | A finished league | One year from when it ends, and then it's deleted with everything in it. Its admin can delete it sooner |
 | Your picks in Picktoria's best picks | They appear as long as their league exists and you're still in it. They stop appearing on the spot if you turn it off, leave the league or delete your account |
-| Purchases | **Six years** from the purchase, which is how long the law requires a business to keep its records. If you delete your account, the record of the purchase stays without your email or your name, at RevenueCat too |
+| Purchases | **Six years** from the purchase, which is how long the law requires a business to keep its records. If you delete your account, the record of the purchase stays without your email or your name, at RevenueCat too. A payment you started and didn't finish, **one month** |
 | Messages to Support | **One year** from when you write to us, in the database and in our mailbox |
 | Your notification identifier | Until you sign out on that device or delete your account |
 | The pick you earned by watching an ad | Like your picks: with its league |
 | What Google collects for ads | Whatever its privacy policy says |
 | The request log, with the IP, and the server errors | 30 days |
+| The security log of our Amazon account, with the IP you sign up and log in from | 90 days |
 | Backups | 7 days |
 | App errors | 30 days, which is how long Sentry keeps them on our plan |
 

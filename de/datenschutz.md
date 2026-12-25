@@ -12,7 +12,7 @@ traducciones:
 
 # Datenschutzerklärung von Picktoria
 
-_Stand: 20. Dezember 2026_
+_Stand: 25. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/privacidad). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -24,11 +24,11 @@ wie du deine Rechte ausüben kannst.
 
 **Kurz gesagt:** Wir speichern das Minimum, damit du spielen kannst. Deine E-Mail-Adresse sieht nie
 jemand außer dir. Deine richtigen Picks können mit deinem Anzeigenamen in den besten Picks von ganz
-Picktoria erscheinen, und wenn du das nicht willst, schaltest du es in den Einstellungen ab. Alles
-liegt auf Servern in der Europäischen Union, egal wo du bist. In der
-Handy-App gibt es Werbung von Google, die nur personalisiert wird, wenn du zustimmst. Es gibt keine
-Analysetools und keine Profile, und wir verkaufen deine Daten an niemanden. Wenn du dein Konto
-löschst, wird es sofort anonymisiert.
+Picktoria erscheinen, und wenn du das nicht willst, schaltest du es in den Einstellungen ab. Dein
+Konto und deine Picks liegen auf Servern in der Europäischen Union, egal wo du bist; einige der
+Anbieter, die wir nutzen, sitzen in den USA (§4). In der Handy-App gibt es Werbung von Google, die
+nur personalisiert wird, wenn du zustimmst. Es gibt keine Analysetools und keine Profile, und wir
+verkaufen deine Daten an niemanden. Wenn du dein Konto löschst, wird es sofort anonymisiert.
 
 ## 1. Wer verantwortlich ist
 
@@ -44,8 +44,9 @@ löschst, wird es sofort anonymisiert.
 
 Um es zu erstellen, dich anzumelden, deine E-Mail-Adresse zu bestätigen und den Zugang
 wiederherzustellen: **deine E-Mail-Adresse**, **dein Passwort**, der **Anzeigename**, den du
-wählst, ob deine E-Mail-Adresse bestätigt ist, das Datum der Registrierung und der Löschung und
-deine Einstellungen für Benachrichtigungen.
+wählst, ob deine E-Mail-Adresse bestätigt ist, das Datum der Registrierung und der Löschung,
+welche Fassung der Nutzungsbedingungen du wann akzeptiert hast, und deine Einstellungen für
+Benachrichtigungen.
 
 Dein Passwort verwaltet unser Kontoanbieter Amazon Cognito, der es verschlüsselt speichert und
 prüft, ohne dass es bei uns ankommt: **Wir sehen es nie**. In deinen Ligen sehen die anderen nur
@@ -54,7 +55,8 @@ deinen Anzeigenamen; **deine E-Mail-Adresse zeigen wir niemandem**.
 ### Das Spiel
 
 Um dir den Dienst zu erbringen: die Ligen, in denen du bist, mit deiner Rolle und deinen Punkten;
-deine Picks und wie sie ausgewertet wurden; deine Kommentare und Reaktionen; und die Historie der
+wenn du eine erstellst, die Zeitzone deines Handys, die festlegt, wann ihre Woche beginnt; deine
+Picks und wie sie ausgewertet wurden; deine Kommentare und Reaktionen; und die Historie der
 Saisons, die verlängert werden. **Das sehen nur die Mitglieder der jeweiligen Liga**, und die Ligen
 sind privat: Man tritt mit einem Einladungscode bei. Einen Pick von dir sehen die anderen erst, wenn
 sein Spiel beginnt. **Die Ausnahme sind deine richtigen Picks**, die in den besten Picks von ganz
@@ -82,22 +84,24 @@ Damit die Gruppen funktionieren und um die Regeln der App-Stores einzuhalten:
 
 - **Ein Wortfilter** prüft Kommentare, Anzeigenamen und Liganamen. Er weist Text nur zurück oder
   sortiert ihn aus; über dich entscheidet er nichts.
-- **Die Meldungen**: wer meldet, wen, in welcher Liga und aus welchem Grund, aus einer festen Liste.
-  **Wer meldet, wird niemandem mitgeteilt**: Wir speichern es nur, damit dieselbe Person die Zahl der
-  Meldungen nicht künstlich erhöhen kann.
+- **Die Meldungen**: wer meldet, wen, in welcher Liga, aus welchem Grund, aus einer festen Liste, und
+  welchen Kommentar, wenn es um einen geht. **Wer meldet, wird niemandem mitgeteilt**: Wir speichern
+  es nur, damit dieselbe Person die Zahl der Meldungen nicht künstlich erhöhen kann.
 - **Die Blockierungen**: wer wen blockiert. Die blockierte Person wird nicht benachrichtigt.
 - **Wenn jemand gegen die Regeln verstößt**, können wir entfernen, was die Person geschrieben hat,
-  ihren Anzeigenamen ändern oder ihr Konto löschen, und bevor wir es löschen, schreiben wir ihr mit
-  dem Grund. Was entfernt wurde, sieht niemand mehr, aber wir bewahren es eine Zeit lang auf – wie
-  das, was der Filter aussortiert –, falls es nötig wird, zum Beispiel bei einer Beschwerde (§5).
+  ihren Anzeigenamen ändern oder ihr Konto löschen, und wir teilen ihr den Grund per E-Mail mit:
+  bevor wir es tun, wenn es um das Löschen des Kontos geht. Was entfernt wurde, sieht niemand mehr,
+  aber wir bewahren es eine Zeit lang auf – wie das, was der Filter aussortiert –, falls es nötig
+  wird, zum Beispiel bei einer Beschwerde (§5).
 
 ### Die Benachrichtigungen
 
 Wenn du der App erlaubst, dir Benachrichtigungen zu schicken: die Kennung deines Geräts für
 Benachrichtigungen, sein System (iOS oder Android) und seine Sprache. Benachrichtigungen können den
 Namen einer Liga oder den Anzeigenamen einer anderen Person enthalten. **Den Text der
-Benachrichtigungen speichern wir nicht.** Jede Art von Benachrichtigung lässt sich in den
-Einstellungen abschalten.
+Benachrichtigungen speichern wir nicht**, nur die Nummer und die Uhrzeit einer Sendung, höchstens
+einen Tag lang, um zu prüfen, ob sie bei dir ankommen. Jede Art von Benachrichtigung lässt sich in
+den Einstellungen abschalten.
 
 ### Die Premium-Käufe
 
@@ -118,6 +122,8 @@ schiefgeht:
 
 - **Ein Protokoll jeder Anfrage an unsere Server**, mit deiner **IP-Adresse**, deiner internen
   Kennung, was angefragt wurde, dem Ergebnis und der App oder dem Browser, von dem die Anfrage kam.
+- **Das Sicherheitsprotokoll unseres Amazon-Kontos**, in dem die **IP-Adresse** steht, von der aus du
+  dich registrierst, dich anmeldest oder deine Sitzung erneuert wird, mit deiner internen Kennung.
 - **Die Fehlerprotokolle des Servers**, mit internen Kennungen.
 - **Sicherungskopien** der Datenbank.
 
@@ -129,10 +135,10 @@ deine IP-Adresse.**
 
 ### Die Updates der App
 
-Damit Korrekturen ankommen, ohne auf eine neue Version im Store zu warten: Beim Öffnen fragt die
-App, ob es ein Update gibt. In dieser Anfrage stecken deine **IP-Adresse**, dein System, die
-Version der App und eine zufällige Kennung dieser Installation. **Weder dein Konto noch deine
-E-Mail-Adresse.**
+Damit Korrekturen ankommen, ohne auf eine neue Version im Store zu warten: Beim Öffnen, und wenn ein
+Bildschirm nicht funktioniert, fragt die App, ob es ein Update gibt. In dieser Anfrage stecken deine
+**IP-Adresse**, dein System, die Version der App und eine zufällige Kennung dieser Installation.
+**Weder dein Konto noch deine E-Mail-Adresse.**
 
 ### Die Werbung
 
@@ -144,7 +150,8 @@ spielen. Auf der Website gibt es keine Werbung.
   dass sie personalisiert wird und dass dafür Informationen auf deinem Handy gespeichert oder
   ausgelesen werden. Das geschieht dort, wo das Gesetz es verlangt, etwa in der ganzen Europäischen
   Union. Du kannst das jederzeit unter Einstellungen → Werbeeinstellungen ändern. Wenn du nicht
-  zustimmst, zeigt Google nicht personalisierte Werbung.
+  zustimmst, zeigt Google nicht personalisierte Werbung, und wo es dich nicht fragt, fordern wir sie
+  von uns aus so an.
 - **Was Google erhebt**, wenn es die Werbung zeigt und misst, auf eigene Rechnung und als
   Verantwortlicher: deine IP-Adresse, das Modell und das System deines Handys, die Sprache, wie du
   mit der Werbung interagierst und, **nur wenn du zustimmst**, die Werbe-ID deines Handys. **Auf
@@ -193,7 +200,7 @@ und nur dafür verarbeiten:
 | Apple (Apple Push Notification service) | Benachrichtigungen auf dem iPhone zustellen | USA und andere |
 | RevenueCat | Die Käufe im Store prüfen; erhält eine zufällige Kennung deines Kontos, nicht deine E-Mail-Adresse | USA |
 | Sentry | Die Fehler der App | Deutschland (EU) |
-| Zoho | Das Postfach, in dem wir empfangen, was du uns schreibst, und den Hinweis auf jede Meldung wegen eines Namens oder beleidigender Kommentare – ohne, wer meldet | Europäische Union |
+| Zoho | Das Postfach, in dem wir empfangen, was du uns schreibst, und den Hinweis auf jede Meldung wegen eines Namens oder beleidigender Kommentare – mit dem Kommentar, wenn es um einen geht, und ohne, wer meldet | Europäische Union |
 | GitHub | Das Hosting der Website picktoria.es, auf der diese Erklärung und die Nutzungsbedingungen stehen. Speichert zu seiner Sicherheit die IP-Adresse der Besucher | USA |
 | Google (AdMob) | Die Werbung in der App zeigen und uns mitteilen, dass du eine ganz gesehen hast. Erhält eine zufällige Kennung deines Kontos, nicht deine E-Mail-Adresse | USA und andere |
 
@@ -217,19 +224,20 @@ es.
 
 | Daten | Wie lange |
 | --- | --- |
-| Dein Konto | Bis du es löschst. Dann **wird es sofort anonymisiert**: Deine E-Mail-Adresse und dein Name werden durch bedeutungslose Werte ersetzt, du verlässt alle deine Ligen, deine Benachrichtigungskennungen werden gelöscht, und dein Konto bei Amazon Cognito, wo deine echte E-Mail-Adresse und dein Passwort lagen, wird gelöscht |
+| Dein Konto | Bis du es löschst. Dann **wird es sofort anonymisiert**: Deine E-Mail-Adresse und dein Name werden durch bedeutungslose Werte ersetzt, du verlässt alle deine Ligen, deine Benachrichtigungskennungen und die Blockierungen, die dich betreffen, werden gelöscht, und dein Konto bei Amazon Cognito, wo deine echte E-Mail-Adresse und dein Passwort lagen, wird gelöscht |
 | Deine Picks, wenn du das Konto löschst | Sie bleiben in ihren Ligen, gekennzeichnet als „Gelöschtes Konto“, damit die Tabellen der anderen weiter stimmen |
 | Deine Kommentare, wenn du das Konto löschst | Sie sind sofort nicht mehr sichtbar. Wir bewahren sie **bis zu einem Jahr** verborgen auf, falls eine Beschwerde dazu bearbeitet werden muss, danach werden sie gelöscht |
 | Was du geschrieben hast, wenn wir dein Konto wegen eines Regelverstoßes löschen | Es ist sofort nicht mehr sichtbar, und wir bewahren es **bis zu einem Jahr** verborgen auf. Deine Picks bleiben als „Gelöschtes Konto“ |
 | Die Kommentare, die entfernt oder vom Filter aussortiert wurden | Verborgen, **bis zu einem Jahr** |
 | Eine beendete Liga | Ein Jahr ab ihrem Ende, danach wird sie gelöscht, mit allem, was sie enthielt. Wer sie verwaltet, kann sie vorher löschen |
 | Deine Picks in den besten Picks von ganz Picktoria | Sie erscheinen, solange ihre Liga besteht und du in ihr bist. Sie erscheinen sofort nicht mehr, wenn du es abschaltest, die Liga verlässt oder dein Konto löschst |
-| Die Käufe | **Sechs Jahre** ab dem Kauf, so lange verpflichtet das Gesetz, die Belege eines Geschäfts aufzubewahren. Wenn du dein Konto löschst, bleibt die Aufzeichnung des Kaufs ohne deine E-Mail-Adresse und ohne deinen Namen erhalten, auch bei RevenueCat |
+| Die Käufe | **Sechs Jahre** ab dem Kauf, so lange verpflichtet das Gesetz, die Belege eines Geschäfts aufzubewahren. Wenn du dein Konto löschst, bleibt die Aufzeichnung des Kaufs ohne deine E-Mail-Adresse und ohne deinen Namen erhalten, auch bei RevenueCat. Eine begonnene und nie abgeschlossene Zahlung: **einen Monat** |
 | Die Nachrichten an den Support | **Ein Jahr** ab deiner Nachricht, in der Datenbank und in unserem Postfach |
 | Deine Benachrichtigungskennung | Bis du dich auf diesem Gerät abmeldest oder das Konto löschst |
 | Der Pick, den du durch eine Werbung bekommen hast | Wie deine Picks: mit seiner Liga |
 | Was Google für die Werbung erhebt | So lange, wie es seine Datenschutzerklärung vorsieht |
 | Das Protokoll der Anfragen, mit der IP-Adresse, und die Fehler des Servers | 30 Tage |
+| Das Sicherheitsprotokoll unseres Amazon-Kontos, mit der IP-Adresse deiner Registrierungen und Anmeldungen | 90 Tage |
 | Die Sicherungskopien | 7 Tage |
 | Die Fehler der App | 30 Tage, so lange bewahrt Sentry sie in unserem Tarif auf |
 

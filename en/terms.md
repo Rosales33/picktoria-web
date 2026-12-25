@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Terms and Conditions
 
-_Last updated: 21 December 2026_
+_Last updated: 25 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/terminos). If the two ever
 say different things, the one more favourable to you applies._
@@ -57,7 +57,7 @@ The rules are explained in the app. The essentials:
   confirm a pick: the pick keeps the multiplier you saw when you confirmed it.
 - **Picks are resolved with the real results**, which reach us from a sports data provider. If a
   result reaches us wrong and we resolve it wrong, **we can correct it**, points included.
-- **If a match is postponed or cancelled**, its pick is cancelled and we give back what it cost.
+- **If a match is postponed or cancelled**, its pick is cancelled and it costs you nothing.
   In a combo, that selection is cancelled and you can replace it or leave the combo as it is.
 - **Whatever depends on a player counts if they start the match**. If they start on the bench,
   it's cancelled, just like a postponement, even if they come on later. If they start and are
@@ -103,16 +103,17 @@ league name:
 - pretending to be someone else;
 - spam and advertising.
 
-**How they're enforced**: a word filter sets aside the most obvious; anyone can **report** a
-comment or a person —without anyone knowing who reported— and **block** another person to stop
-seeing what they write. Each league's admin decides about its members. And above that, Picktoria
+**How they're enforced**: a word filter sets aside the most obvious; anyone can **report** someone
+in their league, or a comment of theirs —without anyone knowing who reported— and **block** another
+person to stop seeing what they write. Each league's admin decides about its members. And above that, Picktoria
 can **remove content**, **change an offensive name** and **delete an account** that breaks these
 rules: what it had written stops being visible, and its picks stay in their leagues as "Deleted
 user" so that everyone else's standings still add up. The decision is always made by a person; the
-filter only sets text aside.
+filter only sets text aside. **We email the person it affects with the reason**, and they can reply
+if they think it's a mistake.
 
-**If you see something illegal** in Picktoria, even if you're not in that league, tell us with
-Report or by writing to [soporte@picktoria.es](mailto:soporte@picktoria.es): we'll look into it and get back to you.
+**If you see something illegal** in Picktoria, whether or not you're in that league, write to us at
+[soporte@picktoria.es](mailto:soporte@picktoria.es) saying what it is and where: we'll look into it and get back to you.
 
 What you write is yours. You give us permission to store it and show it within its leagues —and
 your display name, also in Picktoria's best picks (§5)— which is what's needed to provide the

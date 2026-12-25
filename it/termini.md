@@ -12,7 +12,7 @@ traducciones:
 
 # Termini e condizioni di Picktoria
 
-_Aggiornati il 21 dicembre 2026_
+_Aggiornati il 25 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/terminos). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -59,9 +59,9 @@ Le regole sono spiegate nell’app. L’essenziale:
 - **I pick si risolvono con i risultati reali**, che ci arrivano da un fornitore di dati sportivi.
   Se un risultato ci arriva sbagliato e lo risolviamo male, **possiamo correggerlo**, punti
   compresi.
-- **Se una partita viene rinviata o annullata**, il suo pick viene annullato e ti restituiamo
-  quello che costava. In un combo, quella selezione si annulla e puoi sostituirla o lasciare il
-  combo così com’è.
+- **Se una partita viene rinviata o annullata**, il suo pick viene annullato e non ti costa
+  nulla. In un combo, quella selezione si annulla e puoi sostituirla o lasciare il combo così
+  com’è.
 - **Ciò che dipende da un giocatore conta se parte titolare**. Se parte dalla panchina, si annulla,
   come per un rinvio, anche se poi entra. Se parte titolare e viene sostituito, conta anche ciò che
   fa il suo sostituto: «segna» è giusto se segna lui o il suo sostituto, e «non segna» è giusto se
@@ -108,16 +108,17 @@ nome di lega:
 - spam e pubblicità.
 
 **Come si applicano**: un filtro di parole mette da parte le cose più evidenti; chiunque può
-**segnalare** un commento o una persona —senza che nessuno sappia chi ha segnalato— e **bloccare**
-un’altra persona per non vedere più ciò che scrive. L’admin di ogni lega decide sui suoi membri. E
+**segnalare** una persona della sua lega, o un suo commento —senza che nessuno sappia chi ha
+segnalato— e **bloccare** un’altra persona per non vedere più ciò che scrive. L’admin di ogni lega decide sui suoi membri. E
 al di sopra, Picktoria può **togliere contenuti**, **cambiare un nome offensivo** ed **eliminare
 un account** che infrange queste regole: ciò che aveva scritto smette di essere visibile, e i suoi
 pick restano nelle loro leghe come «Utente eliminato» perché le classifiche di tutti gli altri
 continuino a tornare. La decisione la prende sempre una persona; il filtro si limita a mettere da
-parte.
+parte. **Alla persona interessata scriviamo via email con il motivo**, e può risponderci se pensa che
+sia un errore.
 
-**Se vedi qualcosa di illegale** su Picktoria, anche se non sei in quella lega, diccelo con
-Segnala o scrivendo a [soporte@picktoria.es](mailto:soporte@picktoria.es): lo esamineremo e ti risponderemo.
+**Se vedi qualcosa di illegale** su Picktoria, che tu sia o no in quella lega, scrivici a
+[soporte@picktoria.es](mailto:soporte@picktoria.es) dicendo che cos’è e dove si trova: lo esamineremo e ti risponderemo.
 
 Ciò che scrivi è tuo. Ci dai il permesso di conservarlo e di mostrarlo nelle sue leghe —e il tuo
 nome visibile, anche nei migliori pick di tutto Picktoria (§5)—, che è ciò che serve per fornire il
