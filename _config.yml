@@ -8,5 +8,9 @@ markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
+# Las fichas de la app: las mismas que abre ella (`apps/mobile/src/actualizacion.ts`).
+tiendas:
+  apple: https://apps.apple.com/app/id6834381863
+  google: https://play.google.com/store/apps/details?id=com.picktoria.app
 exclude:
   - README.md

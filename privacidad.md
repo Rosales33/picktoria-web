@@ -12,7 +12,7 @@ traducciones:
 
 # Política de privacidad de Picktoria
 
-_Última actualización: 26 de diciembre de 2026_
+_Última actualización: 27 de diciembre de 2026_
 
 Picktoria es una app para competir con tus amigos prediciendo resultados deportivos, en ligas
 privadas y con puntos que no valen dinero. Esta política explica qué datos tuyos tratamos, para
@@ -39,11 +39,12 @@ ni perfiles, y no vendemos tus datos a nadie. Si eliminas tu cuenta, se anonimiz
 
 Para crearla, entrar, verificar tu correo y recuperar el acceso: **tu correo**, **tu contraseña**,
 el **nombre visible** que elijas, si tu correo está verificado, las fechas de alta y de baja, qué
-versión de los términos aceptaste y cuándo, y tus preferencias de avisos.
+versión de los términos aceptaste y cuándo, y tus preferencias de avisos. Y si cambias **tu
+camiseta** en Ajustes, la que elijas: sus dos colores, su dibujo y la letra o el número del pecho.
 
 Tu contraseña la gestiona nuestro proveedor de cuentas, Amazon Cognito, que la guarda cifrada y la
 comprueba sin que llegue a nosotros: **no la vemos nunca**. Dentro de tus ligas los demás solo ven
-tu nombre visible; **tu correo no se lo enseñamos a nadie**.
+tu nombre visible y tu camiseta; **tu correo no se lo enseñamos a nadie**.
 
 ### El juego
 
@@ -196,7 +197,7 @@ anuncios** (§2), según su política de privacidad
 Google y RevenueCat. Apple y Google entregan los avisos como parte de los sistemas de tu móvil, con
 sus propias garantías.
 
-**Los demás miembros de tus ligas** ven tu nombre visible y lo que haces dentro de ellas, y
+**Los demás miembros de tus ligas** ven tu nombre visible, tu camiseta y lo que haces dentro de ellas, y
 **cualquiera que use Picktoria**, tus picks acertados con tu nombre visible en los mejores picks si
 no lo apagas, tal como se explica en el §2. Fuera de eso, no compartimos tus datos con nadie, salvo que nos lo exija la
 ley.
@@ -205,7 +206,7 @@ ley.
 
 | Datos | Cuánto tiempo |
 | --- | --- |
-| Tu cuenta | Hasta que la elimines. Entonces **se anonimiza en el momento**: tu correo y tu nombre se sustituyen por valores sin significado, sales de todas tus ligas, se borran tus identificadores de avisos y los bloqueos en los que estés, y se borra tu cuenta de Amazon Cognito, donde estaban tu correo real y tu contraseña |
+| Tu cuenta | Hasta que la elimines. Entonces **se anonimiza en el momento**: tu correo y tu nombre se sustituyen por valores sin significado, sales de todas tus ligas, se borran la camiseta que elegiste, tus identificadores de avisos y los bloqueos en los que estés, y se borra tu cuenta de Amazon Cognito, donde estaban tu correo real y tu contraseña |
 | Tus picks, si eliminas la cuenta | Se quedan en sus ligas firmados como «Usuario eliminado», para que las clasificaciones de los demás sigan cuadrando |
 | Tus comentarios, si eliminas la cuenta | Dejan de verse en el momento. Los guardamos ocultos **hasta un año**, por si hubiera que atender una reclamación sobre ellos, y después se borran |
 | Lo que escribiste, si eliminamos tu cuenta por incumplir las normas | Deja de verse en el momento, y lo guardamos oculto **hasta un año**. Tus picks se quedan como «Usuario eliminado» |
@@ -231,7 +232,7 @@ Puedes pedirnos en cualquier momento **acceder** a tus datos, **rectificarlos**,
 - **Eliminar tu cuenta** lo puedes hacer tú mismo desde Ajustes, y es inmediato. Si no puedes
   abrir la app, en [picktoria.es/borrar-cuenta](https://picktoria.es/borrar-cuenta) te explicamos
   cómo pedírnoslo.
-- **Tu nombre visible** lo cambias desde Ajustes. Para cambiar tu correo, escríbenos.
+- **Tu nombre visible y tu camiseta** los cambias desde Ajustes. Para cambiar tu correo, escríbenos.
 - **Salir en los mejores picks** lo apagas en Ajustes → Privacidad, y con eso te opones a ese
   tratamiento: tus picks dejan de salir en el momento.
 - **Los avisos** los apagas desde Ajustes o desde los permisos de tu móvil; con eso retiras el

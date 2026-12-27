@@ -12,7 +12,7 @@ traducciones:
 
 # Informativa sulla privacy di Picktoria
 
-_Aggiornata il 26 dicembre 2026_
+_Aggiornata il 27 dicembre 2026_
 
 _Questa è una traduzione dell’[originale in spagnolo](https://picktoria.es/privacidad). Se un giorno
 le due versioni dicessero cose diverse, vale quella più favorevole per te._
@@ -45,11 +45,12 @@ il tuo account, viene reso anonimo all’istante.
 Per crearlo, accedere, verificare la tua email e recuperare l’accesso: **il tuo indirizzo email**,
 **la tua password**, il **nome visibile** che scegli, se la tua email è verificata, le date di
 iscrizione e di uscita, quale versione dei termini hai accettato e quando, e le tue preferenze sulle
-notifiche.
+notifiche. E se cambi **la tua maglia** nelle Impostazioni, quella che scegli: i suoi due colori, il
+suo motivo e la lettera o il numero sul petto.
 
 La tua password la gestisce il nostro fornitore di account, Amazon Cognito, che la conserva
 cifrata e la verifica senza che arrivi mai a noi: **non la vediamo mai**. Nelle tue leghe gli altri
-vedono solo il tuo nome visibile; **non mostriamo mai il tuo indirizzo email a nessuno**.
+vedono solo il tuo nome visibile e la tua maglia; **non mostriamo mai il tuo indirizzo email a nessuno**.
 
 ### Il gioco
 
@@ -206,7 +207,7 @@ Google, o sulle **clausole contrattuali tipo** della Commissione europea, che fa
 nostri contratti con Google e RevenueCat. Apple e Google consegnano le notifiche come parte dei
 sistemi del tuo telefono, con le proprie garanzie.
 
-**Gli altri membri delle tue leghe** vedono il tuo nome visibile e ciò che fai in esse, e **chiunque
+**Gli altri membri delle tue leghe** vedono il tuo nome visibile, la tua maglia e ciò che fai in esse, e **chiunque
 usi Picktoria** i tuoi pick vinti con il tuo nome visibile nei migliori pick, a meno che tu non lo
 disattivi, come spiegato al §2. Oltre a questo, non condividiamo i tuoi dati con nessuno, a meno che la legge non
 ci obblighi.
@@ -215,7 +216,7 @@ ci obblighi.
 
 | Dati | Per quanto tempo |
 | --- | --- |
-| Il tuo account | Finché non lo elimini. A quel punto viene **reso anonimo all’istante**: la tua email e il tuo nome vengono sostituiti da valori senza significato, esci da tutte le tue leghe, vengono eliminati i tuoi identificativi per le notifiche, i blocchi che ti riguardano e anche il tuo account di Amazon Cognito, che conteneva la tua email vera e la tua password |
+| Il tuo account | Finché non lo elimini. A quel punto viene **reso anonimo all’istante**: la tua email e il tuo nome vengono sostituiti da valori senza significato, esci da tutte le tue leghe, vengono eliminati la maglia che hai scelto, i tuoi identificativi per le notifiche, i blocchi che ti riguardano e anche il tuo account di Amazon Cognito, che conteneva la tua email vera e la tua password |
 | I tuoi pick, se elimini l’account | Restano nelle loro leghe firmati come «Utente eliminato», perché le classifiche di tutti gli altri continuino a tornare |
 | I tuoi commenti, se elimini l’account | Smettono di essere visibili all’istante. Li conserviamo nascosti **fino a un anno**, nel caso si debba gestire un reclamo che li riguarda, e poi vengono cancellati |
 | Ciò che hai scritto, se eliminiamo il tuo account perché hai infranto le regole | Smette di essere visibile all’istante, e lo conserviamo nascosto **fino a un anno**. I tuoi pick restano come «Utente eliminato» |
@@ -242,7 +243,7 @@ servizio (**portabilità**).
 - **Eliminare il tuo account** puoi farlo direttamente dalle Impostazioni, ed è immediato. Se non
   riesci ad aprire l’app, [picktoria.es/it/elimina-account](https://picktoria.es/it/elimina-account)
   spiega come chiedercelo.
-- **Il tuo nome visibile** si cambia nelle Impostazioni. Per cambiare indirizzo email, scrivici.
+- **Il tuo nome visibile e la tua maglia** si cambiano nelle Impostazioni. Per cambiare indirizzo email, scrivici.
 - **Comparire nei migliori pick** si disattiva in Impostazioni → Privacy, ed è così che ti opponi:
   i tuoi pick smettono di comparire all’istante.
 - **Le notifiche** si disattivano nelle Impostazioni o nei permessi del tuo telefono; così ritiri

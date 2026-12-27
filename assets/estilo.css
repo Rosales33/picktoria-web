@@ -13,12 +13,12 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --fondo: #141418;
+    --fondo: #15131d;
     --texto: #f3f3f6;
-    --texto-suave: #a9a7b3;
-    --linea: #2d2c34;
+    --texto-suave: #aba5c0;
+    --linea: #2d2940;
     --acento: #a68cff;
-    --codigo: #1f1f26;
+    --codigo: #1f1c2b;
   }
 }
 
@@ -165,6 +165,29 @@ th {
    `scripts/publicar_web.py`. */
 table.sin-cabecera thead {
   display: none;
+}
+
+/* El enlace de la invitación (`unirse.html`): el código, para teclearlo en el móvil, y las dos
+   tiendas. */
+.codigo-de-liga {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1.75rem;
+  letter-spacing: 0.2em;
+}
+
+.tiendas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.tiendas a {
+  padding: 0.65rem 1.25rem;
+  border: 1px solid var(--acento);
+  border-radius: 2px;
+  font-weight: 600;
+  text-decoration: none;
 }
 
 .pie {

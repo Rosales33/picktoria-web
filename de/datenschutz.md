@@ -12,7 +12,7 @@ traducciones:
 
 # Datenschutzerklärung von Picktoria
 
-_Stand: 26. Dezember 2026_
+_Stand: 27. Dezember 2026_
 
 _Dies ist eine Übersetzung des [spanischen Originals](https://picktoria.es/privacidad). Sollten die
 beiden Fassungen einmal voneinander abweichen, gilt die für dich günstigere._
@@ -46,11 +46,12 @@ Um es zu erstellen, dich anzumelden, deine E-Mail-Adresse zu bestätigen und den
 wiederherzustellen: **deine E-Mail-Adresse**, **dein Passwort**, der **Anzeigename**, den du
 wählst, ob deine E-Mail-Adresse bestätigt ist, das Datum der Registrierung und der Löschung,
 welche Fassung der Nutzungsbedingungen du wann akzeptiert hast, und deine Einstellungen für
-Benachrichtigungen.
+Benachrichtigungen. Und wenn du **dein Trikot** in den Einstellungen änderst, das von dir gewählte:
+seine zwei Farben, sein Muster und der Buchstabe oder die Zahl auf der Brust.
 
 Dein Passwort verwaltet unser Kontoanbieter Amazon Cognito, der es verschlüsselt speichert und
 prüft, ohne dass es bei uns ankommt: **Wir sehen es nie**. In deinen Ligen sehen die anderen nur
-deinen Anzeigenamen; **deine E-Mail-Adresse zeigen wir niemandem**.
+deinen Anzeigenamen und dein Trikot; **deine E-Mail-Adresse zeigen wir niemandem**.
 
 ### Das Spiel
 
@@ -215,7 +216,7 @@ oder auf die **Standardvertragsklauseln** der Europäischen Kommission, die Teil
 Google und RevenueCat sind. Apple und Google stellen die Benachrichtigungen als Teil der Systeme
 deines Handys zu, mit ihren eigenen Garantien.
 
-**Die anderen Mitglieder deiner Ligen** sehen deinen Anzeigenamen und was du in ihnen tust, und
+**Die anderen Mitglieder deiner Ligen** sehen deinen Anzeigenamen, dein Trikot und was du in ihnen tust, und
 **wer Picktoria nutzt**, sieht deine richtigen Picks mit deinem Anzeigenamen in den besten Picks,
 wenn du es nicht abschaltest, wie in §2 erklärt. Darüber hinaus teilen wir deine Daten mit niemandem, es sei denn, das Gesetz verlangt
 es.
@@ -224,7 +225,7 @@ es.
 
 | Daten | Wie lange |
 | --- | --- |
-| Dein Konto | Bis du es löschst. Dann **wird es sofort anonymisiert**: Deine E-Mail-Adresse und dein Name werden durch bedeutungslose Werte ersetzt, du verlässt alle deine Ligen, deine Benachrichtigungskennungen und die Blockierungen, die dich betreffen, werden gelöscht, und dein Konto bei Amazon Cognito, wo deine echte E-Mail-Adresse und dein Passwort lagen, wird gelöscht |
+| Dein Konto | Bis du es löschst. Dann **wird es sofort anonymisiert**: Deine E-Mail-Adresse und dein Name werden durch bedeutungslose Werte ersetzt, du verlässt alle deine Ligen; das Trikot, das du gewählt hast, deine Benachrichtigungskennungen und die Blockierungen, die dich betreffen, werden gelöscht, und dein Konto bei Amazon Cognito, wo deine echte E-Mail-Adresse und dein Passwort lagen, wird gelöscht |
 | Deine Picks, wenn du das Konto löschst | Sie bleiben in ihren Ligen, gekennzeichnet als „Gelöschtes Konto“, damit die Tabellen der anderen weiter stimmen |
 | Deine Kommentare, wenn du das Konto löschst | Sie sind sofort nicht mehr sichtbar. Wir bewahren sie **bis zu einem Jahr** verborgen auf, falls eine Beschwerde dazu bearbeitet werden muss, danach werden sie gelöscht |
 | Was du geschrieben hast, wenn wir dein Konto wegen eines Regelverstoßes löschen | Es ist sofort nicht mehr sichtbar, und wir bewahren es **bis zu einem Jahr** verborgen auf. Deine Picks bleiben als „Gelöschtes Konto“ |
@@ -252,7 +253,7 @@ und sie zu einem anderen Dienst mitzunehmen (**Datenübertragbarkeit**).
   nicht öffnen kannst, erklären wir dir unter
   [picktoria.es/de/konto-loeschen](https://picktoria.es/de/konto-loeschen), wie du uns darum
   bittest.
-- **Deinen Anzeigenamen** änderst du in den Einstellungen. Um deine E-Mail-Adresse zu ändern,
+- **Deinen Anzeigenamen und dein Trikot** änderst du in den Einstellungen. Um deine E-Mail-Adresse zu ändern,
   schreib uns.
 - **In den besten Picks erscheinen** schaltest du unter Einstellungen → Datenschutz ab, und damit
   widersprichst du dieser Verarbeitung: Deine Picks erscheinen sofort nicht mehr.

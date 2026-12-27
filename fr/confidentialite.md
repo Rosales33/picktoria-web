@@ -12,7 +12,7 @@ traducciones:
 
 # Politique de confidentialité de Picktoria
 
-_Mis à jour le 26 décembre 2026_
+_Mis à jour le 27 décembre 2026_
 
 _Ceci est une traduction de l’[original en espagnol](https://picktoria.es/privacidad). Si les deux
 versions disaient un jour des choses différentes, c’est la plus favorable pour toi qui s’applique._
@@ -46,11 +46,12 @@ est anonymisé immédiatement.
 Pour le créer, te connecter, vérifier ton e-mail et récupérer l’accès : **ton adresse e-mail**,
 **ton mot de passe**, le **nom affiché** que tu choisis, si ton e-mail est vérifié ou non, les
 dates d’inscription et de départ, la version des conditions que tu as acceptée et quand, et tes
-préférences de notifications.
+préférences de notifications. Et si tu changes **ton maillot** dans les Paramètres, celui que tu
+choisis : ses deux couleurs, son motif et la lettre ou le numéro sur la poitrine.
 
 Ton mot de passe est géré par notre fournisseur de comptes, Amazon Cognito, qui le stocke chiffré
 et le vérifie sans qu’il nous parvienne jamais : **nous ne le voyons jamais**. Dans tes ligues, les
-autres ne voient que ton nom affiché ; **nous ne montrons jamais ton adresse e-mail à personne**.
+autres ne voient que ton nom affiché et ton maillot ; **nous ne montrons jamais ton adresse e-mail à personne**.
 
 ### Le jeu
 
@@ -212,7 +213,7 @@ Google, ou sur les **clauses contractuelles types** de la Commission européenne
 nos contrats avec Google et RevenueCat. Apple et Google remettent les notifications dans le cadre
 des systèmes de ton téléphone, avec leurs propres garanties.
 
-**Les autres membres de tes ligues** voient ton nom affiché et ce que tu y fais, et **tous ceux qui
+**Les autres membres de tes ligues** voient ton nom affiché, ton maillot et ce que tu y fais, et **tous ceux qui
 utilisent Picktoria**, tes picks gagnés avec ton nom affiché dans les meilleurs picks, sauf si tu le
 désactives, comme expliqué au §2. Au-delà, nous ne partageons tes données avec personne, sauf si la loi nous y oblige.
 
@@ -220,7 +221,7 @@ désactives, comme expliqué au §2. Au-delà, nous ne partageons tes données a
 
 | Données | Combien de temps |
 | --- | --- |
-| Ton compte | Jusqu’à ce que tu le supprimes. Il est alors **anonymisé immédiatement** : ton e-mail et ton nom sont remplacés par des valeurs sans signification, tu quittes toutes tes ligues, tes identifiants de notification et les blocages qui te concernent sont supprimés, ainsi que ton compte Amazon Cognito, qui contenait ton vrai e-mail et ton mot de passe |
+| Ton compte | Jusqu’à ce que tu le supprimes. Il est alors **anonymisé immédiatement** : ton e-mail et ton nom sont remplacés par des valeurs sans signification, tu quittes toutes tes ligues ; le maillot que tu as choisi, tes identifiants de notification et les blocages qui te concernent sont supprimés, ainsi que ton compte Amazon Cognito, qui contenait ton vrai e-mail et ton mot de passe |
 | Tes picks, si tu supprimes ton compte | Ils restent dans leurs ligues, signés « Utilisateur supprimé », pour que les classements des autres restent justes |
 | Tes commentaires, si tu supprimes ton compte | Ils cessent immédiatement d’être visibles. Nous les gardons cachés **jusqu’à un an**, au cas où une réclamation à leur sujet devrait être traitée, puis ils sont supprimés |
 | Ce que tu as écrit, si nous supprimons ton compte pour avoir enfreint les règles | Cela cesse immédiatement d’être visible, et nous le gardons caché **jusqu’à un an**. Tes picks restent comme « Utilisateur supprimé » |
@@ -247,7 +248,7 @@ autre service (**portabilité**).
 - **Supprimer ton compte**, tu peux le faire toi-même depuis les Paramètres, et c’est immédiat. Si
   tu ne peux pas ouvrir l’app, [picktoria.es/fr/supprimer-compte](https://picktoria.es/fr/supprimer-compte)
   explique comment nous le demander.
-- **Ton nom affiché** se modifie dans les Paramètres. Pour changer d’adresse e-mail, écris-nous.
+- **Ton nom affiché et ton maillot** se modifient dans les Paramètres. Pour changer d’adresse e-mail, écris-nous.
 - **Apparaître dans les meilleurs picks** se désactive dans Paramètres → Confidentialité, et c’est
   ainsi que tu t’y opposes : tes picks n’apparaissent plus, immédiatement.
 - **Les notifications** se désactivent dans les Paramètres ou dans les autorisations de ton

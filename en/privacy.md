@@ -12,7 +12,7 @@ traducciones:
 
 # Picktoria Privacy Policy
 
-_Last updated: 26 December 2026_
+_Last updated: 27 December 2026_
 
 _This is a translation of the [Spanish original](https://picktoria.es/privacidad). If the two ever
 say different things, the one more favourable to you applies._
@@ -43,11 +43,13 @@ anonymised on the spot.
 
 To create it, sign in, verify your email and recover access: **your email address**, **your
 password**, the **display name** you choose, whether your email is verified, the dates you joined
-and left, which version of the terms you accepted and when, and your notification preferences.
+and left, which version of the terms you accepted and when, and your notification preferences. And
+if you change **your shirt** in Settings, the one you choose: its two colours, its pattern and the
+letter or number on the chest.
 
 Your password is handled by our account provider, Amazon Cognito, which stores it encrypted and
 checks it without it ever reaching us: **we never see it**. Inside your leagues the others only
-see your display name; **we never show your email address to anyone**.
+see your display name and your shirt; **we never show your email address to anyone**.
 
 ### The game
 
@@ -196,7 +198,7 @@ Data Privacy Framework**, which Expo, GitHub and Google have joined, or on the E
 **standard contractual clauses**, which are part of our contracts with Google and RevenueCat.
 Apple and Google deliver notifications as part of your phone's systems, with their own safeguards.
 
-**The other members of your leagues** see your display name and what you do in them, and **anyone
+**The other members of your leagues** see your display name, your shirt and what you do in them, and **anyone
 who uses Picktoria** sees your winning picks with your display name in the best picks unless you
 turn that off, as explained in §2. Beyond that, we don't share your data with anyone unless the law requires us to.
 
@@ -204,7 +206,7 @@ turn that off, as explained in §2. Beyond that, we don't share your data with a
 
 | Data | How long |
 | --- | --- |
-| Your account | Until you delete it. It is then **anonymised on the spot**: your email and your name are replaced with meaningless values, you leave all your leagues, your notification identifiers and any blocks you're part of are deleted, and so is your Amazon Cognito account, which held your real email and your password |
+| Your account | Until you delete it. It is then **anonymised on the spot**: your email and your name are replaced with meaningless values, you leave all your leagues; the shirt you chose, your notification identifiers and any blocks you're part of are deleted, and so is your Amazon Cognito account, which held your real email and your password |
 | Your picks, if you delete your account | They stay in their leagues signed as "Deleted user", so that everyone else's standings still add up |
 | Your comments, if you delete your account | They stop being visible on the spot. We keep them hidden **for up to a year**, in case a complaint about them needs dealing with, and then they're deleted |
 | What you wrote, if we delete your account for breaking the rules | It stops being visible on the spot, and we keep it hidden **for up to a year**. Your picks stay as "Deleted user" |
@@ -230,7 +232,7 @@ processing or **restrict** it, and to take it to another service (**portability*
 - **Deleting your account** is something you can do yourself from Settings, and it's immediate. If
   you can't open the app, [picktoria.es/en/delete-account](https://picktoria.es/en/delete-account)
   explains how to ask us.
-- **Your display name** can be changed in Settings. To change your email address, write to us.
+- **Your display name and your shirt** can be changed in Settings. To change your email address, write to us.
 - **Appearing in best picks** can be turned off in Settings → Privacy, and that is how you object
   to it: your picks stop appearing on the spot.
 - **Notifications** can be turned off in Settings or in your phone's permissions; doing so

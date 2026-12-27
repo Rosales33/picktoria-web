@@ -1,0 +1,97 @@
+---
+# El enlace de la invitación a una liga, `picktoria.es/unirse/?c=<código>`
+# (`apps/mobile/src/invitacion.ts`). En el móvil salta a su tienda sin llegar a verse; en un
+# ordenador, esta página, en el idioma del navegador.
+#
+# **Sin publicar hasta el lanzamiento**, que es cuando hay tiendas a las que ir: ese día se quita la
+# línea de `published` y se lanza `make publicar-web`, antes de encender el enlace en la app.
+published: false
+permalink: /unirse/
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Picktoria</title>
+    <script>
+      // Oculta hasta que el final decide: en el móvil no llega a verse, salvo que la tienda no se abra.
+      document.documentElement.style.visibility = 'hidden';
+      function ensenar() {
+        document.documentElement.style.visibility = '';
+      }
+      setTimeout(ensenar, 2000);
+    </script>
+    <meta name="robots" content="noindex">
+    <meta name="color-scheme" content="light dark">
+    <meta property="og:title" content="Picktoria">
+    <meta property="og:image" content="https://picktoria.es/assets/icono.png">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/assets/estilo.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a href="/" class="marca" aria-label="Picktoria">
+        <picture>
+          <source srcset="/assets/logotipo-oscuro.png" media="(prefers-color-scheme: dark)">
+          <img src="/assets/logotipo-claro.png" alt="Picktoria" width="145" height="32">
+        </picture>
+      </a>
+    </header>
+    <main>
+      {%- for idioma in site.data.textos %}
+      <div class="textos" lang="{{ idioma[0] }}"{% unless idioma[0] == "es" %} hidden{% endunless %}>
+        <h1>{{ idioma[1].unirse.titulo }}</h1>
+        <p>{{ idioma[1].unirse.pasos }}</p>
+      </div>
+      {%- endfor %}
+      <p class="codigo-de-liga" hidden></p>
+      <p class="tiendas">
+        <a href="{{ site.tiendas.apple }}">App Store</a>
+        <a href="{{ site.tiendas.google }}">Google Play</a>
+      </p>
+    </main>
+    <script>
+      (function () {
+        // El idioma del navegador si lo tenemos; si no, inglés, como en la app.
+        var textos = [].slice.call(document.querySelectorAll('.textos'));
+        var pedido = (navigator.language || '').slice(0, 2).toLowerCase();
+        var tenemos = textos.some(function (uno) {
+          return uno.lang === pedido;
+        });
+        var idioma = tenemos ? pedido : 'en';
+        textos.forEach(function (uno) {
+          uno.hidden = uno.lang !== idioma;
+        });
+        document.documentElement.lang = idioma;
+
+        var codigo = new URLSearchParams(location.search).get('c') || '';
+        if (/^[A-Z0-9]{6,12}$/.test(codigo)) {
+          var hueco = document.querySelector('.codigo-de-liga');
+          hueco.textContent = codigo;
+          hueco.hidden = false;
+        }
+
+        // El salto va lo último: desde la cabecera, Chrome deja la página a medio leer, y al volver de
+        // la tienda estaría en blanco.
+        var ua = navigator.userAgent;
+        // El iPad dice que es un Mac, pero se toca con el dedo.
+        if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+          location.replace('{{ site.tiendas.apple }}');
+        } else if (/Android/.test(ua)) {
+          // Con `intent:` se abre la app de Google Play venga el enlace de donde venga; con la
+          // dirección web, a veces Chrome se queda en la página. La web, en el navegador de dentro de
+          // otra app (`wv`), que puede no entender `intent:`.
+          location.replace(
+            /; wv\)/.test(ua)
+              ? '{{ site.tiendas.google }}'
+              : 'intent://details?id=com.picktoria.app#Intent;scheme=market;package=com.android.vending;' +
+                  'S.browser_fallback_url={{ site.tiendas.google | cgi_escape }};end',
+          );
+        } else {
+          ensenar();
+        }
+      })();
+    </script>
+  </body>
+</html>

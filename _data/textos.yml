@@ -1,7 +1,7 @@
 # Los textos de la plantilla (`_layouts/default.html`) en cada idioma. Los de cada página van en
 # ella; los documentos legales, en `docs/legal/` y sus traducciones en `docs/legal/<idioma>/`.
 # `nombre` es el idioma escrito en sí mismo: es lo que se lee en la cabecera de las páginas de los
-# demás.
+# demás. `unirse` es la página del enlace de la invitación (`unirse.html`).
 es:
   nombre: Español
   inicio: /
@@ -15,6 +15,9 @@ es:
     - { texto: Ayuda y contacto, ruta: /soporte/ }
     - { texto: Eliminar tu cuenta, ruta: /borrar-cuenta/ }
   pie: Sin cookies ni analítica.
+  unirse:
+    titulo: Únete a la liga en Picktoria
+    pasos: Descarga la app en el móvil y únete con el código de la invitación.
 en:
   nombre: English
   inicio: /en/
@@ -28,6 +31,9 @@ en:
     - { texto: Help and contact, ruta: /en/support/ }
     - { texto: Delete your account, ruta: /en/delete-account/ }
   pie: No cookies, no analytics.
+  unirse:
+    titulo: Join the league on Picktoria
+    pasos: Get the app on your phone and join with the code from the invite.
 fr:
   nombre: Français
   inicio: /fr/
@@ -41,6 +47,9 @@ fr:
     - { texto: Aide et contact, ruta: /fr/aide/ }
     - { texto: Supprimer ton compte, ruta: /fr/supprimer-compte/ }
   pie: Ni cookies ni outils d’analyse.
+  unirse:
+    titulo: Rejoins la ligue sur Picktoria
+    pasos: Télécharge l’app sur ton téléphone et rejoins la ligue avec le code de l’invitation.
 it:
   nombre: Italiano
   inicio: /it/
@@ -54,6 +63,9 @@ it:
     - { texto: Aiuto e contatti, ruta: /it/assistenza/ }
     - { texto: Elimina il tuo account, ruta: /it/elimina-account/ }
   pie: Niente cookie né strumenti di analisi.
+  unirse:
+    titulo: Unisciti alla lega su Picktoria
+    pasos: Scarica l’app sul telefono e unisciti alla lega con il codice dell’invito.
 de:
   nombre: Deutsch
   inicio: /de/
@@ -67,3 +79,6 @@ de:
     - { texto: Hilfe und Kontakt, ruta: /de/hilfe/ }
     - { texto: Konto löschen, ruta: /de/konto-loeschen/ }
   pie: Keine Cookies, keine Analysetools.
+  unirse:
+    titulo: Komm in die Liga auf Picktoria
+    pasos: Lade dir die App aufs Handy und tritt der Liga mit dem Code aus der Einladung bei.
